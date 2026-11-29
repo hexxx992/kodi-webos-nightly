@@ -1,5 +1,78 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261129-9fe38e1e
+
+**Homebrew Version:** `23.26.333`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-11-29 11:45:20 PST`
+
+**Commits:** 55
+
+### All Commits
+
+- [`4ce45b6c`](https://github.com/xbmc/xbmc/commit/4ce45b6c6b5e2ec578f795e258635bc433040879) [VideoPlayer] Keep the subtitle position when applying video settings
+- [`72b6b41c`](https://github.com/xbmc/xbmc/commit/72b6b41c99a5e13fac21fbea80022a4b3c3ec663) [Video] Replace the zoom view modes with Stretch to fill, and store a stream's language as its whole tag
+- [`2ec9598e`](https://github.com/xbmc/xbmc/commit/2ec9598e5e7061faf7d31db750f4e147956b08d6) [VideoRenderers] Judge Stretch to fill on a rotated picture's shown ratio
+- [`7eef98c3`](https://github.com/xbmc/xbmc/commit/7eef98c3de263257733e46b04450d261b4610c6b) [Video][CVideoDatabase] Start the settings INSERT on its assignment
+- [`38fde50d`](https://github.com/xbmc/xbmc/commit/38fde50d9fd7e3d02cdbd63ade68c0f2cd04bdb5) [VideoRenderers] Judge Stretch to fill on the window the picture is shown in
+- [`c99a3aee`](https://github.com/xbmc/xbmc/commit/c99a3aee4b21e5eba674358e0dba90087361d2f9) [VideoRenderers] Fit the measured picture in Normal and Custom
+- [`206cd219`](https://github.com/xbmc/xbmc/commit/206cd219501158556ff00cdfa52551bf2fe5cf8d) [VideoPlayer] Read a misflagged SD frame as the other shape
+- [`c72be82a`](https://github.com/xbmc/xbmc/commit/c72be82a365a7b49ddab3f45b417f4a5c895b0c2) [GLES] Clear the colour buffer in InvalidateColorBuffer
+- [`b3f320c5`](https://github.com/xbmc/xbmc/commit/b3f320c5208bb8ba136b3d693b8675a37c01b767) [AudioEngine][test] Free the frames the DTS parser tests get from AddData()
+- [`e401a002`](https://github.com/xbmc/xbmc/commit/e401a002b94507e0e8bce12358ed37aadf4db68f) [video] Make each GUI library edit one database call
+- [`8537e4fb`](https://github.com/xbmc/xbmc/commit/8537e4fb909addd410b2d848dd344e6381096dc4) [python] Fix xbmcgui.Action != comparison under SWIG -builtin
+- [`7b48f637`](https://github.com/xbmc/xbmc/commit/7b48f63702bec1b12c6d62e2bd1c10246f9417ce) [GBM][EGL] Don't abort at startup on GPUs without GLES 3.
+- [`3966d92e`](https://github.com/xbmc/xbmc/commit/3966d92e68935f985bc51bb240e68120c072c433) [Scraper] Give a python scraper's getartwork the show's unique ids.
+- [`47d90f50`](https://github.com/xbmc/xbmc/commit/47d90f50b5c902d611cdd4643e8d40cb5a31d3c6) [PVR] Clean only the EPGs that have cached images
+- [`55dcb696`](https://github.com/xbmc/xbmc/commit/55dcb696358353944df7cac2141269d757a46ccc) [Bluray] Open one disc at a time.
+- [`68796fc3`](https://github.com/xbmc/xbmc/commit/68796fc3279f8596f48f6c30fdbead2d3d457a04) [video] Format the statements the one-call change rewrapped
+- [`2e9dd440`](https://github.com/xbmc/xbmc/commit/2e9dd440d47dd8386b2ff3d134556046760aaa3a) [guiinfo] Compare String.* conditions without lowercasing copies
+- [`c1df40a1`](https://github.com/xbmc/xbmc/commit/c1df40a1dc0205ca5c68c7a735c8330afbdee73a) [video] Start a new playlist asset unmeasured, and report a failed title save
+- [`e3aa817e`](https://github.com/xbmc/xbmc/commit/e3aa817ee885957bdfe67045a4051fb2326b75b4) [AudioEngine] Passthrough: only sync on the stream's own codec family
+- [`5ccd856f`](https://github.com/xbmc/xbmc/commit/5ccd856f135158e9ffb7cad8541259b7ed2eabe3) [AudioEngine] AEStreamInfo: Apply code style
+- [`ff2c8cf0`](https://github.com/xbmc/xbmc/commit/ff2c8cf091696a7ee9c5b7b88f7108af337b0746) [AudioEngine] AEStreamInfo: Update the DetectType comment
+- [`8619745c`](https://github.com/xbmc/xbmc/commit/8619745c596d6207389f694c85e638fe6807f530) [guilib] Skip hidden controls when assigning depth
+- [`a083456a`](https://github.com/xbmc/xbmc/commit/a083456a182a2de18bf9e6c507359cfc543defbd) Merge pull request #30326 from heit88/fix/passthrough-codec-family
+- [`f94e6241`](https://github.com/xbmc/xbmc/commit/f94e6241974dff6202035234edcc10d111cd5d3c) Merge pull request #30811 from samnazarko/dts-tests-leak
+- [`c1d33288`](https://github.com/xbmc/xbmc/commit/c1d332881b0e8f5f78960a9c2b623938b50de161) [video] Keep the credentials test off the share
+- [`ae2fe627`](https://github.com/xbmc/xbmc/commit/ae2fe62754f7e477fb6843e5e9e42cdd3d5bf348) [video][CVideoDatabase] Convert a movie to a version inside the caller's transaction
+- [`be2b333f`](https://github.com/xbmc/xbmc/commit/be2b333f6285f1ecd9d6e06a65bd5b81235a43f2) [video] Wrap the resume point reset the format check flagged
+- [`b592a86b`](https://github.com/xbmc/xbmc/commit/b592a86baca23cd31dc511a663625b960b9e9ba6) Merge pull request #30686 from malard/video-stretch-to-fill-and-stream-language
+- [`e80bfe6c`](https://github.com/xbmc/xbmc/commit/e80bfe6c026aa39cc95af7117d21c0ebcb0a0b34) Merge pull request #30816 from malard/video-gui-one-call
+- [`b592e6a1`](https://github.com/xbmc/xbmc/commit/b592e6a18d197b5b5e60125567e81788662b319d) [GL][GLES] Store GUI shaders in an array indexed by shader method
+- [`e191b886`](https://github.com/xbmc/xbmc/commit/e191b886b34d8714adad84c383468d70c1a8b407) Merge pull request #30797 from popcornmix/gles-clear-colour-upstream
+- [`239c6d74`](https://github.com/xbmc/xbmc/commit/239c6d74c1d505df48326c441d0ea4e58e433db5) [GLES] Use fixed-function friendly alpha blend factors for GUI
+- [`5c62f38e`](https://github.com/xbmc/xbmc/commit/5c62f38e1fe352aa5552442312c41d00f3e8fcf8) Merge pull request #30824 from 78andyp/gbm-gles2-fallback
+- [`61d5cc93`](https://github.com/xbmc/xbmc/commit/61d5cc935d019fe4f17717726b9c181d21c8fdb4) Merge pull request #30836 from 78andyp/scraper-artwork-uniqueids
+- [`1eae04d8`](https://github.com/xbmc/xbmc/commit/1eae04d85d47de716ceef007d2e0531469f6df37) Merge pull request #30835 from 78andyp/bluray-open-lock
+- [`37b3a8fe`](https://github.com/xbmc/xbmc/commit/37b3a8fef526cd2ff3fd89b4907bce923cc2dfb2) Games: Show the battery of each player's controller, and pause when one goes
+- [`361eb06d`](https://github.com/xbmc/xbmc/commit/361eb06d0f3963ee067a2c4305e3115e9c3ef397) Merge pull request #30842 from sundermann/gles-blend-alpha
+- [`4f3cf5e9`](https://github.com/xbmc/xbmc/commit/4f3cf5e9e4315a920b018e0f7b9171f160b89b81) Merge pull request #30841 from sundermann/guiinfo-string-compare-nocase
+- [`e628142d`](https://github.com/xbmc/xbmc/commit/e628142de4fba0a3bd5476139f9680ed32b13919) [depends][python3] Build with pymalloc
+- [`a500f8d4`](https://github.com/xbmc/xbmc/commit/a500f8d474209ad3d32289f9c65991a5de75f3de) Fix missing includes for Clang 23
+- [`4f878ba0`](https://github.com/xbmc/xbmc/commit/4f878ba057bd4240b42e155a0aa401209cef796a) [guiinfo] Check the info id before IsPicture() in pictures labels
+- [`4e6c8fe7`](https://github.com/xbmc/xbmc/commit/4e6c8fe71466263e8c8248ef78c7bb37e4325628) [PVR] Check the info id before IsPVRChannelGroup() in item labels
+- [`4408a292`](https://github.com/xbmc/xbmc/commit/4408a29244ca4b928593427b220ac6f61e0b43fa) Merge pull request #30843 from sundermann/gl-shader-array
+- [`6751b22e`](https://github.com/xbmc/xbmc/commit/6751b22e491d5f510203fe49baf084bcb38138f5) Merge pull request #30838 from sunlollyking/pvr-epg-image-cleanup
+- [`810ddbd0`](https://github.com/xbmc/xbmc/commit/810ddbd071e3fc0d89656ef7c215fc0e9274181e) Merge pull request #30883 from hauihau/fix/clang23-transitive-includes
+- [`77d24c61`](https://github.com/xbmc/xbmc/commit/77d24c618bf22f96ddb7e8c00df5cda7719d5175) Merge pull request #30428 from sundermann/fix-subtitle-position-next
+- [`565245f9`](https://github.com/xbmc/xbmc/commit/565245f9bd99b42d3dc12c8ae481cd1c379d5217) Merge pull request #30844 from sundermann/guilib-assigndepth-skip-hidden
+- [`282d3b12`](https://github.com/xbmc/xbmc/commit/282d3b12836d382d8c7540c265dc11cd52f77ac0) Merge pull request #30879 from sundermann/python3-pymalloc
+- [`868b1104`](https://github.com/xbmc/xbmc/commit/868b110413d95ed598607053357eb420b337d2f9) Update translation files
+- [`fb698e4f`](https://github.com/xbmc/xbmc/commit/fb698e4f857be579bedca619d004b69825cbf6e2) Merge pull request #30880 from weblate/weblate-kodi-add-ons-skins-skin-estuary
+- [`02e193ff`](https://github.com/xbmc/xbmc/commit/02e193ff7fee4e55c4a85a4c1068e6eb746fdc41) Merge pull request #30840 from sundermann/gui-info-provider-perf
+- [`21c77dfa`](https://github.com/xbmc/xbmc/commit/21c77dfa8791e501da5530a98d5a47e23a3e5486) [VideoPlayer] Don't pass a null startpts to an inputstream add-on
+- [`471f8f96`](https://github.com/xbmc/xbmc/commit/471f8f96df27d265f9cdc4ad5fa30e366c1eaa5d) Merge pull request #30179 from sunlollyking/controller-battery-master
+- [`76124091`](https://github.com/xbmc/xbmc/commit/76124091595eefc04725690e99c4437bf0a145a7) Merge pull request #30822 from Snuffpig/fix/swig-action-richcompare
+- [`9fe38e1e`](https://github.com/xbmc/xbmc/commit/9fe38e1ee0e96e2c5ea0e4a553a7a9f1721c982e) Merge pull request #30887 from kel-mo/inputstream-seektime-null
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/27a746d0...9fe38e1e)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261129-9fe38e1e-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261127-27a746d0
 
 **Homebrew Version:** `23.26.331`
