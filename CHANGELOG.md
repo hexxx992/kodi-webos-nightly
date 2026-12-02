@@ -1,5 +1,89 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261130-ad81c76a
+
+**Homebrew Version:** `23.26.334`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-02 01:52:25 PST`
+
+**Commits:** 66
+
+### All Commits
+
+- [`9c2df9ab`](https://github.com/xbmc/xbmc/commit/9c2df9ab5dc62b717e54d1e43143dbc35be40e29) [VideoPlayer][addons] Let a stream allow passthrough of its realtime audio
+- [`a9c748f5`](https://github.com/xbmc/xbmc/commit/a9c748f5044b211811b31a505a6f5c3cf3dc2a87) [VideoPlayer] Pass realtime audio through only for the value "true"
+- [`54127cc0`](https://github.com/xbmc/xbmc/commit/54127cc00338447720e6c40f274e7984d487afd5) [addons] Say what an add-on takes on with realtime audio passthrough
+- [`0ea58132`](https://github.com/xbmc/xbmc/commit/0ea581326ab6925cee3f688b97477639a839f8da) [VideoPlayer] Take the realtime slow-down off once audio is passed through
+- [`5f20b3b5`](https://github.com/xbmc/xbmc/commit/5f20b3b54edb28d41147b953783ab97d52041d9a) [Video][ContentGeometry] Load a listed item's stored geometry
+- [`bf2af796`](https://github.com/xbmc/xbmc/commit/bf2af79680fd48e66fcb885b0e23d09712f749cb) [Video][ContentGeometry] Load listed geometry without stream details
+- [`159754ce`](https://github.com/xbmc/xbmc/commit/159754cef71c4dc043e7d82e4317f5c5fbf7c5b0) [VideoPlayer] Don't skip the paused drain on a stale OUTPUT_AGAIN
+- [`8e20b35d`](https://github.com/xbmc/xbmc/commit/8e20b35da65b94365baa7873d33e021cae57222a) [test] Cut two slow tests' time on Windows CI
+- [`83f62b8b`](https://github.com/xbmc/xbmc/commit/83f62b8b332aecb935c3cef01d5bbf9e566bc955) [test] Stop the D3D mask tests waiting on IR Server Suite
+- [`8c823b96`](https://github.com/xbmc/xbmc/commit/8c823b960d3689edced9fa0a3351ee0ef3a076c7) bump libandroidjni
+- [`4b7d860f`](https://github.com/xbmc/xbmc/commit/4b7d860f8bef4b9120b2683c39bc7db2b293ff33) [guiinfo] Add System.IsRTL boolean condition
+- [`378d611d`](https://github.com/xbmc/xbmc/commit/378d611d5be0b57d25d56a77f8968b92dbf9ec96) [test] Add braces to fix -Wdangling-else warnings
+- [`172bf5bb`](https://github.com/xbmc/xbmc/commit/172bf5bb6528f4e4cd49d5a1b543cbd079832322) [Android] MediaCodec in asynchronous mode
+- [`5ed2d2fa`](https://github.com/xbmc/xbmc/commit/5ed2d2fae855eeec8e8d207cb4de798a9e3127f8) [test] Sleep once through TestBitstreamStats' update window
+- [`e1380aa4`](https://github.com/xbmc/xbmc/commit/e1380aa445be935feee81642e074f1c38bcb3123) [NFS] List a symlink under its own path, on every listing.
+- [`fb1c8630`](https://github.com/xbmc/xbmc/commit/fb1c8630981bd3c9b88cde6961c01ca937db2c1a) [video][music] Name the NFO roots and type strings, and get artist art in one call
+- [`b9a3af7c`](https://github.com/xbmc/xbmc/commit/b9a3af7c1c9164b89f35134c9a1107d20999e3e9) [Video] Reset the default video settings through MakeVideoSettingsDefault
+- [`07b6be7b`](https://github.com/xbmc/xbmc/commit/07b6be7bc5fe677edb6fdacddf98f0f384db0ed9) [Estuary] Declare layout aspects as decimals
+- [`d8c1aa72`](https://github.com/xbmc/xbmc/commit/d8c1aa72a8a9cd79545fe6ad419571c75d88a9f2) [Video][Bluray] Name a playlist's default stream languages in English
+- [`9a66f11a`](https://github.com/xbmc/xbmc/commit/9a66f11af2b0c353dee1d43962e45c25102a1876) [media][video] Name the library's browse kinds as media types
+- [`a0e12be1`](https://github.com/xbmc/xbmc/commit/a0e12be142cdf66279dee8d6a6f4b2da9dea0604) [Video][Scanner] Work a show's season art out once, and only as needed.
+- [`d2da4694`](https://github.com/xbmc/xbmc/commit/d2da46946449902aa4c418108946bb597fa2c8a0) [python] Wrap the action ids of xbmcgui as constants
+- [`b82a5a3d`](https://github.com/xbmc/xbmc/commit/b82a5a3d4a319249395cbafbedeb7e1b0d01c6c0) [GLES] Keep the GUI shader program bound between draws
+- [`8c1644f3`](https://github.com/xbmc/xbmc/commit/8c1644f399bcb923f34e9f785c6493c1f10bb804) [dbwrappers] Report a transaction that couldn't be begun, kept or committed.
+- [`04c86fa8`](https://github.com/xbmc/xbmc/commit/04c86fa8439c4e9b7def7db20f55ff6541596833) [PVR] Forget known clients when unloading the PVR data
+- [`899da196`](https://github.com/xbmc/xbmc/commit/899da19692ebd5b1269fe1f35cc6e23dcf0a3f58) [Android] Package pycryptodome's modules by the names it loads them by
+- [`b14ca442`](https://github.com/xbmc/xbmc/commit/b14ca442bae5105f9c0e1b7aec58c3fd43b1150c) Merge pull request #30868 from sundermann/gles-keep-gui-shader-bound
+- [`0387361a`](https://github.com/xbmc/xbmc/commit/0387361a5ba674d7dea04698865bc10b2dae0704) Merge pull request #30893 from kel-mo/pvr-known-clients-unload
+- [`13777dd0`](https://github.com/xbmc/xbmc/commit/13777dd0779a8d398be4587e4f0642e48d2beb26) [darwin] replace variable length arrays with standard containers
+- [`b3d2b9c2`](https://github.com/xbmc/xbmc/commit/b3d2b9c2879edbc773ea09fbe320e9a32c1a99dc) [depends] Bump expat to 2.11.0
+- [`71391d32`](https://github.com/xbmc/xbmc/commit/71391d32886eeda9fb4c58b6956e1507195217d9) [depends] Bump harfbuzz to 15.2.0
+- [`2646e40f`](https://github.com/xbmc/xbmc/commit/2646e40f0a0422eb92258b31239a8057a18adbee) [depends] Bump libffi to 3.8.2
+- [`de5b1463`](https://github.com/xbmc/xbmc/commit/de5b146398c30eaeae93edea1009a72810df1e45) [depends] Bump libmicrohttpd to 1.0.11
+- [`9d4cb9a0`](https://github.com/xbmc/xbmc/commit/9d4cb9a0f61f6c5e28fe610ac96ec8121e22e8c8) [depends] Bump pycryptodome to 4.6.0
+- [`75ad91f5`](https://github.com/xbmc/xbmc/commit/75ad91f5127025b5817ec063dec037bb046e1f3c) [depends] Bump zstd to 1.6.0
+- [`954786e3`](https://github.com/xbmc/xbmc/commit/954786e35f511a44dc241493b58d405e84a9a767) [depends][native] Bump cargo-c to 0.10.28
+- [`8c4f7fe1`](https://github.com/xbmc/xbmc/commit/8c4f7fe1a78928300ef08d2ec8c08a14398d15dc) [depends] samba: Use library names in smbclient.pc Libs.private
+- [`847dedaf`](https://github.com/xbmc/xbmc/commit/847dedaf63cab5038f679c847a2f6868e73798b3) [depends] Add libtasn1 4.21.0
+- [`2e6c6ba7`](https://github.com/xbmc/xbmc/commit/2e6c6ba77f6786a51c7b2e9013b3e469fe9116b2) [depends] Bump gnutls to 3.8.14
+- [`c359b409`](https://github.com/xbmc/xbmc/commit/c359b409b50a929f4afc3ee9a83267aeb04e5784) Merge pull request #30666 from joseluismarti/async-mode
+- [`faeba95c`](https://github.com/xbmc/xbmc/commit/faeba95c546f04086447bef4a5300b030f6cdab2) Merge pull request #30874 from sundermann/depends-bumps
+- [`e7e3fa81`](https://github.com/xbmc/xbmc/commit/e7e3fa8145000bfe3eb84c405134eb0fd8c7c6ae) windowing/gbm: create the GPU fence after eglSwapBuffers
+- [`33cf29cf`](https://github.com/xbmc/xbmc/commit/33cf29cf75f3163c314510feea6fd56ee733241e) [VideoPlayer] DRMPRIME GLES: create the buffer fence between frames
+- [`895810e2`](https://github.com/xbmc/xbmc/commit/895810e2dd9431c515ce968fd1cbc30f2956d9f2) Merge pull request #30848 from 78andyp/nfs-symlink-path
+- [`eb878b64`](https://github.com/xbmc/xbmc/commit/eb878b648db533dc4e63459a10df1a489dc83c09) Merge pull request #30795 from 78andyp/paused_stale
+- [`a9dc449f`](https://github.com/xbmc/xbmc/commit/a9dc449f755516ca05dd7142223c5b6b1e9d240c) [AE][ios] stop using the deprecated AudioSession C API
+- [`cf5978f1`](https://github.com/xbmc/xbmc/commit/cf5978f14541f35ab3af63d4097b6b1548c6d6e1) Merge pull request #30805 from malard/tests-windows-sleep-and-d3d-skip
+- [`5e61b868`](https://github.com/xbmc/xbmc/commit/5e61b8688813318f266313400f1d5416f2cb9672) Merge pull request #30687 from malard/stream-realtime-audio-passthrough
+- [`0ef3046b`](https://github.com/xbmc/xbmc/commit/0ef3046bdfe73c7f8629c86f461516bc4de48d71) Merge pull request #30863 from malard/fix-disc-playlist-language-names
+- [`07b1d845`](https://github.com/xbmc/xbmc/commit/07b1d845c77615984b4a4141575b8bfa3ab487f8) [Estuary][xbmc.gui] Bump xbmc.gui to 5.19.0 for decimal layout aspects
+- [`c0a27fc9`](https://github.com/xbmc/xbmc/commit/c0a27fc9f09ad541ab51d00241748c4c4e0a621b) Merge pull request #30799 from popcornmix/swig-action-constants
+- [`5c1ffea7`](https://github.com/xbmc/xbmc/commit/5c1ffea793a0833c9551d4ecd712c783cce7dd43) Merge pull request #30814 from malard/slice-system-isrtl
+- [`f4afed42`](https://github.com/xbmc/xbmc/commit/f4afed429ea6c8c289cdba8086f852b35badaba3) Merge pull request #30774 from malard/listed-items-content-geometry
+- [`8262fe5f`](https://github.com/xbmc/xbmc/commit/8262fe5f56482209b89f3c3cc7459c09a317dd28) Merge pull request #30860 from malard/video-named-constants
+- [`1f0574b9`](https://github.com/xbmc/xbmc/commit/1f0574b98cc8ca11404eaece16765f4dcef1d4d0) Merge pull request #30861 from malard/estuary-decimal-aspects
+- [`a8e15cc7`](https://github.com/xbmc/xbmc/commit/a8e15cc7328e32a6a111011c21126f10a14ca394) Merge pull request #30864 from malard/video-settings-default-helper
+- [`5356e909`](https://github.com/xbmc/xbmc/commit/5356e9093675e0932f08d680893548c81c174e94) Merge pull request #30907 from kontell/fix/android-pycryptodome-names
+- [`22fc0580`](https://github.com/xbmc/xbmc/commit/22fc0580374dddc518161db56db71bc383bdacbd) Merge pull request #30796 from popcornmix/gbm-fence-after-swap-upstream
+- [`7f321951`](https://github.com/xbmc/xbmc/commit/7f321951221c9bed88c92449a5f0c4552b9316aa) Merge pull request #30794 from 78andyp/db-transactions
+- [`4f5fa67b`](https://github.com/xbmc/xbmc/commit/4f5fa67ba932555bfdb21bfd00338d501d4f3920) [Video][Scanner] Give each nfo entry of a stack a file of its own.
+- [`a0ad6af6`](https://github.com/xbmc/xbmc/commit/a0ad6af652f91d96f47cf3bf1591c2efc35824dc) Merge pull request #30876 from 78andyp/split-seasonart
+- [`ce00817e`](https://github.com/xbmc/xbmc/commit/ce00817e84d71ca27d6eb1fc10498cc9a0e2df60) Merge pull request #30901 from keithah/fix-ios-clang-warnings
+- [`2721f5b8`](https://github.com/xbmc/xbmc/commit/2721f5b8975d4317a19c11ed0a3ec9f7f71a64eb) Merge pull request #30782 from 78andyp/stack-nfo-versions
+- [`6e36ffd3`](https://github.com/xbmc/xbmc/commit/6e36ffd3daf694f649e691f8bc21530b3bdba36d) [addons] Change addon repo to Q.
+- [`8fb872e9`](https://github.com/xbmc/xbmc/commit/8fb872e9e4a2b78d9b404d01805c19e2a85e9e4b) Merge pull request #30962 from ksooo/addons-repo-q
+- [`ad81c76a`](https://github.com/xbmc/xbmc/commit/ad81c76ab04461f7f97e1a6437f4e952f53c7ecb) Merge pull request #30830 from lrusak/fix-dangling-else
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/9fe38e1e...ad81c76a)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261130-ad81c76a-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261129-9fe38e1e
 
 **Homebrew Version:** `23.26.333`

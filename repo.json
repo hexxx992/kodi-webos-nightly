@@ -11,22 +11,22 @@
       "title": "Kodi Nightly",
       "iconUri": "https://raw.githubusercontent.com/xbmc/xbmc/master/media/icon256x256.png",
       "pool": "main",
-      "shortDescription": "Kodi 23.0-ALPHA1 Nightly · 20261129-9fe38e1e",
-      "fullDescriptionUrl": "https://hexxx992.github.io/kodi-webos-nightly/full_description.html?v=23.26.333",
+      "shortDescription": "Kodi 23.0-ALPHA1 Nightly · 20261130-ad81c76a",
+      "fullDescriptionUrl": "https://hexxx992.github.io/kodi-webos-nightly/full_description.html?v=23.26.334",
       "manifest": {
         "id": "org.xbmc.kodi",
-        "version": "23.26.333",
+        "version": "23.26.334",
         "type": "native",
         "title": "Kodi Nightly",
         "appDescription": "Kodi 23.0-ALPHA1 Nightly",
         "iconUri": "https://raw.githubusercontent.com/xbmc/xbmc/master/media/icon256x256.png",
         "sourceUrl": "https://github.com/xbmc/xbmc",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/hexxx992/kodi-webos-nightly/releases/download/kodi-nightly/org.xbmc.kodi_23.26.333_arm.ipk",
+        "ipkUrl": "https://github.com/hexxx992/kodi-webos-nightly/releases/download/kodi-nightly/org.xbmc.kodi_23.26.334_arm.ipk",
         "ipkHash": {
-          "sha256": "70f871d30fb4a144c07b7786dbd96ad1ed0921fa1d8bda5c081e6b349a2f7f70"
+          "sha256": "dc9154476de3e6e4e57a607c1eea115502184f1ad75c32e3acdcfe9d0a729503"
         },
-        "ipkSize": 102942634
+        "ipkSize": 103176458
       }
     }
   ]
