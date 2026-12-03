@@ -1,5 +1,203 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261202-12432b7d
+
+**Homebrew Version:** `23.26.336`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-03 06:14:29 PST`
+
+**Commits:** 180
+
+### All Commits
+
+- [`57230f43`](https://github.com/xbmc/xbmc/commit/57230f4333482ec91507a5bf7091a46537a66fe1) [Estuary] add settings to hide the script.embuary.info buttons
+- [`7ed402a1`](https://github.com/xbmc/xbmc/commit/7ed402a1c10d12f445fbcddb8e49dc0cd4f8a975) Update Includes_SettingsDialog.xml
+- [`bdd9581c`](https://github.com/xbmc/xbmc/commit/bdd9581ca0b3f53570f0c5922991dc0db0e7a10b) Update strings.po
+- [`e36b2517`](https://github.com/xbmc/xbmc/commit/e36b2517cea7339f71e45658cc16858ef3754622) Label update
+- [`3274b6c5`](https://github.com/xbmc/xbmc/commit/3274b6c564a93da08a2612630ddfa2a4408fc2eb) Menu order change
+- [`68f3539f`](https://github.com/xbmc/xbmc/commit/68f3539f8796bbb1da11b972a0b900fdbef4c291) Pass ftp credentials to curl as options
+- [`1fbeab6e`](https://github.com/xbmc/xbmc/commit/1fbeab6eb069744447bbdb68212687665fb1841d) Don't turn an empty ftp path into a lone slash
+- [`a9d03de2`](https://github.com/xbmc/xbmc/commit/a9d03de24264820c19153d34ae9b47b816ac139b) [test] Run three disabled tests that can run
+- [`c8af07b7`](https://github.com/xbmc/xbmc/commit/c8af07b7a1da0fb24fed6c77767fc186230edde4) [VideoPlayer] Wait on the outbound events queue instead of polling
+- [`0f3acb29`](https://github.com/xbmc/xbmc/commit/0f3acb295f3957282c0fb725ba4a4523f80535d0) [test][TestSystemInfo] Skip GetOsVersion where no version is stated
+- [`e849f4ce`](https://github.com/xbmc/xbmc/commit/e849f4cee2c126334fe6c007a67380f7411737a3) [test] Skip GetOsVersion where the version is a word
+- [`075f7498`](https://github.com/xbmc/xbmc/commit/075f7498f501a378184f55f8e0aa6727dc210d60) [test] Skip GetOsVersion only when os-release states no version
+- [`0a49af25`](https://github.com/xbmc/xbmc/commit/0a49af2597b41c1e6d65a57f21a330918a932a57) [XBDateTime] Refuse a date string with no separators in SetFromDBDate
+- [`71f02c43`](https://github.com/xbmc/xbmc/commit/71f02c43e64b94cba75e0603a42d547ad803086e) [settings] Redraw an open settings window when the setting level changes
+- [`1c79fe80`](https://github.com/xbmc/xbmc/commit/1c79fe80f9efa51954931c056ebc6646cdfc8046) [cleanup] Look the localized strings and advanced settings up once
+- [`9a5b7117`](https://github.com/xbmc/xbmc/commit/9a5b71170e4d794e92b31be183d75000f4d1b77a) [test][TestUtil] Set the playlists path with CScopedSetting
+- [`1e8f102d`](https://github.com/xbmc/xbmc/commit/1e8f102d458d9e31d060d5b0fb2e12bf65b636f7) [addons][CGUIWindowAddonBrowser] Filter broken add-ons with erase_if
+- [`dea61ffd`](https://github.com/xbmc/xbmc/commit/dea61ffddfc47ed15bae6cb33f7870e54cc8c15f) [test][TestAEBitstreamPacker] Check output rates and channels from tables
+- [`ff3abc8c`](https://github.com/xbmc/xbmc/commit/ff3abc8cfb16729d72814b0ae04705cfba99de1d) [cleanup] Ask URIUtils whether a path is a library or music database path
+- [`7e8ed26c`](https://github.com/xbmc/xbmc/commit/7e8ed26cc6cfa5c066c914a9350be97743578b48) [cleanup] Include what CAddonMgr and StringUtils use
+- [`abd99440`](https://github.com/xbmc/xbmc/commit/abd99440ed8fe052bf93f2b84ee810b7617fef51) [test] Brace two conditional test assertions
+- [`ba76f0b9`](https://github.com/xbmc/xbmc/commit/ba76f0b92899c86084a19edabb45e9d3f4da17f5) [dialogs][CGUIDialogContextMenu] Make the thumbnail choices with make_shared
+- [`86e2f6df`](https://github.com/xbmc/xbmc/commit/86e2f6df1ff9076af812babb61919dec3d2dfa8d) [UPnP] Pick an external subtitle by the language CLanguage resolves
+- [`b57cdc76`](https://github.com/xbmc/xbmc/commit/b57cdc76c891cc651a5fa3092db4a43d22ebc0bd) [addons][CAddonsDirectory] Fill Addon.Language from the parsed languages
+- [`7c7993a3`](https://github.com/xbmc/xbmc/commit/7c7993a3d7078c5d1316b688846c52d5fee6f54a) [language] Document the subtag registry and tidy two tests
+- [`4df5cdc2`](https://github.com/xbmc/xbmc/commit/4df5cdc26d2e9033dd703040c9f823cc91f9440c) [cleanup] Reflow the calls that now fit on fewer lines
+- [`08c8af76`](https://github.com/xbmc/xbmc/commit/08c8af764c6a74e97572ffd322bd0f405ba7cb93) [utils][CFileUtils] Keep the always-allowed remote paths in one table
+- [`921c2af6`](https://github.com/xbmc/xbmc/commit/921c2af616c87dd1e8c7143b8642858a546f0d90) [guiinfo] Free the per-drive free space label ids
+- [`ab6a7d4a`](https://github.com/xbmc/xbmc/commit/ab6a7d4afe5188048762f0d35eb710220467f31c) [windowing] Fix -Woverloaded-virtual for Register() on X11 and Wayland
+- [`a5531ac9`](https://github.com/xbmc/xbmc/commit/a5531ac94453365c43df3b5e7558d6fea4335858) [media][CLibraryQueryRule] Fix -Woverloaded-virtual for GetFieldName()
+- [`0ba61e19`](https://github.com/xbmc/xbmc/commit/0ba61e19610bc6a4278b326944071e63b96e7805) [cmake] Make -Woverloaded-virtual=1 an error for core code
+- [`66e55e35`](https://github.com/xbmc/xbmc/commit/66e55e35e191b5510e656a006fdbfec98cab089b) [utils][CFileUtils] Wrap the playlists path lookup within 100 columns
+- [`ef8a817d`](https://github.com/xbmc/xbmc/commit/ef8a817d69ad103e5fe71ba72ec5915c7e9a2509) [settings] Rebuild the settings window once per level change
+- [`f880a892`](https://github.com/xbmc/xbmc/commit/f880a8924bf1cd53e9ddbedbd70024fca5917cbd) [cmake][wasm] add a package target that stages a browser build
+- [`19978c7e`](https://github.com/xbmc/xbmc/commit/19978c7e0203caea3cbb105f98ae5e51ab18e064) [games] Give games a controller's motion sensor
+- [`450ad8e4`](https://github.com/xbmc/xbmc/commit/450ad8e4e7e566ac6bb7b2f433d8be60d56e5d8c) [UPnP][addons] Test the subtitle pick and Addon.Language
+- [`39c8933a`](https://github.com/xbmc/xbmc/commit/39c8933a8443e24bd7ef3ac33c2f231802fc6d60) [windowing][wasm] Pass the event handler to the browser callbacks
+- [`7a4b41c1`](https://github.com/xbmc/xbmc/commit/7a4b41c12755db5b84c22435e1a51964347515f6) [windowing][wasm] Render at the display's device pixel resolution
+- [`95707494`](https://github.com/xbmc/xbmc/commit/957074948bf9ea5c12eb0168932a6dd283e2a3b9) tools/wasm: serve https with --cert and --key
+- [`cf81ea88`](https://github.com/xbmc/xbmc/commit/cf81ea88794c4e64bdb5688fbe816de69c18f1a4) [video] Keep the embedded fanart chosen for an item that had none
+- [`9f0c564c`](https://github.com/xbmc/xbmc/commit/9f0c564c5c38b1feefa13f40c91576677ceb27f6) [cleanup] Remove dead code and fix doc comments
+- [`f70360ec`](https://github.com/xbmc/xbmc/commit/f70360ec255386bce5280dce4ca37085e1e04f7f) [filesystem][CDirectory] Filter listings with erase_if
+- [`e8936148`](https://github.com/xbmc/xbmc/commit/e8936148c76fb88063d5068eabd945564bb444a5) [cleanup] Look the settings up once in two video functions
+- [`552dfb30`](https://github.com/xbmc/xbmc/commit/552dfb30aede2c3a08e5b170c3fe1f88834f49ec) [upnp] Switch on the media type
+- [`880fb294`](https://github.com/xbmc/xbmc/commit/880fb294fa541822f41e616cd94adb84b8c72331) [test][URIUtils] Cover ChangeBasePath from an encoded path
+- [`306a1e2a`](https://github.com/xbmc/xbmc/commit/306a1e2a09c07db0dfa978c3d6d3ee6acc1102a8) [video] Apply a chosen remote fanart to the fanart it was listed from
+- [`2272c03d`](https://github.com/xbmc/xbmc/commit/2272c03d47fbec04d7a40eb6ddf5bfb6efb58db6) Squashed commit of the following:
+- [`2b193b3d`](https://github.com/xbmc/xbmc/commit/2b193b3d7abc6c1e42de22c026ff8f0b6f168528) Revert "Squashed commit of the following:"
+- [`b7c5509b`](https://github.com/xbmc/xbmc/commit/b7c5509b76ebe471867b2ae9d2c2dec8b39de6ac) [depends][cmake] Build libzip without crypto
+- [`82b6b395`](https://github.com/xbmc/xbmc/commit/82b6b39535c06150d6af2ab5b9707ec7a5edeabc) [video] Test that library updates name the item's type and id
+- [`14a41a10`](https://github.com/xbmc/xbmc/commit/14a41a10d4a18be5842f19595bf159c124a2c2f4) Revert "[test][URIUtils] Cover ChangeBasePath from an encoded path"
+- [`20255763`](https://github.com/xbmc/xbmc/commit/202557632a7230f645b9977f3c42bfe865d8c371) [webOS] Fix output refresh rate reported in Hz
+- [`6325f41a`](https://github.com/xbmc/xbmc/commit/6325f41a16b86ce7dacd7110418edf6e0b68f34e) [video] Document GetStackTimes and SetStackTimes in the header
+- [`99837fde`](https://github.com/xbmc/xbmc/commit/99837fde588318b1de1ef9dcc59fa2279c880787) [upnp] Include Variant.h where CVariant is used
+- [`e4469d61`](https://github.com/xbmc/xbmc/commit/e4469d61dc7ec8510d5031d3db2b32ab9ed8e822) [Video][ContentGeometry] Rest at the raster stated for a playback
+- [`bb9935fc`](https://github.com/xbmc/xbmc/commit/bb9935fc8b39eaf9acefa01f442f6e713a33816d) [music][view] Honour the order of artist smart playlists
+- [`c26b64c7`](https://github.com/xbmc/xbmc/commit/c26b64c73a8115b80a68eac1dacf58c284c0cb42) [SmartPlaylistDirectory] Don't sort lists by label that aren't grouped
+- [`09037e22`](https://github.com/xbmc/xbmc/commit/09037e228220a7612e89ed928b6063d6e632769c) [SmartPlaylistDirectory] Honour random order of grouped lists
+- [`0884cd9e`](https://github.com/xbmc/xbmc/commit/0884cd9ea673cf9e15e9fd75d749ec6a2945884d) [music][video][view] Honour random order of grouped smart playlists
+- [`b2bdf69e`](https://github.com/xbmc/xbmc/commit/b2bdf69e9d0435fc7685b467400b4b74726e498f) [SmartPlaylistDirectory] Apply the limit to random grouped lists
+- [`41a45439`](https://github.com/xbmc/xbmc/commit/41a454395d28db2ddf406e1d9352af34ee6798cb) [VideoPlayer] Preserve interpolated audio start PTS for PLAYER_STARTED
+- [`4030042f`](https://github.com/xbmc/xbmc/commit/4030042ff0b91c72b5d707f94b4bda195b3aa206) [depends] Fix --enable-ccache disabling ccache
+- [`bba98feb`](https://github.com/xbmc/xbmc/commit/bba98feb2193c99bf514a5d7f5427287e46831fb) [depends] freetype2: link HarfBuzz instead of loading it at runtime
+- [`6b7cd523`](https://github.com/xbmc/xbmc/commit/6b7cd523f71195f5aeb8e03fceaa8dd3e92b44b1) [depends] libgpg-error: use the matching Android lock object header
+- [`1b4dfb55`](https://github.com/xbmc/xbmc/commit/1b4dfb556c959c633b1092d8f409265dce7c116a) [depends] Fix rustup, cargo-c and libdovi rebuilding every time
+- [`2b72b24e`](https://github.com/xbmc/xbmc/commit/2b72b24e9a8b0d11d97ad290a3f60f0bcbb8d040) [depends] samba-gplv3: depend on libiconv
+- [`624ae0b7`](https://github.com/xbmc/xbmc/commit/624ae0b719dcf6b8bad7ca651e1ab1c4b9aa2a12) [depends][native] Add missing expat and tar build dependencies
+- [`45be468c`](https://github.com/xbmc/xbmc/commit/45be468c86fa1647070ba605313abc55a03edc8d) [depends] Remove options unknown to the bundled versions
+- [`e8ce31e0`](https://github.com/xbmc/xbmc/commit/e8ce31e04a074b750dd5632e4890165cc9dd590e) [depends] Add missing files to freetype2 and gnutls DEPS
+- [`159e5738`](https://github.com/xbmc/xbmc/commit/159e5738d0a98efa3ddc1f8efa325c39496ac10c) [depends] ffmpeg: fix dropped and overridden configure options
+- [`605ba0ef`](https://github.com/xbmc/xbmc/commit/605ba0ef741fcd186510fb80a3b347f665f89285) [depends] samba-gplv3: pass the libiconv prefix
+- [`ccb8ce2f`](https://github.com/xbmc/xbmc/commit/ccb8ce2febd8c6840812446afbcf0983126405dc) [depends] waylandpp: fix rebuild on every make
+- [`33717e76`](https://github.com/xbmc/xbmc/commit/33717e76ec0c3e5e876c58eec4037eca5c72c408) [depends] Don't build dependencies nothing uses
+- [`671d8b08`](https://github.com/xbmc/xbmc/commit/671d8b085ae49b0013efdcad183089f7c39111c3) [depends] sqlite3: drop unused CXXFLAGS define
+- [`c03e6c5b`](https://github.com/xbmc/xbmc/commit/c03e6c5bdd72dfedc2e49de54e43772399b656cd) [Video][Bluray] Name the kind of a playlist's default streams
+- [`214a79e8`](https://github.com/xbmc/xbmc/commit/214a79e8265d89990731414f73a3f0367adee775) [PVR][recordings] Lock the video database while deleting metadata
+- [`30003a2e`](https://github.com/xbmc/xbmc/commit/30003a2e06b01ccd434f83f75f91cf2584b968eb) [JSON-RPC] Let a handler fail for a declared reason
+- [`f8580f41`](https://github.com/xbmc/xbmc/commit/f8580f413dcca70c6d995525e2032f002fedb277) [interfaces] Give what an announcement event carries as data
+- [`ab6fd7f9`](https://github.com/xbmc/xbmc/commit/ab6fd7f9785faf87704da78f41027cad5d7025f1) [NFS] Read a folder's listing from the server each time.
+- [`33de5701`](https://github.com/xbmc/xbmc/commit/33de5701a8a46456be6e74037835b3958434e4aa) [PVR][recordings] Open the video database only once
+- [`bcc7189f`](https://github.com/xbmc/xbmc/commit/bcc7189f2b451fc3ea2506ba909aad0909f5c0d2) [cmake] FindASS: fix libass assembly detection
+- [`d2ebf00b`](https://github.com/xbmc/xbmc/commit/d2ebf00b2bd41f2e9ff4059a6b94df2cdc266724) [VideoPlayer] Read a video's HDR10+ and Dolby Vision layer from its keyframe.
+- [`52d4e079`](https://github.com/xbmc/xbmc/commit/52d4e079cb86a9f49d636d6fbf08fca7ac8fe4e8) [VideoInfoScanner] Use an edition in a movie's folder name as its version
+- [`86884af1`](https://github.com/xbmc/xbmc/commit/86884af1932bfc1cda16c785a948557925f12a64) [Dialogs] Keep the native keyboard dialog open until its thread is done
+- [`d19441a5`](https://github.com/xbmc/xbmc/commit/d19441a5ace357690f86650c7e94e9d592ed05e6) [posix] WS-Discovery: don't busy-loop when sendto fails
+- [`11d5c30f`](https://github.com/xbmc/xbmc/commit/11d5c30fc93932d4ef9ca0510a239f17443a2e09) [ios] declare published Bonjour service types in Info.plist
+- [`3e4ff155`](https://github.com/xbmc/xbmc/commit/3e4ff155b4f7489571a2e01a18d92f5825e50557) [posix][smb] Make each call on its libsmbclient context, with thread support.
+- [`12b5801e`](https://github.com/xbmc/xbmc/commit/12b5801ed0063912f5e536661736214fe0c8b5ce) [depends][python3] Do not import _scproxy on tvOS
+- [`58619f70`](https://github.com/xbmc/xbmc/commit/58619f705458785ab0635b8304c1674c5328e026) [depends] python3: drop stale configure module overrides
+- [`3fabfe4d`](https://github.com/xbmc/xbmc/commit/3fabfe4dbc567f73e551d97b435719a715a452c8) [depends] Remove dead entries from target config.site
+- [`a2bb215e`](https://github.com/xbmc/xbmc/commit/a2bb215ef439b6e2f5d8cb42b64fcc29969188ed) [cmake][wasm] stage the splash image in the package
+- [`779cc07b`](https://github.com/xbmc/xbmc/commit/779cc07b167e3e617cb8f4516837a7bf58c95fef) [cmake] Change binary addon repo branch to Q.
+- [`f2411449`](https://github.com/xbmc/xbmc/commit/f2411449c918cc411e01ae5f4b41293bbdac5b4b) [WASM] Bump the Emscripten SDK to 7.0.1
+- [`4fc5e44b`](https://github.com/xbmc/xbmc/commit/4fc5e44b3625ce1f565a29e3d9f263712ae60757) fixup! tools/wasm: serve https with --cert and --key
+- [`197bdde8`](https://github.com/xbmc/xbmc/commit/197bdde8f149d221cf8f3ce028600239332dbb3a) fixup! [windowing][wasm] Render at the display's device pixel resolution
+- [`c166674d`](https://github.com/xbmc/xbmc/commit/c166674d87d727667329ad5c31383e5e428b1397) Merge pull request #30959 from ksooo/bin-addon-repo-q
+- [`8eb9f0c6`](https://github.com/xbmc/xbmc/commit/8eb9f0c64449838ed62517685f933117a2d11d0d) Merge pull request #30826 from xbmc/buildsteps/wasm-package-target
+- [`979d27eb`](https://github.com/xbmc/xbmc/commit/979d27ebb81b12e8a6dee6572a5e4eddb74cf3ec) [depends][libmicrohttpd] Fix version in Windows CMake patch
+- [`76595ce7`](https://github.com/xbmc/xbmc/commit/76595ce778148cacd4f8e1f4f88fb0e5b37e2d7c) [Estuary] Replace script.embuary.info with script.skin.info.service
+- [`d7fa7081`](https://github.com/xbmc/xbmc/commit/d7fa70811ebc930ee6a7b34b8395f9e7dcdc7507) Merge pull request #30954 from keithah/claude/tvos-python-scproxy-8f2723
+- [`49d89d3d`](https://github.com/xbmc/xbmc/commit/49d89d3d6f0a5e29d5dc5bfb53623ffe45a1a544) Merge pull request #30914 from keithah/ios-wsdiscovery-zeroconf
+- [`1a7d84e5`](https://github.com/xbmc/xbmc/commit/1a7d84e58bbefe05a3074c9a4ddc4e003af0cc39) Merge pull request #30960 from clementperon/upstream/wasm-emscripten-7.0.1
+- [`897a785e`](https://github.com/xbmc/xbmc/commit/897a785e59235d59a8efd72ff0733bba371a3485) [depends][python3] Build tvOS as a real Python platform
+- [`37e90caa`](https://github.com/xbmc/xbmc/commit/37e90caa1b6f299b88d73ee41a9305f4b2e7af66) [posix][smb] Give each server a libsmbclient context with its own lock and lifetime.
+- [`7360feb6`](https://github.com/xbmc/xbmc/commit/7360feb679ca02bbebd97c8b0557484261e613a5) [posix][smb] Let a server have several libsmbclient contexts, used at once.
+- [`fd60f695`](https://github.com/xbmc/xbmc/commit/fd60f6952226077fb386d97831e7c453fc7b9db9) Merge pull request #30867 from 78andyp/hdr-details-bitstream
+- [`e7dcd0e1`](https://github.com/xbmc/xbmc/commit/e7dcd0e1739369a16c9c4d999fd99469e2304364) Merge pull request #30928 from sundermann/depends-unused-build-deps
+- [`6b1a3336`](https://github.com/xbmc/xbmc/commit/6b1a33362a5951942ef54a7d92bdcdd6d45194a4) Merge pull request #30856 from lrusak/wasm-serve-https
+- [`21052304`](https://github.com/xbmc/xbmc/commit/210523041f789af58c09f4789de037165ef5061e) [WASM] Relink when a preloaded data file changes
+- [`94d1f7b2`](https://github.com/xbmc/xbmc/commit/94d1f7b2d4c20a99f5e278bcf461905aea23220b) Merge pull request #30939 from 78andyp/nfs-listing-uncached
+- [`5065bf8d`](https://github.com/xbmc/xbmc/commit/5065bf8dc30d2d7359645d0ec26d1ddd96f0aae5) Merge pull request #30949 from kontell/fix/29975-native-keyboard-close
+- [`6d66c66d`](https://github.com/xbmc/xbmc/commit/6d66c66db7d6270e922fc938b72e4ac4bee2a5e2) Merge pull request #30970 from clementperon/upstream/wasm-preload-link-deps
+- [`0db73902`](https://github.com/xbmc/xbmc/commit/0db7390223cd2f79b20ee5b312b1634eb576ba54) Replace script.embuary.info with script.skin.info.service
+- [`b441ba6d`](https://github.com/xbmc/xbmc/commit/b441ba6d5ac4a8534b1de3a73a3e630776639ae5) Update strings.po
+- [`9d4b95d0`](https://github.com/xbmc/xbmc/commit/9d4b95d0f910da8fb0afb2169e367a945f321dab) Update Home.xml
+- [`490dc517`](https://github.com/xbmc/xbmc/commit/490dc517e32e600cc99ddbfc3c81cf8abb055f51) Merge pull request #30956 from sundermann/depends-config-site-dead-hacks
+- [`b5ee6471`](https://github.com/xbmc/xbmc/commit/b5ee64714a89354475c70517772a6c91769b2f52) Merge pull request #30926 from sundermann/depends-unused-options
+- [`225b3d0d`](https://github.com/xbmc/xbmc/commit/225b3d0d60e82e1e87e4b82b0b7a8dd5a4723e3f) Merge pull request #30924 from sundermann/depends-missing-deps
+- [`af128d01`](https://github.com/xbmc/xbmc/commit/af128d01a31ad9afb56d676bb2082a4121b3e647) Merge pull request #30922 from sundermann/depends-rust-stamps
+- [`db4004e6`](https://github.com/xbmc/xbmc/commit/db4004e67b662dafb959cd6f38518583b381f4b0) Merge pull request #30921 from sundermann/depends-samba-gplv3-iconv-dep
+- [`99861fbd`](https://github.com/xbmc/xbmc/commit/99861fbd7688cb6c5a331c3d087111c11a3ffa6c) Merge pull request #30920 from sundermann/depends-native-expat-tar-deps
+- [`4076b606`](https://github.com/xbmc/xbmc/commit/4076b6060da08fe6ffc45daed242861e79f16875) Merge pull request #30919 from sundermann/depends-libass-asm
+- [`023e39ae`](https://github.com/xbmc/xbmc/commit/023e39ae1a8dc817a34f83cb4ee8b2594e8c68f6) Merge pull request #30925 from sundermann/depends-ffmpeg-options
+- [`8d7ec82c`](https://github.com/xbmc/xbmc/commit/8d7ec82c15b6dabfb063472a4cb5a9955df8ce0d) [depends] libinput: set meson buildtype
+- [`77397fc3`](https://github.com/xbmc/xbmc/commit/77397fc37ade78dc6ef501f53133dc82573047b2) [depends] libplist: drop unused CFLAGS override
+- [`a1ed36b9`](https://github.com/xbmc/xbmc/commit/a1ed36b923922b2985a89aadc6004de0dba283f8) [depends] Fix clean target of meson packages
+- [`34def6c2`](https://github.com/xbmc/xbmc/commit/34def6c2d31dced340d25048aad977d3d46789b6) [depends] Remove unused configure options and variables
+- [`ab0ff91b`](https://github.com/xbmc/xbmc/commit/ab0ff91bde81a2ecfe192ce4cc37519b900e0f29) [depends] Use SED_FLAG for in-place sed edits
+- [`21653dab`](https://github.com/xbmc/xbmc/commit/21653dab99476fb94d848d72cb721cddaa84c331) Merge pull request #30890 from sundermann/webos-refresh-mhz
+- [`f8c8fe17`](https://github.com/xbmc/xbmc/commit/f8c8fe1707e80f372d8719adda17f41d17da339c) Merge pull request #30849 from sunlollyking/games-motion-sensors
+- [`3aa81ea0`](https://github.com/xbmc/xbmc/commit/3aa81ea054ba39b6a6f58c2d4e0cc4f11c097efb) Merge pull request #30968 from keithah/claude/tvos-python-real-host-8f0eaf
+- [`b84d1c2d`](https://github.com/xbmc/xbmc/commit/b84d1c2d8857afa7fee2f0d11875916c1f4247a3) Merge pull request #30967 from keithah/win-libmicrohttpd-version
+- [`e89d82b2`](https://github.com/xbmc/xbmc/commit/e89d82b295c672373eae5917b186d90b56054366) Merge pull request #30194 from sasha-spb-ru/fix-smartplaylist-order
+- [`d223b24b`](https://github.com/xbmc/xbmc/commit/d223b24b305c7fe496e746199730612eb011a0d4) Merge pull request #30865 from malard/cleanup-sweep-2
+- [`f3c565b2`](https://github.com/xbmc/xbmc/commit/f3c565b268224fbc2a14d3389cee64108fe92491) Merge pull request #30819 from malard/remove-drive-space-labels
+- [`782958f1`](https://github.com/xbmc/xbmc/commit/782958f188d01593b56c37db7bcb34d250cd4eb9) Merge pull request #30858 from malard/geometry-rest-at-stated-raster
+- [`af09c055`](https://github.com/xbmc/xbmc/commit/af09c0557d034e1b467951bd70818d83c81271e4) Merge pull request #30862 from malard/fix-embedded-fanart-primary
+- [`6e286895`](https://github.com/xbmc/xbmc/commit/6e286895f66c682dca563310dfb837c76518dcae) Merge pull request #30813 from malard/slice-cleanup-sweep
+- [`3ce339b3`](https://github.com/xbmc/xbmc/commit/3ce339b3e498526aba9c9fc10d09248c64e41aeb) Merge pull request #30815 from malard/slice-settings-level
+- [`5452dffb`](https://github.com/xbmc/xbmc/commit/5452dffb64c9793bb8ac799d5d83a37de43495f2) Merge pull request #30717 from malard/test-reenable-disabled
+- [`3ca18aa5`](https://github.com/xbmc/xbmc/commit/3ca18aa512be51b00fac8da8091a7331e4ba0736) Merge pull request #30825 from lrusak/fix-overloaded-virtual
+- [`b3874527`](https://github.com/xbmc/xbmc/commit/b3874527d340edd295ee8e6d373b865a20cee4ec) [PlayListPlayer] Reset before playing a single untyped item
+- [`618b92aa`](https://github.com/xbmc/xbmc/commit/618b92aa58f419fd3cd29bf159f0ec529039c2bd) Merge pull request #30569 from MikeSiLVO/estuary-skin-info-service
+- [`555dc5a6`](https://github.com/xbmc/xbmc/commit/555dc5a620a5a047200773881267f52b10d358a1) Merge pull request #30945 from 78andyp/edition_folder
+- [`8a223b28`](https://github.com/xbmc/xbmc/commit/8a223b28a5861d3322c40c8b6a69bb0b3c485604) Merge pull request #30946 from 78andyp/smb-context-pool
+- [`b99ef729`](https://github.com/xbmc/xbmc/commit/b99ef72925037071cc232261612828b9a7583ce0) Merge pull request #30977 from sundermann/depends-libinput-buildtype
+- [`ae896536`](https://github.com/xbmc/xbmc/commit/ae8965361b1d125f19098db0731a3c0ec4dd24e2) Merge pull request #30955 from sundermann/depends-python3-stale-modules
+- [`464dbbc4`](https://github.com/xbmc/xbmc/commit/464dbbc4d3258e39172bbdabe551e5a920a6eb28) Merge pull request #30929 from sundermann/depends-sqlite3-cxxflags
+- [`f9b5e141`](https://github.com/xbmc/xbmc/commit/f9b5e141bc9cfdd3deca96a7fd7d28cc4c866833) Merge pull request #30927 from sundermann/depends-samba-gplv3-iconv-path
+- [`b7e5ba11`](https://github.com/xbmc/xbmc/commit/b7e5ba11e40405d81fd9623b2820b1a177c41562) Merge pull request #30918 from sundermann/depends-enable-ccache
+- [`c336ab77`](https://github.com/xbmc/xbmc/commit/c336ab7794e7d510352a9ed414dcf36e8cdd99ea) Merge pull request #30916 from sundermann/depends-freetype-harfbuzz-static
+- [`44707c72`](https://github.com/xbmc/xbmc/commit/44707c724cbae01a0f95e7385c1870f87fffb37a) Merge pull request #30882 from sundermann/depends-libzip-nocrypto
+- [`0dd6dc8e`](https://github.com/xbmc/xbmc/commit/0dd6dc8e62f024d903745dc1d130ae1453d39f5c) Merge pull request #30999 from keithah/playlistplayer-stale-stop-master
+- [`017f73a4`](https://github.com/xbmc/xbmc/commit/017f73a451ae4b1b866ffd3ca00aa66e217cc8dc) [playlists][application] Replace CPlayListPlayer with CApplicationPlayLists
+- [`75ced1f7`](https://github.com/xbmc/xbmc/commit/75ced1f7f40517478c4447f4aea6734b09ec947f) [JSON-RPC] Port the v14 Player and Playlist handlers to the playlists
+- [`b4521153`](https://github.com/xbmc/xbmc/commit/b45211530de9454af5655267b448fd1a21364b9c) [Estuary][xbmc.gui] Show next with VideoPlayer.HasNext and bump xbmc.gui
+- [`cf6981b0`](https://github.com/xbmc/xbmc/commit/cf6981b0146209c040ae3d0ce2e9ed91fff2ffd2) [playlists] Correct comments, drop dead code, bump xbmc.python
+- [`10cb3d7d`](https://github.com/xbmc/xbmc/commit/10cb3d7db27171647939d56228ce8c6fca7ca4e0) [playlists] Fix the regressions found in review
+- [`e52f9729`](https://github.com/xbmc/xbmc/commit/e52f97298f06ca426a7fa7d1528fb21188bc82f4) [playlists] Fix two more regressions found in review
+- [`3e9bb4a1`](https://github.com/xbmc/xbmc/commit/3e9bb4a1441e0690826156e571fd57aa349d66a4) [playlists] Format the lines this change wrote
+- [`a7c9051e`](https://github.com/xbmc/xbmc/commit/a7c9051ed98fad475762ecbf0ad336101c27c0ba) Merge pull request #30850 from Snuffpig/fix/audio-start-pts-interpolated
+- [`88f2b3eb`](https://github.com/xbmc/xbmc/commit/88f2b3eb7117b189aa3501ee10370a0360a74f62) Merge pull request #30700 from alephnot/pr/videoplayer-waitforcompletion
+- [`be09e74f`](https://github.com/xbmc/xbmc/commit/be09e74f4c738ab3248b1a088ff0f850836cfe0f) Merge pull request #30866 from malard/playlists-application-playlists
+- [`67e73828`](https://github.com/xbmc/xbmc/commit/67e73828df068d73954ee85030a3e94d08ff2c07) Merge pull request #30812 from malard/slice-language-leftovers
+- [`ce28df96`](https://github.com/xbmc/xbmc/commit/ce28df968fbceb948418a794f56f82ddb72ca9ca) Merge pull request #30930 from malard/disc-languages-name-stream-kind
+- [`da5c1109`](https://github.com/xbmc/xbmc/commit/da5c1109cf933fcf4c921c2a55fe02096fa4cca9) Merge pull request #30932 from malard/pvr-recordings-database-lock
+- [`649f1b02`](https://github.com/xbmc/xbmc/commit/649f1b023949a8480f7b4f114cef8a95bd61625c) [video][CVideoDatabase] List recently added videos by type
+- [`ff79a660`](https://github.com/xbmc/xbmc/commit/ff79a660557087ea7e36276654ab5a8fd7e1c745) [video] Test each recently added type and read totals as ints
+- [`8fb28917`](https://github.com/xbmc/xbmc/commit/8fb289174b121acb0bd3cec4e5b4f368fcd15210) Merge pull request #30935 from malard/jsonrpc-failure-reasons
+- [`eb567594`](https://github.com/xbmc/xbmc/commit/eb56759440cb1b4bc94c9ea2aa5e0fc3529f0173) Merge pull request #30817 from malard/video-recently-added-by-type
+- [`9d1fdd13`](https://github.com/xbmc/xbmc/commit/9d1fdd137a1ac8f96752cd4a0e4cdd56b20826c7) Merge pull request #30854 from lrusak/wasm-hidpi
+- [`f93786e3`](https://github.com/xbmc/xbmc/commit/f93786e3239b584fce627883b4448ab1ef9eecd3) Merge pull request #30917 from sundermann/depends-libgpg-error-android-lockobj
+- [`5a362cc5`](https://github.com/xbmc/xbmc/commit/5a362cc550c18490d275a5ae7119188dd308c76d) Merge pull request #29740 from DecalicatanDecalicatan/Estuary_Embuary_Info_radiobuttons
+- [`47e53684`](https://github.com/xbmc/xbmc/commit/47e536842295538d244ec5c19c5d6dcba0d72225) Merge pull request #30936 from malard/announcement-event-data
+- [`d23ad488`](https://github.com/xbmc/xbmc/commit/d23ad48891ffad553e052d8249216756fa30e0ec) Merge pull request #30923 from sundermann/depends-waylandpp-libdylib
+- [`15139f3f`](https://github.com/xbmc/xbmc/commit/15139f3f7e0fdc28ffd41f9b451b763191c0efa5) Merge pull request #30975 from sundermann/depends-libplist-visibility
+- [`83f21ea2`](https://github.com/xbmc/xbmc/commit/83f21ea24afc8a5a207c13d8c53a045da9fd1386) Merge pull request #30979 from sundermann/depends-meson-clean
+- [`cd4eefa5`](https://github.com/xbmc/xbmc/commit/cd4eefa5a90a0de8775691baed4585b2a5fe001d) Merge pull request #30976 from sundermann/depends-unused-configure-options
+- [`a572ce8f`](https://github.com/xbmc/xbmc/commit/a572ce8f06ec6a8989997792f8d302f92e534743) Merge pull request #30978 from sundermann/depends-sed-inplace
+- [`12432b7d`](https://github.com/xbmc/xbmc/commit/12432b7d9cb6e214fa5318f93db6cdea5640657d) Merge pull request #30391 from heitbaum/ftp
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/ad81c76a...12432b7d)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261202-12432b7d-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261130-ad81c76a
 
 **Homebrew Version:** `23.26.334`
