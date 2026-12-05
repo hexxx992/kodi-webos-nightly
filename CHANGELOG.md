@@ -1,5 +1,73 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261204-93786e1a
+
+**Homebrew Version:** `23.26.338`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-05 11:43:01 PST`
+
+**Commits:** 50
+
+### All Commits
+
+- [`11b18a01`](https://github.com/xbmc/xbmc/commit/11b18a01859ceb66ba7fdc088f60b9fa1205c0ad) [guilib] Keep thin vertical quads visible
+- [`fbd28c77`](https://github.com/xbmc/xbmc/commit/fbd28c77929fec352de285ce25e445da7238f705) [dialogs] Release GUI locks while waiting on a busy job
+- [`cf3ca7c1`](https://github.com/xbmc/xbmc/commit/cf3ca7c156befed45968d1ee97fd4f80fa8b419a) [RetroPlayer] Keep a game in SDR when its video filter can't be loaded
+- [`cfe75adb`](https://github.com/xbmc/xbmc/commit/cfe75adb34490b4d901a91c1d59c16bdbfb66808) [buildsteps] freebsd: build the internal SWIG
+- [`3fadc3dc`](https://github.com/xbmc/xbmc/commit/3fadc3dcbe52725a4e8862be0b316932e7c4d1d8) [cmake] Look for FreeBSD pkg-config files in libdata/pkgconfig
+- [`90657e1f`](https://github.com/xbmc/xbmc/commit/90657e1fbcc2d022e9ace7628d5f11ee3c6b236d) [cmake] Map the amd64 CPU to the x86_64 meson cpu family
+- [`3f3d8121`](https://github.com/xbmc/xbmc/commit/3f3d81214912368866bf6b925d419192fc576033) [utils] Fall back to CLOCK_MONOTONIC without CLOCK_MONOTONIC_RAW
+- [`1dae049e`](https://github.com/xbmc/xbmc/commit/1dae049e8c736ddaea300953666e91a328b5c683) Replace deprecated zip_get_num_files function
+- [`1b324b24`](https://github.com/xbmc/xbmc/commit/1b324b24bebb1ba3494521a0c44702fe70e0bf7d) RetroPlayer: Fix log spam
+- [`50add9b4`](https://github.com/xbmc/xbmc/commit/50add9b4b2d291327092bcb3f4b87174e32664cd) [GLES] Fix nullptr crash in when field rendering with FAST scalers
+- [`d58f5955`](https://github.com/xbmc/xbmc/commit/d58f59558604cc0e1f6d5f11c664f55e194f9207) [Android] Look for a supported launcher among those installed
+- [`c41d0af9`](https://github.com/xbmc/xbmc/commit/c41d0af988edf4e1f3474a274f2447ae7a8a61d9) [depends] Build OpenSSL with assembly
+- [`11da2715`](https://github.com/xbmc/xbmc/commit/11da2715d81b23cf195d0ec1a7afb42947f658f6) [depends] Remove the gplv3 option
+- [`67ec26fd`](https://github.com/xbmc/xbmc/commit/67ec26fd7bef7b1279db55de8e0d97bd5d05b311) [depends] Rename samba-gplv3 and libcdio-gplv3
+- [`b96fd2ad`](https://github.com/xbmc/xbmc/commit/b96fd2ad74755c93d6622922712b591aed0f6fa2) [docs] Remove --enable-gplv3 from the depends options
+- [`3a69bac6`](https://github.com/xbmc/xbmc/commit/3a69bac60c9dfbf3660b68c9ccc779fb0ac81e00) [PVR] CPVRTimers: Do not notify timer states without a text
+- [`7a6c0f2c`](https://github.com/xbmc/xbmc/commit/7a6c0f2c3abd94096dc44a02cfa0fc4de59c23e9) [PVR] Keep EPG changes queued by clients when the PVR manager starts
+- [`fb6134c8`](https://github.com/xbmc/xbmc/commit/fb6134c8d92afd166fbe312dc7f71faf229dfcea) [PVR] Apply queued EPG tag changes in batches per EPG
+- [`2abcb4e9`](https://github.com/xbmc/xbmc/commit/2abcb4e942af4b57383b111eda9f8704f6c087b0) [PVR] EPG container: Don't wait between cycles while tag changes are queued
+- [`6da0687f`](https://github.com/xbmc/xbmc/commit/6da0687f293d3c1cfd4f5dc89046b9a18d404352) Merge pull request #30973 from kontell/fix/android-channel-launcher
+- [`3ce9d5ca`](https://github.com/xbmc/xbmc/commit/3ce9d5ca05204c2880c470cc5e7c92476311d337) Merge pull request #30989 from joseluismarti/zip_deprecated
+- [`10f112eb`](https://github.com/xbmc/xbmc/commit/10f112eb4af7e3b9163eb075ebe7468be09f7dd9) Revert "[playlists] Format the lines this change wrote"
+- [`e92d607a`](https://github.com/xbmc/xbmc/commit/e92d607ae9aff6336fc30aca16aacafb6b38ca2a) Revert "[playlists] Fix two more regressions found in review"
+- [`2908f125`](https://github.com/xbmc/xbmc/commit/2908f125c9245b8dee01a8cab54108e69d8f78e9) Revert "[playlists] Fix the regressions found in review"
+- [`659e41e4`](https://github.com/xbmc/xbmc/commit/659e41e4c8cb97b6d95c8d5c2bb1af0dda5bd766) Revert "[playlists] Correct comments, drop dead code, bump xbmc.python"
+- [`fadbaa20`](https://github.com/xbmc/xbmc/commit/fadbaa20f93dbe2579e9fcd5c525231dbae71b04) Revert "[Estuary][xbmc.gui] Show next with VideoPlayer.HasNext and bump xbmc.gui"
+- [`38794901`](https://github.com/xbmc/xbmc/commit/38794901b889cb71072d70524e6a12c6fabc9c50) Revert "[JSON-RPC] Port the v14 Player and Playlist handlers to the playlists"
+- [`fb4b5ecc`](https://github.com/xbmc/xbmc/commit/fb4b5eccf7c6aa237540ce2f69fecb3988eef8dd) Merge pull request #31017 from larena1/fix/pvr-empty-timer-notification
+- [`d40a96a6`](https://github.com/xbmc/xbmc/commit/d40a96a695a28175d4e170bfb64c7c34cd098baf) Revert "[playlists][application] Replace CPlayListPlayer with CApplicationPlayLists"
+- [`98bc95f8`](https://github.com/xbmc/xbmc/commit/98bc95f80680581c7fbee8d60262a68fb09e6ea6) Merge pull request #31036 from garbear/revert-30866
+- [`90a5269e`](https://github.com/xbmc/xbmc/commit/90a5269e831727f1304199538c5493cc6cd2303c) Merge pull request #31020 from savek-cc/pvr-epg-keep-queued-changes
+- [`18ace139`](https://github.com/xbmc/xbmc/commit/18ace139de03bc6a3a5f34d0b90ab2baa3bcd0c3) Merge pull request #30987 from savek-cc/pvr-epg-batch-tag-changes
+- [`10c6db34`](https://github.com/xbmc/xbmc/commit/10c6db34fd7c386a4be806366dc88ca0f41aa7d0) Merge pull request #31013 from sundermann/depends-remove-gplv3-option
+- [`dc7d306b`](https://github.com/xbmc/xbmc/commit/dc7d306beace11f1e7aa872149e0d6c2525e70bc) Merge pull request #30984 from lrusak/freebsd-internal-swig
+- [`20f7c2e6`](https://github.com/xbmc/xbmc/commit/20f7c2e6e0c142cbb7f2d198973d7edc5eb6a158) Merge pull request #29938 from kel-mo/gui-thin-quad-push
+- [`5c488c5a`](https://github.com/xbmc/xbmc/commit/5c488c5ad49250c43e227731c294a52ad79dc696) [PVR] Fix crash on exit after an aborted PVR manager start
+- [`068bde7c`](https://github.com/xbmc/xbmc/commit/068bde7ca61c3957e242e38541859f7b6d461852) Merge pull request #30809 from smp79/fast-scalers-nullptr
+- [`684214f5`](https://github.com/xbmc/xbmc/commit/684214f5f3c26d7c80b7c073c2cc840951d89f26) Merge pull request #30801 from popcornmix/busy-dialog-unlock
+- [`f9c262b3`](https://github.com/xbmc/xbmc/commit/f9c262b31a1678a4ad93e87376ede6829999ea6a) Merge pull request #30881 from sundermann/depends-openssl-asm
+- [`f29fbc15`](https://github.com/xbmc/xbmc/commit/f29fbc15eb8ab48a7bf4681dc737b53b6b78545c) [docs] Note that Kodi is tested with BrowserStack
+- [`f8a460e5`](https://github.com/xbmc/xbmc/commit/f8a460e530d6e1692d03fd1909d103786c737447) [docs] Include the full GPL-2.0 text in LICENSE.md
+- [`aeadd2d8`](https://github.com/xbmc/xbmc/commit/aeadd2d89e4e70485f68a638b3c8bb688d2d1935) [docs] Include the full GPL-2.0 text in LICENSE.md
+- [`4321206f`](https://github.com/xbmc/xbmc/commit/4321206fdcf895b4491e2ec6b4ce1fb51e16e0f6) [docs] Include the full GPL-2.0 text in LICENSE.md
+- [`aa0ccd2c`](https://github.com/xbmc/xbmc/commit/aa0ccd2c77e419f9e6db6951edb7bbdb682340f3) Merge pull request #31055 from xbmc/docs/browserstack-acknowledgement
+- [`825872c1`](https://github.com/xbmc/xbmc/commit/825872c1131578bd1eb53299b82433ea143440ab) Merge pull request #31056 from xbmc/docs/full-gpl-license-text
+- [`e54f240d`](https://github.com/xbmc/xbmc/commit/e54f240d1daf794e7be9b8ef0ea95f21e8d4ace4) [profiles] Let services stop before taking the profile lock
+- [`449c5335`](https://github.com/xbmc/xbmc/commit/449c533594d4eb3c4b19e2e37ea20fb4333b4510) Merge pull request #31053 from savek-cc/pvr-client-destroy-not-ready
+- [`f46c3e93`](https://github.com/xbmc/xbmc/commit/f46c3e93975e10089882417f2f258ffcd9022bdd) Merge pull request #30992 from garbear/rp-log-spam
+- [`6addfb96`](https://github.com/xbmc/xbmc/commit/6addfb9615216016ed1015def4327bb0df5c92d5) Merge pull request #30669 from sunlollyking/profiles-stop-services-first
+- [`93786e1a`](https://github.com/xbmc/xbmc/commit/93786e1aee89b75f41ec4ecf5b006f87eb81ca3a) Merge pull request #30832 from sunlollyking/retroplayer-hdr-failed-filter
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/12432b7d...93786e1a)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261204-93786e1a-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261202-12432b7d
 
 **Homebrew Version:** `23.26.336`
