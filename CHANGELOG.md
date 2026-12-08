@@ -1,5 +1,54 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261206-0b6d749a
+
+**Homebrew Version:** `23.26.340`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-07 17:01:37 PST`
+
+**Commits:** 31
+
+### All Commits
+
+- [`63eca06b`](https://github.com/xbmc/xbmc/commit/63eca06bf5bc6cbbf2699f6f582344f292beadac) [FileItemList] Free cleared items outside the list lock
+- [`d2e31d0e`](https://github.com/xbmc/xbmc/commit/d2e31d0e0e9b8927452b3cbe2adda709d2092f2b) [guilib] Give each thread its own control group ID collector
+- [`46d116c2`](https://github.com/xbmc/xbmc/commit/46d116c227f0508d00162c974bb381635bfe0fd8) [GUIMediaWindow] Read the list size once in GetCurrentListItem
+- [`1c8d6238`](https://github.com/xbmc/xbmc/commit/1c8d62385cb9f295fc70e112e2e8a2febb3ac17b) [Wayland] Don't set a source rectangle on the main surface viewport
+- [`0db3dfe1`](https://github.com/xbmc/xbmc/commit/0db3dfe1e93b5530424d5ef215fe006a2d5cceb8) [Application] Don't schedule a skin reload while Kodi stops
+- [`0489e2a0`](https://github.com/xbmc/xbmc/commit/0489e2a0a712c9341dd162144ad3476862870ec1) [AudioEngine][ActiveAE] Run on the null sink when no sink is registered
+- [`35750737`](https://github.com/xbmc/xbmc/commit/3575073737ed6580a532f5c54c39fc1a194b5a24) [cmake] FindFFMPEG.cmake: remove WITH_FFMPEG
+- [`ddfe0866`](https://github.com/xbmc/xbmc/commit/ddfe086628a643536c7e14ce421027c740b7fd2f) [cmake] FindFFMPEG.cmake: search FFMPEG_PATH first
+- [`8f883188`](https://github.com/xbmc/xbmc/commit/8f88318871d85d199bf1edc9ef0987c6b931bb8f) [VideoPlayer] Only use the Wayland DMA buffer pool with DRM PRIME
+- [`b8df5ed9`](https://github.com/xbmc/xbmc/commit/b8df5ed96413b3a5ea297010a9f2d23244bd277a) Darwin: Forward Game Controller motion samples to joystick input
+- [`f03f67b7`](https://github.com/xbmc/xbmc/commit/f03f67b7e0b5d82bad348eed400bedeb4918a8ea) [VideoPlayer] Hide the DRM PRIME settings on x86 while they are off
+- [`3463d435`](https://github.com/xbmc/xbmc/commit/3463d4350c3ded116368c0d3a32fcff01e801824) [filesystem] Move platform file systems out of the factories
+- [`6ee56481`](https://github.com/xbmc/xbmc/commit/6ee564816edb527de0990b962fce95291482089e) DisplaySettings: rescale calibrations made at another GUI size
+- [`dab33907`](https://github.com/xbmc/xbmc/commit/dab33907feb06898d0e9f8202e39803e328f5b29) [utils] Clear failed buffer mappings before retrying
+- [`9e3be127`](https://github.com/xbmc/xbmc/commit/9e3be127190a2a706ee5f9a9d96171d2c462d700) [EGL] Accept file descriptor zero when importing DMA buffers
+- [`318bfc42`](https://github.com/xbmc/xbmc/commit/318bfc42b516eb6dbe5a46d666677cdd6286029c) [GBM] Fail buffer creation when dma-buf export fails
+- [`167464a5`](https://github.com/xbmc/xbmc/commit/167464a587289dae6ea848e76cd5003f9634722b) [utils] Retry interrupted DMA-BUF sync ioctls
+- [`bf862108`](https://github.com/xbmc/xbmc/commit/bf8621087f55944433351cf07ab83763ac9daaa1) Merge pull request #31067 from garbear/retry-dmabuf-sync
+- [`2bc19a6c`](https://github.com/xbmc/xbmc/commit/2bc19a6c6fd2f0ef97b9c2f4c205c08708bf93bd) Merge pull request #31066 from garbear/fix-gbm-export
+- [`d4580581`](https://github.com/xbmc/xbmc/commit/d458058112ec24d3d9f28ed48c0669d8ca60cff2) Merge pull request #31065 from garbear/fix-dma-buffers
+- [`d03ac72c`](https://github.com/xbmc/xbmc/commit/d03ac72c30b1334980036f5845a0d96b89527122) Merge pull request #30982 from garbear/darwin-motion
+- [`3ca724b2`](https://github.com/xbmc/xbmc/commit/3ca724b200edaf195f1810bfdbb6029eb356e1a8) Merge pull request #29855 from popcornmix/guicalib
+- [`48907594`](https://github.com/xbmc/xbmc/commit/48907594a422b1f7d2028c7d99fb07d849a17a0f) Merge pull request #31001 from clementperon/upstream/filesystem-factory-platform
+- [`92b0d867`](https://github.com/xbmc/xbmc/commit/92b0d8679a266017c93ff1ec1442a1aa69538723) Merge pull request #27570 from lrusak/cmake-ffmpeg
+- [`a3b009ee`](https://github.com/xbmc/xbmc/commit/a3b009ee4e989f96f43dc3189bb27843a125c324) Merge pull request #30827 from lrusak/null-audio-backend
+- [`29909d1f`](https://github.com/xbmc/xbmc/commit/29909d1f8b0ac568bb7800938fa690ccc1443c54) Update translation files (#31002)
+- [`723a5d8a`](https://github.com/xbmc/xbmc/commit/723a5d8ad3b6653595a740b1202f3b74806c2671) Merge pull request #30971 from kel-mo/wayland-dma-pool-gate
+- [`ca69f9fd`](https://github.com/xbmc/xbmc/commit/ca69f9fd70384e68247b1817ee6d7afccc2c1991) Merge pull request #30998 from kel-mo/drmprime-hide-on-x86
+- [`b15f9c72`](https://github.com/xbmc/xbmc/commit/b15f9c7212e7c350fb31343d5082d79d1de9af86) Merge pull request #30904 from kel-mo/skin-reload-stopping
+- [`54a018cd`](https://github.com/xbmc/xbmc/commit/54a018cdd424c26bb5dbf2f5acb3b6d0e46518a6) Merge pull request #30759 from troyfolger/wayland-viewport-source
+- [`0b6d749a`](https://github.com/xbmc/xbmc/commit/0b6d749a4314e3ef76da4bf55dd48582fd984af4) Merge pull request #30735 from kel-mo/list-clear-unlocked
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/93786e1a...0b6d749a)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261206-0b6d749a-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261204-93786e1a
 
 **Homebrew Version:** `23.26.338`
