@@ -1,5 +1,69 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261208-3f76ce43
+
+**Homebrew Version:** `23.26.342`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-09 18:00:34 PST`
+
+**Commits:** 46
+
+### All Commits
+
+- [`8daf55ab`](https://github.com/xbmc/xbmc/commit/8daf55ab32fa8252fece846e1b291e3b0b547a39) cc_decoder708: clamp col_count and pen position to prevent heap out-of-bounds write
+- [`e7c53b5a`](https://github.com/xbmc/xbmc/commit/e7c53b5a28f716d2cfa59b2c7bd892633f472b1f) [Estuary] Hide keyboard suggestions while the text is empty
+- [`3efe2db1`](https://github.com/xbmc/xbmc/commit/3efe2db18a2c34e7ce10bab71839ebc739d30439) DVDFileInfo: check the result of the plain swscale conversion
+- [`9fbc21fc`](https://github.com/xbmc/xbmc/commit/9fbc21fc2a164db4a047863464f02d4cfe5fd710) DVDFileInfo: scale thumbnails bilinear on the plain swscale path
+- [`1d02fdfe`](https://github.com/xbmc/xbmc/commit/1d02fdfec37807ac328d137afa74146126c94ca2) DVDFileInfo: use color managed swscale only for HDR and other gamuts
+- [`3ee9d91c`](https://github.com/xbmc/xbmc/commit/3ee9d91c653067116d43e65fa19fd78e3dce8f6c) [gbm] Tell the display when a game is on screen
+- [`82555db3`](https://github.com/xbmc/xbmc/commit/82555db36be360321abf4052217da106b367d6fa) [VideoPlayer] Give post-processing its own system memory buffers
+- [`18c66ad8`](https://github.com/xbmc/xbmc/commit/18c66ad879a435649e53349f27c478a50a2fca3f) [input] Let the pinch detector follow every touch pointer update
+- [`c621825f`](https://github.com/xbmc/xbmc/commit/c621825f8ac5cedf4085fcff2da22e473b316c5a) [input] Start a multi touch gesture when any of its pointers moves
+- [`90f07317`](https://github.com/xbmc/xbmc/commit/90f0731727cef45aedb7cb67b261a387e475bc0e) [Android] Replace usage of the NDK cpufeatures library
+- [`5604b6a1`](https://github.com/xbmc/xbmc/commit/5604b6a1c7f95cdf607536daee91281f53ea34ad) [input] Keep ignored touch pointers out of the gesture detectors
+- [`3f7084d7`](https://github.com/xbmc/xbmc/commit/3f7084d759b0ceb2946b53cb590b05041d3f9083) [input] Start a new multi touch gesture from where its pointers are
+- [`ce94bc8c`](https://github.com/xbmc/xbmc/commit/ce94bc8c58fd9d89365ee6c5a74e99d78418c72f) [Android] Fix Pillow multi-phase extension loading
+- [`f0e69ea0`](https://github.com/xbmc/xbmc/commit/f0e69ea0b2571a9080a2438550514f2c9b66784d) [network] Test GetIpStr, GetMaskByPrefixLength and IsLocalHost
+- [`593c54d9`](https://github.com/xbmc/xbmc/commit/593c54d9409b00163f972e2bf5633c3443435bad) [network] Move GetIpStr and GetMaskByPrefixLength to KODI::NETWORK
+- [`ca1096a9`](https://github.com/xbmc/xbmc/commit/ca1096a9fe6e220c07dbcaf91035019fc4aae98f) [network] Don't shift by 32 bits for a /0 netmask
+- [`98e96074`](https://github.com/xbmc/xbmc/commit/98e96074e1ea1c0b062caaa654d88239d8c57aa2) [depends] Bump pycryptodome to 4.7.0
+- [`9d3d5a87`](https://github.com/xbmc/xbmc/commit/9d3d5a87d72f544a76fc611fd0f5c23a670cd854) [depends] Bump xz to 5.8.5
+- [`21802354`](https://github.com/xbmc/xbmc/commit/21802354dd2828893aab58f64e034c703ad8d4be) [depends] Bump samba to 4.25.2
+- [`044a06ac`](https://github.com/xbmc/xbmc/commit/044a06ac543be39ace608224cd81bdc0126a8527) [depends] Bump libgpg-error to 1.62
+- [`92e2ed35`](https://github.com/xbmc/xbmc/commit/92e2ed35f4efe54ef289822989f102beadd2e456) [depends] Bump libbluray to 1.5.2
+- [`acc25c17`](https://github.com/xbmc/xbmc/commit/acc25c170ef8814b2917131029542b877fea21fe) [depends] Bump OpenSSL to 3.5.10
+- [`ff5e9893`](https://github.com/xbmc/xbmc/commit/ff5e98934d419793ff7de6e4413e739e057e7e1f) [depends] Bump libdvdread to 7.1.1
+- [`94ef2bcd`](https://github.com/xbmc/xbmc/commit/94ef2bcd509b9cca601ef91ae2f6d2f2c0c81459) Merge pull request #31052 from joseluismarti/pillow
+- [`801b94f7`](https://github.com/xbmc/xbmc/commit/801b94f74618feffc07d94e042b3eedede90d4f9) Merge pull request #31038 from joseluismarti/cpufeatures
+- [`3dd6244e`](https://github.com/xbmc/xbmc/commit/3dd6244e23d6da5dbd44e9b65d5e31b2adfa5bac) Merge pull request #30993 from kel-mo/pp-sysmem-buffers
+- [`4ea49197`](https://github.com/xbmc/xbmc/commit/4ea491973343de0924473b9ea9df60a50e403b19) [network] Rename the ICMP PingHost to IcmpPing
+- [`36f5c506`](https://github.com/xbmc/xbmc/commit/36f5c5062f3eb95026396050062bf820b91c76b3) [network] Take the IcmpPing timeout as std::chrono::milliseconds
+- [`4dcea6ac`](https://github.com/xbmc/xbmc/commit/4dcea6ace155cf8ac81d70d7ecf874c8e93d2a8c) Merge pull request #29544 from TristanInSec/fix/cc708-col-count-oob-write
+- [`b57240b3`](https://github.com/xbmc/xbmc/commit/b57240b36951be6ab8b054f038b51d828c2d7c66) Merge pull request #30350 from sunlollyking/gbm-game-content-type-master
+- [`5e433c28`](https://github.com/xbmc/xbmc/commit/5e433c2807cd89b4f482afd8e4a1f1b0bf1e52dc) Merge pull request #30096 from AnonTester/estuary-keyboard-stale-suggestions
+- [`ed65e5ba`](https://github.com/xbmc/xbmc/commit/ed65e5bab6206409423a4ceca28047a9d57392b7) [posix][smb] Make all calls but reads, writes and seeks one at a time
+- [`f20094a6`](https://github.com/xbmc/xbmc/commit/f20094a64bcad4d6ec3645241348a1ad2eeefbe0) [ActiveAE] Keep the atempo tempo for small sync corrections
+- [`2631c9b7`](https://github.com/xbmc/xbmc/commit/2631c9b7d1ab1b7f5c598a853261951e3ca49dd3) [ActiveAE] Test that the delay stays put while in sync at a tempo
+- [`7d1c779b`](https://github.com/xbmc/xbmc/commit/7d1c779b59561d6146d7069137e915932b64fe34) Merge pull request #31114 from popcornmix/atempo-keep-tempo
+- [`52b6e286`](https://github.com/xbmc/xbmc/commit/52b6e28679c81b7ce9bdbecf55af4024e6fb123f) Merge pull request #31003 from lrusak/network-utils
+- [`03941453`](https://github.com/xbmc/xbmc/commit/03941453c201235c431ca7a200a69a62470b4681) Merge pull request #31004 from lrusak/network-icmp-ping
+- [`22db49d9`](https://github.com/xbmc/xbmc/commit/22db49d980a5e2fff09234ddc403a2d0c2fb79fc) Merge pull request #31030 from lrusak/touch-pinch-update
+- [`3eb85432`](https://github.com/xbmc/xbmc/commit/3eb854325e320e6365bae5e84efeb205e173acfb) [network] Fix the IsLocalHost test after the IcmpPing rename
+- [`401ea9f8`](https://github.com/xbmc/xbmc/commit/401ea9f812576a3f534129117df56fcc20ffe1d1) Merge pull request #31138 from lrusak/network-test-icmpping-fix
+- [`d3015eca`](https://github.com/xbmc/xbmc/commit/d3015eca7c7b6182b6ad3e774888f8a65673a188) Merge pull request #31057 from sundermann/depends-bumps-2026-12
+- [`c8ca4d59`](https://github.com/xbmc/xbmc/commit/c8ca4d59b86164ec4bbf3e3a84852cca8f58ab7a) Merge pull request #31058 from sundermann/depends-libdvdread-7.1.1
+- [`9e4ba55d`](https://github.com/xbmc/xbmc/commit/9e4ba55d7a1b17aee15978bd4bc2ec4c45d8d571) Merge pull request #31116 from 78andyp/smb-calls-one-at-a-time
+- [`a6de645a`](https://github.com/xbmc/xbmc/commit/a6de645a11cca49d1e0f1fd2c12dcaf73c1f91c0) Merge pull request #30039 from Portisch/fix/thumbnail-decode-memory
+- [`0a237236`](https://github.com/xbmc/xbmc/commit/0a237236508b747002fba98e509125c0b8c719b1) Update translation files
+- [`3f76ce43`](https://github.com/xbmc/xbmc/commit/3f76ce4360eb8b45e2d6a92bbd88f73296411ef1) Merge pull request #31118 from weblate/weblate-kodi-add-ons-skins-skin-estuary
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/0b6d749a...3f76ce43)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261208-3f76ce43-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261206-0b6d749a
 
 **Homebrew Version:** `23.26.340`
