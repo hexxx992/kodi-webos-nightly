@@ -1,5 +1,97 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261210-9c3d3053
+
+**Homebrew Version:** `23.26.344`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-11 20:53:27 PST`
+
+**Commits:** 74
+
+### All Commits
+
+- [`e57c0535`](https://github.com/xbmc/xbmc/commit/e57c0535587a9ed09eb73dea6e8a4e5bc19ebada) [RetroPlayer] Return freed memory to the system when a game closes
+- [`0a3dbcc2`](https://github.com/xbmc/xbmc/commit/0a3dbcc2dff59fb97d301e52f2d92e85f638abc3) FFmpegImage: Use the picture's own YCbCr matrix
+- [`792c0194`](https://github.com/xbmc/xbmc/commit/792c01948ef87b6342b23825765b7274a939c58c) RetroPlayer: Keep pacing off for a second after a slow frame
+- [`731c1681`](https://github.com/xbmc/xbmc/commit/731c1681cd0eef4bd8f13f4c66180766a4d19aa6) [filesystem] Fix division by zero in CZipManager::GetZipList
+- [`71b676c0`](https://github.com/xbmc/xbmc/commit/71b676c0ba91030e1a2192c0f847c0d526b77907) [python] Let an add-on's subclass set its class attributes
+- [`a6b3e64f`](https://github.com/xbmc/xbmc/commit/a6b3e64fc349ac6cdb11dabb154c2bb08b90c019) GUIFontTTFGL: draw a font batch with its own shader, texture and blending
+- [`a8f19a26`](https://github.com/xbmc/xbmc/commit/a8f19a26bdde1837afdcfe766eb685292d016218) Don't deadlock when playback is stopped while an OK dialog is open
+- [`e507db53`](https://github.com/xbmc/xbmc/commit/e507db533b97dd5fdaa4d64853bf59c5ec26d0b3) Close a modal dialog when the thread waiting for it is stopped
+- [`1a00021e`](https://github.com/xbmc/xbmc/commit/1a00021e846a73c52c53c06e9ce9f7f88e2f0159) [AudioEngine] ActiveAE: Put a period of silence ahead of a game's sound
+- [`3073ba0e`](https://github.com/xbmc/xbmc/commit/3073ba0e0bbf3b62dc9cea137de0c49199518e99) ImageDecoder: refuse an add-on picture too large to scale down
+- [`201dede9`](https://github.com/xbmc/xbmc/commit/201dede9e853469a52b22ff1c5c0a0c19cea1e9f) [RetroPlayer] Fix a crash when Kodi quits while a game is opening
+- [`cb7ff1fa`](https://github.com/xbmc/xbmc/commit/cb7ff1fad6e4cb94f212c2288b05cff65c52da1a) [messaging] Let the app thread act before a waiting sender wakes
+- [`8ebd262d`](https://github.com/xbmc/xbmc/commit/8ebd262db1ad85611be6b3fd7bebbfa5a1f9ea51) [guiinfo] Give other threads the list item the GUI thread published
+- [`90b37252`](https://github.com/xbmc/xbmc/commit/90b372522f177935b1c81c41ac7274e7acfbb980) [python] Publish the list item before a script can read it
+- [`55ece2f7`](https://github.com/xbmc/xbmc/commit/55ece2f74c26b4e8255b2bff74773d6baf3de611) RetroPlayer: Frame a game with its bezel
+- [`40ad8aa1`](https://github.com/xbmc/xbmc/commit/40ad8aa12cafc41b00b99c5430d29033110200b9) [FFmpeg] Keep decoder error messages readable in Kodi logs
+- [`45893293`](https://github.com/xbmc/xbmc/commit/45893293322578fe69d76bb33da7b40975042683) [VideoPlayer] Report the returned DRM PRIME decoder pixel format
+- [`4a4a698c`](https://github.com/xbmc/xbmc/commit/4a4a698c3b95ae03025156068e9036dfe7bbb7a5) [RetroPlayer] Preserve rotation when restoring a paused frame
+- [`aaa5905c`](https://github.com/xbmc/xbmc/commit/aaa5905c97685034040a4860c19cb52cfc91cbb8) [VideoPlayer] Gate viewport tracing on video component logging
+- [`5f9093a1`](https://github.com/xbmc/xbmc/commit/5f9093a1e6196d9d5a38279c21439267fce79d62) [filesystem][CurlFile] Send the body given to SetPostData
+- [`dd9b6149`](https://github.com/xbmc/xbmc/commit/dd9b6149fe0997bb47128997879fd047e055337a) [filesystem][CFileCache] Read unknown forward capacity as empty cache
+- [`6229c79b`](https://github.com/xbmc/xbmc/commit/6229c79b101023fe4e7a5839ee9bb455ac5b0b0a) [filesystem][test] Cover unknown-size sources with the disk cache
+- [`1684446e`](https://github.com/xbmc/xbmc/commit/1684446e027fdc6eea27b6e46a6000e987a78174) [utils] BitstreamConverter: skip no-op NAL walk and reuse buffers
+- [`7eb5eef5`](https://github.com/xbmc/xbmc/commit/7eb5eef5d692542d0ba3b917fc0614660bb97751) [utils] BitstreamConverter: fetch libdovi header only when converting
+- [`370fe081`](https://github.com/xbmc/xbmc/commit/370fe0817c1b9f66901a666b28846df06e447741) [VideoPlayer] Prevent 32-bit integer overflow in CDVDMessageQueue::GetLevel
+- [`2818d885`](https://github.com/xbmc/xbmc/commit/2818d8857b97ab23bdbdc544c220ca4342a34e3a) [guilib] Fix texture refcount leak in CGUITextureManager::Load
+- [`8790b501`](https://github.com/xbmc/xbmc/commit/8790b501d2b897b2c2d7566b912f97db0ccfa513) [utils] HevcSei: allow moving result vector in RemoveHdr10PlusFromSeiNalu
+- [`7496b076`](https://github.com/xbmc/xbmc/commit/7496b07620cc24b9b51605e336f22494e93daee2) [filesystem][CFileCache] Make cross-thread state atomic
+- [`356588fb`](https://github.com/xbmc/xbmc/commit/356588fb64390dbf81cc299691fcb627cfbd9ed6) [posix][smb] Don't take a session check without an answer for a refusal
+- [`424cc68d`](https://github.com/xbmc/xbmc/commit/424cc68d257c50b0fbe0c9d6ecb891c7e567fec2) [posix][smb] Give calls new contexts as the device wakes from sleep.
+- [`a7efe5c6`](https://github.com/xbmc/xbmc/commit/a7efe5c611096da83a24cf89c03a84bbb8cbf241) [posix][smb] Leave a file whose read gets no answer to its context to close
+- [`7652477c`](https://github.com/xbmc/xbmc/commit/7652477cf6db6f44f60cc64f7ae7d80668a38668) Merge pull request #31068 from garbear/fix-ffmpeg-error-strings
+- [`c2b33280`](https://github.com/xbmc/xbmc/commit/c2b332808c0af5c980f94c4ef67e7f373b8132dd) Merge pull request #31134 from alephnot/filecache-adaptive-level-zero-size
+- [`b82239c1`](https://github.com/xbmc/xbmc/commit/b82239c182969dd5c5347e889bc701ce76fa7b72) Merge pull request #31132 from alephnot/filecache-cross-thread-atomics
+- [`82b00686`](https://github.com/xbmc/xbmc/commit/82b0068697443c2e4c8068f0a54f1f16736f8aa6) [depends] libdvdread: backport the wasm off64_t fix
+- [`da019d56`](https://github.com/xbmc/xbmc/commit/da019d568fa4d50e5b98e1782337c43d651aa22a) Merge pull request #31087 from 78andyp/smb-sleep-wake
+- [`c955bae0`](https://github.com/xbmc/xbmc/commit/c955bae0eeb563ae7fc4733fd02354f99ab6e3af) Merge pull request #31140 from cheeeee/bitstream-hevcsei-hotpath
+- [`18fdfab5`](https://github.com/xbmc/xbmc/commit/18fdfab53372977bb51aa14c076f88ebd34ebacb) [Windows] Bump Python to 3.15.3 / pycryptodome to 4.7.0 / OpenSSL to 3.5.10 / expat to 2.11.0
+- [`3935e4c4`](https://github.com/xbmc/xbmc/commit/3935e4c49a450d4e30b52544b8329ede3bc92bff) [depends][python3] Use depends zlib, bzip2 and sqlite3 on wasm
+- [`7f248d42`](https://github.com/xbmc/xbmc/commit/7f248d42a235ec2b7f7b593124f303629eb878d5) [WASM] Bump the Emscripten SDK to 7.0.4
+- [`a47e3300`](https://github.com/xbmc/xbmc/commit/a47e33006166df0c80f5fc5cbf5904cc0cbdf3d6) Merge pull request #31156 from clementperon/upstream/libdvdread-wasm-off64
+- [`2bbbff19`](https://github.com/xbmc/xbmc/commit/2bbbff19811fb810898cfb5f6e776eefb2d6e960) [filesystem][CCircularCache] Restore read position after a failed seek wait
+- [`30684971`](https://github.com/xbmc/xbmc/commit/306849719aaaae4a58ba9245035af9496b2105c7) [filesystem][test] Cover failed forward seeks on non-seekable sources
+- [`b10c8d35`](https://github.com/xbmc/xbmc/commit/b10c8d358478bbb58aa774b7724f1d43244c5fbc) [filesystem][test] Cover in-window seek success and window boundary
+- [`36201a97`](https://github.com/xbmc/xbmc/commit/36201a976db14b55f051d280be0736f8853f34da) [filesystem][CCircularCache] Reject reads after seek rollback loses data
+- [`70604a5f`](https://github.com/xbmc/xbmc/commit/70604a5f275066d023fd38f83e0d4cb5321b21ee) [filesystem][test] Cover failed seek rollback after cache wrap
+- [`f5240765`](https://github.com/xbmc/xbmc/commit/f524076539dfed98449c5fa5359caf5316fffcb9) [filesystem][FileCache] Reject no-op seeks on an invalid cache cursor
+- [`f066918c`](https://github.com/xbmc/xbmc/commit/f066918c76d04a0384620d4e62c61691726585a8) [filesystem][test] Cover same-position seek after cache wrap
+- [`c0867dc8`](https://github.com/xbmc/xbmc/commit/c0867dc8baa9c075fec02d35bc3d3027e3edf460) Merge pull request #31164 from clementperon/upstream/wasm-emscripten-7.0.4
+- [`e0904647`](https://github.com/xbmc/xbmc/commit/e0904647e5a05dbf9a7c97b866b9cd95c5189d80) [ActiveAE] Keep the engine sync tests from stalling on a slow builder
+- [`275fa1dd`](https://github.com/xbmc/xbmc/commit/275fa1dd76a57a44a98e964701dd6bb293fee04d) [threads] Avoid needless wakeups and allocations in CEvent and CJobManager
+- [`f3744c21`](https://github.com/xbmc/xbmc/commit/f3744c2172d3fedf6ebb9f88585497f264a98203) Merge pull request #30416 from sunlollyking/gl-font-batch-shader
+- [`30f4627c`](https://github.com/xbmc/xbmc/commit/30f4627c5e6d968ae82be89b3fbec5562ee12506) Merge pull request #30746 from sunlollyking/pacing-resume-delay
+- [`ea737a71`](https://github.com/xbmc/xbmc/commit/ea737a715022bb5cc233d431826452ccc1a2a282) Merge pull request #30767 from sunlollyking/python-subclass-class-attributes
+- [`dac329c7`](https://github.com/xbmc/xbmc/commit/dac329c7b93e186893810a8eed3fac5207aadfd6) Merge pull request #30903 from kel-mo/retroplayer-open-closed
+- [`acf945e7`](https://github.com/xbmc/xbmc/commit/acf945e78bf0d38739f3f19f16ac2218317b59d6) Merge pull request #30762 from kel-mo/published-list-item
+- [`acecabb4`](https://github.com/xbmc/xbmc/commit/acecabb419ebac6594be248246d59dc6e3db08a3) Merge pull request #30613 from kel-mo/ffmpegimage-matrix
+- [`8a9d92e9`](https://github.com/xbmc/xbmc/commit/8a9d92e9950144ba8b7071cf067c6669b4916e59) Merge pull request #30544 from kel-mo/addon-dialog-stop-deadlock
+- [`81231e54`](https://github.com/xbmc/xbmc/commit/81231e54406f5cef0b8cf0314f7e102132cf0e6d) Merge pull request #31072 from garbear/fix-paused-frame-rotation
+- [`9f339e02`](https://github.com/xbmc/xbmc/commit/9f339e028b5f99768695f1e46a1f8507c9750c29) Merge pull request #30452 from kel-mo/retroplayer-audio-realtime
+- [`d1fbf29e`](https://github.com/xbmc/xbmc/commit/d1fbf29ee6b41fd7c90bba72cde2212e0b12b77d) Merge pull request #31070 from garbear/fix-drmprime-process-info
+- [`88581002`](https://github.com/xbmc/xbmc/commit/88581002867c7c268c90a09b4d22dd9c537be9b4) Merge pull request #31069 from garbear/gate-viewport-logging
+- [`62db97cc`](https://github.com/xbmc/xbmc/commit/62db97cc44c29ba6e9765238a35e2c6c8d526bc5) Merge pull request #30156 from sunlollyking/retroplayer-bezels-master
+- [`3c28edbb`](https://github.com/xbmc/xbmc/commit/3c28edbbe729624d027e475c0f794e2c4ebdba99) Merge pull request #30455 from sunlollyking/retroplayer-trim-after-game
+- [`b11b69b2`](https://github.com/xbmc/xbmc/commit/b11b69b221f6732033a4fef0e8924ff2ba9045df) Merge pull request #31133 from alephnot/circular-cache-seek-rollback
+- [`66a3a498`](https://github.com/xbmc/xbmc/commit/66a3a498c293a40efb5a5fee68039c0230391088) Merge pull request #31158 from thexai/python-3.15.3
+- [`b1deb06d`](https://github.com/xbmc/xbmc/commit/b1deb06d90d73d0ddbe76b3391803818b2be3d11) Merge pull request #30793 from kel-mo/imagedecoder-size-check
+- [`7d42e7f0`](https://github.com/xbmc/xbmc/commit/7d42e7f0f9862199e335f85d4c32887c49eaee0f) Merge pull request #31142 from cheeeee/videoplayer-msgqueue-overflow
+- [`492728f0`](https://github.com/xbmc/xbmc/commit/492728f02c93c9fdf8e4ff90e42af79ca9692076) Merge pull request #31141 from cheeeee/guilib-texture-refcount-leak
+- [`8bb94115`](https://github.com/xbmc/xbmc/commit/8bb94115776ebf763ed2d83fff33178f65aa8f53) Merge pull request #30727 from alephnot/pr/zipmanager-eocd-divzero
+- [`7274d51c`](https://github.com/xbmc/xbmc/commit/7274d51c20e9c95ec7c2895c1f65ca6ec90ffe6e) Merge pull request #31130 from alephnot/curl-setpostdata-body
+- [`e30b2b5d`](https://github.com/xbmc/xbmc/commit/e30b2b5d7d9242b1e84ead11349a84e2438f7f3e) Merge pull request #31162 from clementperon/upstream/wasm-python-depends-libs
+- [`a11935c0`](https://github.com/xbmc/xbmc/commit/a11935c02f8c96f0a43b66a60bc6176f36c9fb20) Merge pull request #31166 from clementperon/upstream/jobmanager-idle-wakeups
+- [`9c3d3053`](https://github.com/xbmc/xbmc/commit/9c3d30538c7d4585b8431cad0df0fac1f457a17a) Merge pull request #31136 from popcornmix/activeae-sync-test-pacing
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/3f76ce43...9c3d3053)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261210-9c3d3053-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261208-3f76ce43
 
 **Homebrew Version:** `23.26.342`
