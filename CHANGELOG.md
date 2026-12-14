@@ -1,5 +1,83 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261212-d1c9a259
+
+**Homebrew Version:** `23.26.346`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-13 18:59:42 PST`
+
+**Commits:** 60
+
+### All Commits
+
+- [`cefdb079`](https://github.com/xbmc/xbmc/commit/cefdb079db947c01da5bd2a9a488bf4344361865) video: Preserve episode bookmarks at the beginning of a file
+- [`d547216f`](https://github.com/xbmc/xbmc/commit/d547216f3b1dcc3a3075e5cb68d0f4382754f9cc) [GUI] Keep Home's library reload from dropping every widget's artwork
+- [`7c1a2c2e`](https://github.com/xbmc/xbmc/commit/7c1a2c2e8702182eabcff7b03b7bc684f0996bcc) video: Handle legacy zero episode bookmarks
+- [`9ef401d8`](https://github.com/xbmc/xbmc/commit/9ef401d8b4a11e6b3c5422fb4ead61c46df752d9) [depends][python3] Build native python with pymalloc
+- [`94010cb4`](https://github.com/xbmc/xbmc/commit/94010cb41e2d8855fa01579c01526049d6dd35c0) [webOS] Don't set the pipeline speed from the audio player
+- [`0c77af4e`](https://github.com/xbmc/xbmc/commit/0c77af4e03ef1d2748f1e3e78b5bf82ccb0dc94f) [settings] Do not hold the settings lock while running callbacks
+- [`e3046589`](https://github.com/xbmc/xbmc/commit/e304658998402212ca5c171f3dae80ab0c099696) [settings] Do not ask to confirm a mode change the compositor made
+- [`6c28b494`](https://github.com/xbmc/xbmc/commit/6c28b49444a08d67e69c644b8d9bf7d727d58a2e) [settings] Close the remaining paths that hold the lock across callbacks
+- [`3add55b2`](https://github.com/xbmc/xbmc/commit/3add55b2dbaa69b0c6cc96e8972a709082b51bf5) [settings] Confirm the mode change where it is applied, not where it is recorded
+- [`481f27f4`](https://github.com/xbmc/xbmc/commit/481f27f42293ca5e93a3a6ec3cb99a474ff9bc22) [settings] Deserialize with the settings lock released
+- [`3c675a52`](https://github.com/xbmc/xbmc/commit/3c675a52e7fb743609851b4fcd6e7fad2c1be92c) [guilib] Ask the window system which keyboard to use
+- [`49b4f061`](https://github.com/xbmc/xbmc/commit/49b4f061225e490a272a661649af0edc3d653afc) [Video] Show an add-on item's own information at a TV show source root
+- [`c65f3aa5`](https://github.com/xbmc/xbmc/commit/c65f3aa57fe9491fea2b5618e9167bd26331bdaa) [webOS] Handle native seeks and synchronize pipeline timing
+- [`26ab4676`](https://github.com/xbmc/xbmc/commit/26ab4676163b55e922ca488ef19eaf286b9d0859) [jobs] Wait in ~CJobQueue for a callback into it that is already running
+- [`15319fdf`](https://github.com/xbmc/xbmc/commit/15319fdf91aae6d1397eaf1c5f7c8fdd2900a035) [interfaces] Let an add-on's kept threads go when it is disabled
+- [`ee023611`](https://github.com/xbmc/xbmc/commit/ee02361148b8f5c4284207cd681f22deb560fa8a) [Bluray] Open a disc image as a stream when resuming
+- [`cc1d2641`](https://github.com/xbmc/xbmc/commit/cc1d26419e93e4769301cc2f4d3ff969c64beb44) [filesystem][DAV] Provide stat data for WebDAV resources
+- [`816411a4`](https://github.com/xbmc/xbmc/commit/816411a4a56e05fa1a5fa72138e8c16436d24c0d) [GUIMediaWindow] Go back past a path listed under another path
+- [`aca569d3`](https://github.com/xbmc/xbmc/commit/aca569d3c07c0a948383b46bdd2c29d1aa0223e5) [filesystem][CFTPParse] Read an unparsable size or date as 0
+- [`054267ba`](https://github.com/xbmc/xbmc/commit/054267ba9adf7d97c2b181b3c6f3d6bc6d49936f) [filesystem][DAV] Add tests for DAV date and response parsing
+- [`91b04e2d`](https://github.com/xbmc/xbmc/commit/91b04e2d92b4e65ddee90d4d5f7accd6e763b0ec) [python] Don't sweep the callback queue from a handler's destructor
+- [`8f4cfd53`](https://github.com/xbmc/xbmc/commit/8f4cfd53f8a8e454face5c739f61e4aeea9fb0a6) [python] Queue a thread's Python callbacks on their own queue
+- [`650d1acb`](https://github.com/xbmc/xbmc/commit/650d1acb7dca49fc4c9fc370a621511251ad16e6) [GraphicContext] Don't copy RESOLUTION_INFO for per-frame queries
+- [`6a8c561d`](https://github.com/xbmc/xbmc/commit/6a8c561d18f9cc308a681c9740117fb3dcd6afee) [GUIFontTTF] Only allocate temporary vertices on a cache miss
+- [`a47c5219`](https://github.com/xbmc/xbmc/commit/a47c521978a39ecc17f78db591525fff2edd30cf) [BitstreamConverter] Make Dolby Vision RPU the last NAL of the AU
+- [`bcd05fbc`](https://github.com/xbmc/xbmc/commit/bcd05fbc9abe330d1546889ba2ecc5714fb71225) [Bluray] Open a disc image as a stream for every bluray:// path
+- [`a6ac9ac0`](https://github.com/xbmc/xbmc/commit/a6ac9ac0bf0a17d8f6ca71ec77457e2f11b82dc7) [depends] Drop redundant libaacs AACS_HOME patch
+- [`463daf19`](https://github.com/xbmc/xbmc/commit/463daf193557241fb1dde57729e885abc74c7f4b) [threads] Fix TestTimer.RestartPostponesTimeout on slow machines
+- [`50fa48ed`](https://github.com/xbmc/xbmc/commit/50fa48ed9c121331b22550a5a78c915136972ddc) [jobs] Remove a timed-out worker before releasing the lock
+- [`332da8f2`](https://github.com/xbmc/xbmc/commit/332da8f22f494b93ab1cab2ba68eb2d1a91c959b) [depends] Bump libandroidjni
+- [`4a7f58c5`](https://github.com/xbmc/xbmc/commit/4a7f58c58a27aa96838a187a9efaee22ab5c437f) [Android] Hide the battery level on a device without a battery
+- [`17243dbd`](https://github.com/xbmc/xbmc/commit/17243dbd734cd201cca2434a822a1d835583d85a) [GraphicContext] Don't copy RESOLUTION_INFO for the FPS override
+- [`556ed007`](https://github.com/xbmc/xbmc/commit/556ed00763d92716f3815da58219a5a7dc55fbd0) [GraphicContext] Correct the GetResInfo() overload's doc comment
+- [`753d69ac`](https://github.com/xbmc/xbmc/commit/753d69acd4bbf4d783d2238fdb541a77ccad5ca9) Merge pull request #31187 from clementperon/upstream/jobmanager-worker-exit-race
+- [`82b8e176`](https://github.com/xbmc/xbmc/commit/82b8e176fc8fe22f054f548c4fad6294de8f797a) Merge pull request #31165 from clementperon/upstream/timer-restart-atomic
+- [`d7f7d037`](https://github.com/xbmc/xbmc/commit/d7f7d037a576b3776d7c2de529ac3e628a433111) Merge pull request #31167 from clementperon/upstream/gui-per-frame-copies
+- [`5e67c9a4`](https://github.com/xbmc/xbmc/commit/5e67c9a4f2221f04b69fd45e60e90f4c5431876d) [video] Probe an add-on item's streams from its resolved path
+- [`cf94ad89`](https://github.com/xbmc/xbmc/commit/cf94ad8916111a9b350a4f6b7f87f059ac5b4091) [video] Store an add-on library item's streams when played
+- [`d985af83`](https://github.com/xbmc/xbmc/commit/d985af837d76874215c1e0a1c2309a45fdeef432) Merge pull request #30642 from kontell/fix/widget-flicker
+- [`0d8aa72e`](https://github.com/xbmc/xbmc/commit/0d8aa72eadb5d0b547ecae73585cf735c4ec022f) Merge pull request #30713 from kontell/fix/android-no-battery
+- [`68134365`](https://github.com/xbmc/xbmc/commit/68134365faced9133e0d6ad6c91d9bd0052b1e6e) Merge pull request #31190 from kontell/python/callback-queue-per-thread
+- [`c588bdef`](https://github.com/xbmc/xbmc/commit/c588bdef163b50a530ed7a6eee2a1c59c0163c70) Merge pull request #31179 from garbear/libaacs-fix
+- [`5ff071d2`](https://github.com/xbmc/xbmc/commit/5ff071d241816312c82d83d8b4323f4dfec757bd) Merge pull request #31168 from sundermann/webos-dovi-rpu-last
+- [`c290eff9`](https://github.com/xbmc/xbmc/commit/c290eff96a73fd113cd7036e6cf4388f12cb9ed4) Merge pull request #31125 from larena1/fix/kept-threads-addon-events
+- [`8e0ec1bd`](https://github.com/xbmc/xbmc/commit/8e0ec1bd94fc7cfa7f68de7fe791680b07efe769) Merge pull request #31063 from davidheitman/fix/settings-lock-held-across-callbacks
+- [`d2327fad`](https://github.com/xbmc/xbmc/commit/d2327fada2514938ea4df0d074bf53441bec6116) Merge pull request #31064 from davidheitman/fix/no-confirm-for-compositor-mode-change
+- [`8eed2657`](https://github.com/xbmc/xbmc/commit/8eed26578c490d594b3fa0f72965e7db3e273b51) Merge pull request #31105 from savek-cc/jobqueue-completing-callback
+- [`5d25a8e1`](https://github.com/xbmc/xbmc/commit/5d25a8e1d1022365b5647babbac7b6f1453906d8) Merge pull request #31077 from da-anda/fix/plugin-streamdetails
+- [`b99f6244`](https://github.com/xbmc/xbmc/commit/b99f6244b4ec41c87d20d755a79ba087cd0c23c4) Merge pull request #31157 from da-anda/fix/back-to-listed-library-nodes
+- [`d7508f4a`](https://github.com/xbmc/xbmc/commit/d7508f4a51731b23167b7a5e9ce48dce649c30c5) Merge pull request #31080 from clementperon/upstream/keyboard-factory-platform
+- [`d143bf61`](https://github.com/xbmc/xbmc/commit/d143bf61027b2ded7df5873de19e733a68ab8bd3) [webOS] Add keyboard wayland extensions
+- [`30cfa144`](https://github.com/xbmc/xbmc/commit/30cfa144ee686a8310e17f18ffd022994c103c6f) [webOS] Add native on-screen keyboard
+- [`a05cb31e`](https://github.com/xbmc/xbmc/commit/a05cb31e043f27faa36bdaf7207f4544b4538689) Merge pull request #31060 from nalor/fix/bluray-iso-resume-only
+- [`42291ef5`](https://github.com/xbmc/xbmc/commit/42291ef59bc15636265c387aa0f1457a340d0fe9) Merge pull request #30731 from alephnot/pr/ftpparse-exception-safe
+- [`b22621df`](https://github.com/xbmc/xbmc/commit/b22621dfe392282b99530b855545c78033f9647c) Merge pull request #30657 from alephnot/pr/webdav-dir-stat
+- [`84df6def`](https://github.com/xbmc/xbmc/commit/84df6def1764c27e9f3001984f5c2751c413486f) Merge pull request #31099 from kel-mo/video-info-addon-root
+- [`e54b3a74`](https://github.com/xbmc/xbmc/commit/e54b3a74bb734b1443c643c7d10ab1822ebf6b02) Merge pull request #31043 from sundermann/depends-native-python-pymalloc
+- [`bd71c9df`](https://github.com/xbmc/xbmc/commit/bd71c9df40aa9dfe1bff734bad46ba4ed403bb49) Merge pull request #28206 from sundermann/webos-improved-pts
+- [`79410062`](https://github.com/xbmc/xbmc/commit/79410062d9d9a5b97be0fe0a129e22ec1f6a8a0e) Merge pull request #28792 from sundermann/webos-keyboard
+- [`d1c9a259`](https://github.com/xbmc/xbmc/commit/d1c9a259827f557d09125be1ae1f6d0c8ca49902) Merge pull request #30885 from Kodi-Allen/fix/episode-bookmark-zero
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/9c3d3053...d1c9a259)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261212-d1c9a259-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261210-9c3d3053
 
 **Homebrew Version:** `23.26.344`
