@@ -1,5 +1,109 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261215-76044043
+
+**Homebrew Version:** `23.26.349`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-15 01:14:14 PST`
+
+**Commits:** 86
+
+### All Commits
+
+- [`18543151`](https://github.com/xbmc/xbmc/commit/18543151ad90a447727d4c3b52ddc8c09e09f71b) [guilib] Mark a control dirty when its enabled state changes
+- [`6ed2ce60`](https://github.com/xbmc/xbmc/commit/6ed2ce60522ba5a8c73f5a040774a3038efa48c4) [music] Add tests for saving albums, artists and song history as XML
+- [`e53f732b`](https://github.com/xbmc/xbmc/commit/e53f732bf4427958202917ea8421c0d46eefce49) [music] Move album and artist saving and library export to tinyxml2
+- [`43580fbf`](https://github.com/xbmc/xbmc/commit/43580fbfa304efd341c05a38e8bedb2820d5f8ee) CDRMObject: test the immutable flag directly
+- [`e3ee0d91`](https://github.com/xbmc/xbmc/commit/e3ee0d914f5efc40b3b36cdae9ad52cabb551722) [Bluray] Log the PID and language of playlist and clip streams
+- [`9ba161b4`](https://github.com/xbmc/xbmc/commit/9ba161b48d0b677f366c4ba76933822ab62c0561) [guilib] GUIFadeLabelControl: Show scrolling text before its pause at end
+- [`8636c4b7`](https://github.com/xbmc/xbmc/commit/8636c4b7edb9e0c37dc0b1b3821260aca00c1751) [guilib] GUIFadeLabelControl: Pause at the start as long as at the end
+- [`3f712334`](https://github.com/xbmc/xbmc/commit/3f712334faf17a931c3a01162e0b7581d7f668a1) [VideoDatabase] Build season_view on tvshow, not tvshow_view
+- [`6a94d666`](https://github.com/xbmc/xbmc/commit/6a94d666cf44fb94716a15e134c02f48b4433d80) [GLES] Pass SDR peak via uniform instead of recompiling GUI shaders
+- [`b81b7bcb`](https://github.com/xbmc/xbmc/commit/b81b7bcb1717d6a7624e4b7423364c96ab1e7adc) [GLES] Use highp precision in gles_tonemap.frag when supported
+- [`388d3fa9`](https://github.com/xbmc/xbmc/commit/388d3fa9b5c420b9187d4a0c5da643b14df1b0b3) [VideoPlayer] Keep multipass video behind the GUI with front-to-back
+- [`94d95d57`](https://github.com/xbmc/xbmc/commit/94d95d579ecdd3cb29e430b51951a100d8491e0d) CDRMObject: log failed property sets
+- [`387913a3`](https://github.com/xbmc/xbmc/commit/387913a35d400a77e0b5956c46bc1f08658103cb) [VideoPlayer] Offer only the Blu-ray streams the playlist presents
+- [`0eabdd23`](https://github.com/xbmc/xbmc/commit/0eabdd23c3673fe93bca40b9133bba2a579f7836) [Bluray] Keep copies of the movie that present other streams
+- [`0b0e1578`](https://github.com/xbmc/xbmc/commit/0b0e157887b9dbeeb802d5e7284bbf19e8d8e87f) [PVR] Recordings paths: Add an option to leave out watched ones
+- [`b413f5e8`](https://github.com/xbmc/xbmc/commit/b413f5e88f0f632ddf494d95915411b1a5084234) depends: provide OpenSSL to wasm binary add-ons
+- [`fae5235f`](https://github.com/xbmc/xbmc/commit/fae5235f6a2f1a49e0b96f601cad9f02f3544ded) wasm: export the functions vfs.sftp imports from Kodi
+- [`e059f480`](https://github.com/xbmc/xbmc/commit/e059f4804712c49bf2681111a291e0495358501b) [utils] Move the bitstream code to utils/BitStream
+- [`9d146d84`](https://github.com/xbmc/xbmc/commit/9d146d8438a9f5a014d84668d74b604ddfccbf79) [VideoPlayer] CC: Read each SEI unit's captions once
+- [`144cf596`](https://github.com/xbmc/xbmc/commit/144cf596337e6872ddd2c182d9d7380776777fd6) [VideoPlayer] CC: Remove emulation prevention bytes from SEI units
+- [`4e622c89`](https://github.com/xbmc/xbmc/commit/4e622c8939907df5801e5655b191ee250ce61ee4) [VideoPlayer] CC: Read AVCC NAL unit lengths of the size avcC gives
+- [`4bd63c5d`](https://github.com/xbmc/xbmc/commit/4bd63c5da30e4404a8497084f2c624662dc5837d) [utils] BitstreamConverter: Test the packets it passes on and rewrites
+- [`00dcf779`](https://github.com/xbmc/xbmc/commit/00dcf7798a0d88ce08e8c80aa1cf59dc3c3cd8b1) [utils] HevcSei: Keep payload types past 255
+- [`f0f6aafd`](https://github.com/xbmc/xbmc/commit/f0f6aafde8fa043683e0215628cc0eed6acd2523) [PVR] Radio RDS: radio text sent again becomes the current line
+- [`c77137e1`](https://github.com/xbmc/xbmc/commit/c77137e1b99d3d0b8b2df47397a08f760dadd23a) [Windows] Fix premultiplied alpha in DX image overlays
+- [`99bcce87`](https://github.com/xbmc/xbmc/commit/99bcce8708d9fe6ef53a60a6063f6d62712438ce) [SMB] Remove per-read overhead from CSMBFile
+- [`0d38392c`](https://github.com/xbmc/xbmc/commit/0d38392cb72193e3d9c1e87025750ad74434d37c) [win32] Use native UTF-8 conversion in Win32Directory and path helpers
+- [`d9ff2d33`](https://github.com/xbmc/xbmc/commit/d9ff2d3325a16cb6c1a72329beab9984687711c6) [DX11] Skip redundant Dolby Vision copies and cache DXVA plane SRVs
+- [`f2e7b7e3`](https://github.com/xbmc/xbmc/commit/f2e7b7e3c0e6c5ac6d482004095a9c5408f2937e) [utils] Add ItuT35, one reader of ITU-T T.35 messages
+- [`5fca89ee`](https://github.com/xbmc/xbmc/commit/5fca89eed480d2ef91f4bc392239353761ff9599) [Bluray] Take HDR10+ as FFmpeg's decoders take it for a file
+- [`d40001a5`](https://github.com/xbmc/xbmc/commit/d40001a554c5838630ddd66f4d20f4e0970986d4) [Bluray] Report HDR10+ for discs
+- [`7e802970`](https://github.com/xbmc/xbmc/commit/7e80297015c004c9825a15b84cdd4e070b8fc4ee) [utils] Add NalUnits, one reader of H.264 and HEVC NAL units
+- [`42f9181f`](https://github.com/xbmc/xbmc/commit/42f9181f154d8126a6e9f19686e49aa09ae43be9) [VideoPlayer] VideoHdrBitstream: Split HEVC packets with NalUnits
+- [`ddf4c9c1`](https://github.com/xbmc/xbmc/commit/ddf4c9c15152654a5eec16e55011c5dcd3250071) [VideoPlayer] WebCodecs: Find keyframe NAL units with NalUnits
+- [`c7994f24`](https://github.com/xbmc/xbmc/commit/c7994f2427ecbb7f7258c3ff8266b1111a2c1e3a) [utils] BitstreamConverter: Read NAL units with NalUnits
+- [`33fe0a72`](https://github.com/xbmc/xbmc/commit/33fe0a72dc3b8e6d35832de2a5720a418e920ffd) [utils] Add SeiMessages, one walker of H.264 and HEVC SEI messages
+- [`ec87c0a5`](https://github.com/xbmc/xbmc/commit/ec87c0a56dcfae0a1a31ce958a0448f154dd823b) [VideoPlayer] CC: One H.264 parser for start codes and sizes
+- [`43bbde92`](https://github.com/xbmc/xbmc/commit/43bbde9291d440594fd970e0d049ef6907c89788) [Bluray] M2TSParser: Read NAL units and SEI with NalUnits and SeiMessages
+- [`1d427bf0`](https://github.com/xbmc/xbmc/commit/1d427bf049a12b4b7177fc167d63cc0c6ed026fa) [VideoPlayer] CC: Empty the temp buffer after moving its captions
+- [`98c31621`](https://github.com/xbmc/xbmc/commit/98c316217181661271eb3709167443baa113e4e0) [Bluray] M2TSParser: Read the subset SPS of the second view of 3D video
+- [`89c43061`](https://github.com/xbmc/xbmc/commit/89c4306159d1d35c697f676f7b1788aa003a2075) [Bluray] Take the HDR type from the transfer function as for a file
+- [`25823ca0`](https://github.com/xbmc/xbmc/commit/25823ca023466c03864febe9b42b793b4f142619) [VideoPlayer] WebCodecs: Take no HEVC unit shorter than its header for a keyframe
+- [`3abf79ad`](https://github.com/xbmc/xbmc/commit/3abf79ad84108a691c9d2441d413210991179f5d) [Bluray] Replace a playlist's stream details even without its video
+- [`2220250c`](https://github.com/xbmc/xbmc/commit/2220250c50303da1d4546b91af2c864a60419f59) [Bluray] Take no HDR type from HDR10+ metadata alone, as for a file
+- [`f39798d3`](https://github.com/xbmc/xbmc/commit/f39798d3475bc062e5ff24107b9712997a28609e) [Bluray] Take HDR10 from mastering display metadata only, as for a file
+- [`bdd3260d`](https://github.com/xbmc/xbmc/commit/bdd3260d3f8df1710fc20208a1b0d3efd971a376) [Bluray] Take HDR10 from a mastering display message of 24 bytes or more
+- [`56285890`](https://github.com/xbmc/xbmc/commit/56285890be2d5ca0e7b07842e1a35d27fa4f6852) [Bluray] Take HDR10 only from a prefix SEI unit the decoder reads
+- [`79a6b665`](https://github.com/xbmc/xbmc/commit/79a6b665d14dd192eff7724a30fe778123e8ba26) [utils] NalUnits: Say that a start code at the end of the data ends the reading
+- [`3f42e5e3`](https://github.com/xbmc/xbmc/commit/3f42e5e30f01d56a29f9e30117d9fd40223f0218) [Bluray] Keep a playlist's video details owned until they are added
+- [`1366a570`](https://github.com/xbmc/xbmc/commit/1366a57013e2f0140c0fb0061b8c6f84709ddb01) [utils] ItuT35: Tell rejected HDR10+ metadata from no memory to read it
+- [`fdd59fa9`](https://github.com/xbmc/xbmc/commit/fdd59fa9ddd2e079561a2da509211b0a2c89e7a8) [utils] SeiMessages: Read the messages one at a time
+- [`5f7d1158`](https://github.com/xbmc/xbmc/commit/5f7d1158fdcc133997c872c58d13d9e5e00efcd7) [utils] NalUnits: Add emulation prevention bytes in place
+- [`16d8f9ae`](https://github.com/xbmc/xbmc/commit/16d8f9ae756c883ee3fa95f3f897854a33e98770) [PVR] Recordings window: Don't reopen an unwatched-only listing
+- [`2cca6366`](https://github.com/xbmc/xbmc/commit/2cca63668470e45797d483f43ba2f363f7990c9c) [Bluray] Give every video stream of a disc its duration
+- [`73ee9298`](https://github.com/xbmc/xbmc/commit/73ee9298aeb00fc63ee9eb9eb656483e862f5adc) [Video] Map an episode once, however many video streams its file has
+- [`090ca989`](https://github.com/xbmc/xbmc/commit/090ca98998ad6f74fc174743fac0e76a44941c66) [Bluray] M2TSParser: Read the POC LSBs of long-term pictures at their length
+- [`70265813`](https://github.com/xbmc/xbmc/commit/702658138f9f28718e8b38c0b52dc3ea6db7aac3) [Android] Read /proc/cpuinfo line by line
+- [`e3c48274`](https://github.com/xbmc/xbmc/commit/e3c482742801d5181f6a702aaa675b25a364b519) Merge pull request #31139 from cheeeee/gles-sdr-peak-uniform
+- [`5cca95b1`](https://github.com/xbmc/xbmc/commit/5cca95b16f06417c7e5dedf7756ff5221891581b) [GLES] Optimize subtitle palette encoding and glyph vertex building
+- [`2c45ef3e`](https://github.com/xbmc/xbmc/commit/2c45ef3ebf06db50691e3904b0fc1474d234880d) [DX11] Cache default SRV and skip IsFormatSupport on cached views
+- [`15d34417`](https://github.com/xbmc/xbmc/commit/15d3441727454f97ec1bf166bb77e949a0f51df1) Merge pull request #30242 from MikeSiLVO/video-season-view
+- [`36b1b2b3`](https://github.com/xbmc/xbmc/commit/36b1b2b3796c08bc789a0c6add5aa7f296e67f37) Merge pull request #30990 from 78andyp/bitstream-shared-layer
+- [`a9d30c11`](https://github.com/xbmc/xbmc/commit/a9d30c11aea0f4e4bc833bb3605f972c2b25a248) Merge pull request #30996 from 78andyp/blurayaudio
+- [`da3e58ea`](https://github.com/xbmc/xbmc/commit/da3e58eab885b1eef48ee3a41f5e40e22fdfcc63) Merge pull request #31016 from larena1/fix/fadelabel-initial-pause
+- [`d40da0db`](https://github.com/xbmc/xbmc/commit/d40da0dbed5cfcb5ea72c3979c16b90c753e4212) [rendering/capture] Split CCaptureBlit per render system
+- [`3f14a538`](https://github.com/xbmc/xbmc/commit/3f14a538b6e05860c2ed9864af9d4dff5b29b144) Merge pull request #31269 from savek-cc/android-cpuinfo
+- [`6e21ef2e`](https://github.com/xbmc/xbmc/commit/6e21ef2e82d3baade86e7b6724448edbf04002fc) Merge pull request #31266 from cheeeee/smbfile-reduce-locking
+- [`0beb285f`](https://github.com/xbmc/xbmc/commit/0beb285fa4d36cabee915c02a28921ba6078a97b) Merge pull request #31216 from kontell/pvr/unwatched-recordings
+- [`96ed1082`](https://github.com/xbmc/xbmc/commit/96ed10827380d626d9800934b9baa3713909f312) Merge pull request #31239 from L-S-D/pvr-rds-repeated-radiotext
+- [`9a70068c`](https://github.com/xbmc/xbmc/commit/9a70068c44a453ee09ea57d799d57bd3ed57269a) Merge pull request #31277 from cheeeee/gles-overlay-renderer
+- [`b677d2c3`](https://github.com/xbmc/xbmc/commit/b677d2c3aa6927059b4d85ccd7b6ee7fac9ca55a) Merge pull request #30818 from clementperon/upstream/17-wasm-addon-openssl
+- [`1fb9071c`](https://github.com/xbmc/xbmc/commit/1fb9071c81c124d4be3b275ee0df942130f52273) Merge pull request #31254 from cheeeee/dv-copy-srv-cache
+- [`bf938710`](https://github.com/xbmc/xbmc/commit/bf9387103118843d20e9f49623521a17baefa405) Merge pull request #31262 from cheeeee/fix-dx-overlay-alpha
+- [`c0040eaf`](https://github.com/xbmc/xbmc/commit/c0040eaf370b4f009cdbacfe15723ff09546a9f2) Merge pull request #31274 from cheeeee/dx11-default-srv-cache
+- [`996a4bfd`](https://github.com/xbmc/xbmc/commit/996a4bfd6cd84c5313f8d4cacab06b382b2748f5) Merge pull request #31267 from cheeeee/win32-utf8-paths
+- [`a69e7bc4`](https://github.com/xbmc/xbmc/commit/a69e7bc4b814d9551e9177edfadddb61b6814d65) Update translation files (#31287)
+- [`6f80cfeb`](https://github.com/xbmc/xbmc/commit/6f80cfebd6b155fbec917cdace2396f2f3301372) [video] Add tests for saving video and set tags as XML
+- [`ff3b0699`](https://github.com/xbmc/xbmc/commit/ff3b06995ee5952d7ec9aad585d645f0932b073e) [video] Move video tag saving and library export to tinyxml2
+- [`4abaee5b`](https://github.com/xbmc/xbmc/commit/4abaee5b47dc8453d8df5a34af5003bb19993efe) Merge pull request #31209 from lrusak/capture-blit-split
+- [`8935afe8`](https://github.com/xbmc/xbmc/commit/8935afe8b2e553f528fd9bf96176f9070ac90a4d) Merge pull request #30948 from neo1973/tinyxml2/l4-video-export
+- [`0f092779`](https://github.com/xbmc/xbmc/commit/0f092779c30b454486c364ea5c00eb0542bf9d4b) Merge pull request #30950 from neo1973/tinyxml2/l5-music-export
+- [`0edc5087`](https://github.com/xbmc/xbmc/commit/0edc5087a9547033bb7c22e7825fe5b8d49aad0f) [Video] Read a listed video's streams uncached
+- [`b9403032`](https://github.com/xbmc/xbmc/commit/b9403032da755914f5574643f49ae469aa244083) Merge pull request #30944 from neo1973/fix-smartredraw-setenabled
+- [`4d147fa2`](https://github.com/xbmc/xbmc/commit/4d147fa27ca427d297acb78202472a97af054cc3) Merge pull request #31294 from 78andyp/listed-streams-uncached
+- [`d017fd79`](https://github.com/xbmc/xbmc/commit/d017fd796ba50f08bb6eeb5555bef0205ca67ee5) Merge pull request #30963 from neo1973/fix-drm-immutable-property
+- [`76044043`](https://github.com/xbmc/xbmc/commit/7604404305b18a255eecba7c3d99ad0022df0b08) Merge pull request #31153 from neo1973/fix-videofilter-f2b-depth
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/d1c9a259...76044043)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261215-76044043-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261212-d1c9a259
 
 **Homebrew Version:** `23.26.346`
