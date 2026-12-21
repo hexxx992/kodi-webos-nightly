@@ -1,5 +1,260 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261221-575c8718
+
+**Homebrew Version:** `23.26.355`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-21 12:38:32 PST`
+
+**Commits:** 237
+
+### All Commits
+
+- [`f1ace42b`](https://github.com/xbmc/xbmc/commit/f1ace42b61f268fa1629eb386979b3bbb526b2e3) [cmake] Add FindNVDEC
+- [`ee3056ec`](https://github.com/xbmc/xbmc/commit/ee3056ec806154cb56baa1b0cf5d6bbe3a27d8f9) [depends] Add nv-codec-headers
+- [`bfb213e4`](https://github.com/xbmc/xbmc/commit/bfb213e445c6b81d067135297af063a0f2493fa1) [VideoPlayer] Add NVDEC hwaccel
+- [`40415968`](https://github.com/xbmc/xbmc/commit/404159682e7ed4faaee314bce11b43d32e914df4) [VideoPlayer] Add NVDEC GL renderer
+- [`9df152ca`](https://github.com/xbmc/xbmc/commit/9df152ca0d717db064bf918ec4e7acd23024ef1b) [VideoRenderers] VDPAU: check the buffer type in ConfigChanged
+- [`3aebb26b`](https://github.com/xbmc/xbmc/commit/3aebb26b9cee608cd4efe92e7200c879845c3e74) [windowing] Register NVDEC on X11, Wayland and GBM
+- [`387f59a0`](https://github.com/xbmc/xbmc/commit/387f59a00b102594955d6fe61e0515f2b1b79153) [VideoPlayer] NVDEC: use the CUDA device that drives the display
+- [`ef28cbdb`](https://github.com/xbmc/xbmc/commit/ef28cbdb65798377bb64570ebe9600ec41181abd) [cmake] Add ENABLE_NVDEC_X11
+- [`7912897d`](https://github.com/xbmc/xbmc/commit/7912897d92a7b52b9cc449956b99a8e21b812ded) [VideoRenderers] NVDEC: move the CUDA-GL interop out of the GL renderer
+- [`825b8016`](https://github.com/xbmc/xbmc/commit/825b8016543107025844ddd0b3434e28f993f3c8) [VideoPlayer] Add NVDEC GLES renderer
+- [`c8585c85`](https://github.com/xbmc/xbmc/commit/c8585c8582934e79ef9e0bfef178911cc73949ea) [cmake] NVDEC: define HAVE_NVDEC_X11 without a value
+- [`e786c029`](https://github.com/xbmc/xbmc/commit/e786c0294d156fa424b64dcfb801080ac0e9a8fd) [windowing] X11: register NVDEC with EGL too
+- [`5fa876eb`](https://github.com/xbmc/xbmc/commit/5fa876eb9ac57cd3d010e3c7b930f70f6ef70d17) [games] Define CControllerNode constructors out of line
+- [`8026460a`](https://github.com/xbmc/xbmc/commit/8026460ad74cd28b140e08ee252d0e4618f42d62) [network] Define CWakeOnAccess destructor out of line
+- [`e6d48bf6`](https://github.com/xbmc/xbmc/commit/e6d48bf6cd40c3cdcead92b01d439e9179bec2a3) [android] Define CWinSystemAndroidGLESContext destructor out of line
+- [`9a0ed2ea`](https://github.com/xbmc/xbmc/commit/9a0ed2ea36e3aa631f54e89c209d7534e4edb3c7) [RetroPlayer] Define shader LUT destructors out of line
+- [`feb52faf`](https://github.com/xbmc/xbmc/commit/feb52faf7b17df89f4cf38e3bcaea1d446197e35) [AudioEngine] Define CActiveAEStream destructor out of line
+- [`9bf816e3`](https://github.com/xbmc/xbmc/commit/9bf816e30b70a89cc32242de9f48c8ef5a489f79) [BackgroundInfoLoader] Drop braced initializer from m_thread
+- [`3e7aa03a`](https://github.com/xbmc/xbmc/commit/3e7aa03a950b39ea21273234b829fcc5ba62739f) [games] Define dialog destructors out of line
+- [`a057a11d`](https://github.com/xbmc/xbmc/commit/a057a11da3d08d799d4bf32e58af309477c7bdd4) [darwin] Define CPUInfo destructors out of line
+- [`87ef3027`](https://github.com/xbmc/xbmc/commit/87ef3027180612fae2e504f285af102833016fae) [pictures] Define CGUIDialogPictureInfo destructor out of line
+- [`8b99456f`](https://github.com/xbmc/xbmc/commit/8b99456f2feef60e3eaf863fbec333271859778e) [PVR] Define destructors out of line
+- [`daaa11c1`](https://github.com/xbmc/xbmc/commit/daaa11c11fb3d632533694ab9e48df67089e280b) [video] Define CGUIDialogVideoManager destructor out of line
+- [`949d5e0f`](https://github.com/xbmc/xbmc/commit/949d5e0f737ed54ae6d00d5d03e26919456d2bc0) [AudioEngine] Define CAESinkPipewire destructor out of line
+- [`ceac7fb8`](https://github.com/xbmc/xbmc/commit/ceac7fb89fa92b029b4e48404fd31b94cdd4f7c2) [windowing][gbm] Define CWinSystemGbmGLContext destructor out of line
+- [`a07cc444`](https://github.com/xbmc/xbmc/commit/a07cc4440fa9a311e4e23bf3a6f20dfed43372c2) [input] Define CKeymapHandler destructor out of line
+- [`a0d8cc87`](https://github.com/xbmc/xbmc/commit/a0d8cc873e95e16ba34cd52f368dd6dfe61f1c58) [guilib] Define CGUIVisualisationControl destructor out of line
+- [`aa7c58b8`](https://github.com/xbmc/xbmc/commit/aa7c58b8f110cb3669cda7cab22188d6facc813b) [PVR] Define CGUIEPGGridContainer destructor out of line
+- [`3e079989`](https://github.com/xbmc/xbmc/commit/3e079989165395d4fc189fa928c43bdf49767cd7) [PVR] Define CPVRGUIInfo destructor out of line
+- [`c073ec0b`](https://github.com/xbmc/xbmc/commit/c073ec0b27c208bd56ca5d80a2351bffba4ef94f) [windows] Define CGUIWindowScreensaver destructor out of line
+- [`c56daad7`](https://github.com/xbmc/xbmc/commit/c56daad780cd6f2d8e9a9ac9152f3ffeb52cb51d) [depends] Require a C++23 compiler
+- [`952d1fa8`](https://github.com/xbmc/xbmc/commit/952d1fa824664ebf30f789b5fb7d89ad2552a099) [cmake] Switch to C++23
+- [`83fa470e`](https://github.com/xbmc/xbmc/commit/83fa470e3265a585dce6cd0569d2e26156604b8f) [docs] Add design process proposal
+- [`83377a61`](https://github.com/xbmc/xbmc/commit/83377a61c26875f60b470ffc77e219b2989d1e11) docs: clarify design RFC agreement and escalation
+- [`c46cadd8`](https://github.com/xbmc/xbmc/commit/c46cadd83fa96a9e818e038aaa564dc8ba7e9155) Estuary: Color controller batteries by charge state and level
+- [`db1516fd`](https://github.com/xbmc/xbmc/commit/db1516fd6ecd00b800d50cf6a409f4dd91819fa6) [Peripherals] Notify observers of controller battery changes
+- [`049d61d3`](https://github.com/xbmc/xbmc/commit/049d61d3a7c4c3e7f4768680ba38a82d816456c4) [CMake] Avoid repeatedly scanning binary add-on sources for API dependencies
+- [`1c2ced08`](https://github.com/xbmc/xbmc/commit/1c2ced0879668924e2b5220375570501bd9fba86) [docs] Clarify design requirements and archive completed designs
+- [`b5bad16f`](https://github.com/xbmc/xbmc/commit/b5bad16fa9d849a493e074622b1f3a778eac2e52) [AudioEngine] ActiveAE: Do not adjust audible samples after measuring the sync error
+- [`b7850322`](https://github.com/xbmc/xbmc/commit/b78503226f5e9e7d254843c91d38cf38c63b3c34) [VideoPlayer] Use av_packet_side_data_free in FreeDemuxPacket
+- [`7208abe6`](https://github.com/xbmc/xbmc/commit/7208abe6f1e303a76508eefae5e072c51396973d) [Windows][UWP] Use FILE_READ_ATTRIBUTES in CWin32File::Stat
+- [`5ad3b64a`](https://github.com/xbmc/xbmc/commit/5ad3b64a6320f75aa0819b502c9472af38a7bdc1) [VideoPlayer] Transfer AVPacket side_data ownership in ReadInternal
+- [`706f8462`](https://github.com/xbmc/xbmc/commit/706f846285f6d3eb830b949672c900e52fe1a7f5) [VideoPlayer] Store CDVDMessageQueue items in std::deque
+- [`4af7d456`](https://github.com/xbmc/xbmc/commit/4af7d4564ebc971df368cbdc91da9d8b69a6db14) [VideoPlayer] Coalesce m_hEvent.Set() calls in CDVDMessageQueue
+- [`25d7b54d`](https://github.com/xbmc/xbmc/commit/25d7b54d93c728ce53a86877d4bcd7a0d882cbe8) [VideoPlayer] Avoid shared_ptr copies in CDVDMessageQueue packet casts
+- [`e054b7e3`](https://github.com/xbmc/xbmc/commit/e054b7e3aec3640aea6dedf0677fb1afdd94f731) [VideoPlayer] Avoid re-locking m_section in GetLevel and GetTimeSize
+- [`5fdf0659`](https://github.com/xbmc/xbmc/commit/5fdf0659a18f9f149a6e51b7ee2ef3114792d5db) [Android][AudioTrack] Cache AudioTimestamp framePosition and nanoTime
+- [`a5955c2a`](https://github.com/xbmc/xbmc/commit/a5955c2a34f1310d8e0d38aa4d5cdcc27db033bc) [Android][AudioTrack] Skip redundant getLatency() during raw passthrough
+- [`aaf8474f`](https://github.com/xbmc/xbmc/commit/aaf8474f8c93853abf6a322c4cd11197bed90dac) VideoLayerBridgeDRMPRIME: don't align the CRTC rect to even coordinates
+- [`645da07a`](https://github.com/xbmc/xbmc/commit/645da07af58f71d8830781534feb04bdb918ff6c) [addons] Fix AddonInstaller job tracking on cancel and abort
+- [`be4a634e`](https://github.com/xbmc/xbmc/commit/be4a634e2aa0069263a46a28d807553d18b59fe6) [addons] Test AddonInstaller cancel and abort during install
+- [`d08100d1`](https://github.com/xbmc/xbmc/commit/d08100d1cbfcf7f3deea69845675ba175db265d2) [GLES] Keep text and outlines aligned on large font atlases
+- [`0c739dd5`](https://github.com/xbmc/xbmc/commit/0c739dd5fe7185ae46e61609eec6180763e34d7b) [GLES] Preserve texture coordinates when clipping GUI images
+- [`b6cfa258`](https://github.com/xbmc/xbmc/commit/b6cfa25803bcc38e53ddfdf820b09fb23e92545a) [GLES] Preserve texture coordinates for cropped RGB video
+- [`117f638a`](https://github.com/xbmc/xbmc/commit/117f638a39c720d4e72562231e2f65bf2e1b9fd6) [GLES] Preserve YUV sampling coordinates and packed pixel positions
+- [`1d6bbe3c`](https://github.com/xbmc/xbmc/commit/1d6bbe3c6150e406e4f2c54afd17d7604910b50d) [GLES] Fix FAST scaler shader compilation on strict GLES 3.1 drivers
+- [`73acc941`](https://github.com/xbmc/xbmc/commit/73acc941674ca1bd194a4992dda617c5bfc479fd) [guilib] Reuse cached text geometry during fades and zooms
+- [`ee19c39b`](https://github.com/xbmc/xbmc/commit/ee19c39b0a671c9b2c5cf6c1da630f44d45a6ee2) [Wayland] Wake the idle GUI on input and process events earlier
+- [`9fa90df5`](https://github.com/xbmc/xbmc/commit/9fa90df5ce999ae30ae28b0da928797c295f6442) [guilib] Keep GLES text geometry when the font atlas grows
+- [`5ff465a6`](https://github.com/xbmc/xbmc/commit/5ff465a6e3a121bfac8ec8b45339668149331263) [guilib] Skip fully clipped textures before renderer setup
+- [`17148691`](https://github.com/xbmc/xbmc/commit/171486918fc03d66bea1802e6240313a43ce1a79) [Bluray] M2TSParser: Take TrueHD's AC-3 core as data without a codec
+- [`1e73b894`](https://github.com/xbmc/xbmc/commit/1e73b89434f3c5928a6e3b15ba289a0bbfe09887) [FileItem] Replace original_listitem_url with unresolved_path
+- [`46560a65`](https://github.com/xbmc/xbmc/commit/46560a65129cd4e4af00ef8447958c987d84ac2b) [WASM] Add device:// for folders chosen in the browser
+- [`1a4f9971`](https://github.com/xbmc/xbmc/commit/1a4f99715d4cbecb397f43fd2162470253b54665) [depends] Bump libffi to 3.8.3
+- [`e975084d`](https://github.com/xbmc/xbmc/commit/e975084d6b749c432c2acd23c252009db2b7d599) [depends] Bump SQLite to 3.55.0
+- [`496fbd10`](https://github.com/xbmc/xbmc/commit/496fbd10e60dbe1190fb33f56ebb617dc44257b8) [depends] Bump Python to 3.15.3
+- [`3050c668`](https://github.com/xbmc/xbmc/commit/3050c66801c90a57e65567cd4c9e82f861ddb5a1) [depends] Bump PyCryptodome to 4.8.0
+- [`ed841ada`](https://github.com/xbmc/xbmc/commit/ed841adaa6057f1e567db4ef2d2422655bc23c27) [depends] Bump PCRE2 to 10.50
+- [`0e4dadd2`](https://github.com/xbmc/xbmc/commit/0e4dadd2b8403a3aa85c6865ae68a960824b23e9) [depends] Bump Samba to 4.25.4
+- [`a5ad75ed`](https://github.com/xbmc/xbmc/commit/a5ad75ededec32d2b3518a0704ca047bf994c7d5) [depends] Bump FlatBuffers to 26.12.11
+- [`722ba9f8`](https://github.com/xbmc/xbmc/commit/722ba9f882db9379e95def39fd5baa682f29271b) [depends] Bump curl to 8.24.0
+- [`b61419fb`](https://github.com/xbmc/xbmc/commit/b61419fb6cde280243e396d85b841d6e85fac9c7) [depends] Bump libgcrypt to 1.12.5
+- [`900a0a6a`](https://github.com/xbmc/xbmc/commit/900a0a6a6f85bbf7610c07902693b59323bdaec0) [depends] Bump libjpeg-turbo to 3.2.2
+- [`20c3a2c1`](https://github.com/xbmc/xbmc/commit/20c3a2c10438844bc0ca5e0b580b69e8e60e36c6) [depends] Bump eudev to 3.3.2
+- [`50175ac2`](https://github.com/xbmc/xbmc/commit/50175ac236659977448f5f6829ebc3d53406d18e) [depends] Bump libxkbcommon to 1.13.3
+- [`9c8332b9`](https://github.com/xbmc/xbmc/commit/9c8332b991b5b7553f8ffe25362611418771f0fb) [depends][native] Bump rustup to 1.29.4
+- [`1d086879`](https://github.com/xbmc/xbmc/commit/1d0868794f6f02062ba3fdddf50642f050c7e9b9) [depends][native] Bump Rust toolchain to 1.100.1
+- [`b474b82f`](https://github.com/xbmc/xbmc/commit/b474b82f1631938a17fc07161843f9e2f0233cc6) [VideoPlayer] Do not demux the interactive graphics of a Blu-ray menu
+- [`7ce50910`](https://github.com/xbmc/xbmc/commit/7ce5091040c067452045f5e8af3d9728149a75fe) [WASM] List device folders as local drives
+- [`fbb291d2`](https://github.com/xbmc/xbmc/commit/fbb291d2302b8385275b3defb0a7ea8099da99df) [WASM] Add "Add folder from this device..." to the file browser
+- [`9d6e9569`](https://github.com/xbmc/xbmc/commit/9d6e9569a199d3cebdc0dd483029a4a941313aec) [WASM] Allow removing a chosen device folder
+- [`631da19d`](https://github.com/xbmc/xbmc/commit/631da19d00f975f1077482cad446bcad85c4f537) [dialogs] Media source: Replace an edited path's item
+- [`f0d5005a`](https://github.com/xbmc/xbmc/commit/f0d5005ac23bd07dc124030c27edfbb125da9f10) [filesystem] Replace listed items instead of changing their paths
+- [`39c15d53`](https://github.com/xbmc/xbmc/commit/39c15d53e2ae52fa51df2ed900588efd1afdd330) [filesystem] Copy DAV and UPnP items under their listing path
+- [`eadf3a0d`](https://github.com/xbmc/xbmc/commit/eadf3a0de27525a1b09080fbc09b4f80335795e4) [FileItem] Add a constructor for an add-on's item under a path
+- [`8ca71751`](https://github.com/xbmc/xbmc/commit/8ca71751e1153f85b5d7c282764b69401b040dbb) [filesystem][playlists] Create RSS and PLS items under their path
+- [`6c2e4767`](https://github.com/xbmc/xbmc/commit/6c2e4767d8bba617e2761f161b96d832e1133f90) [Music] Look up a cue sheet track's tag by its start offset
+- [`07a7cb04`](https://github.com/xbmc/xbmc/commit/07a7cb04a3ddca842221b7dbf21416bf7519b194) [filesystem] Normalize VFS archive items by copying them
+- [`115bea21`](https://github.com/xbmc/xbmc/commit/115bea212b44cb56c3621635bb94750e6556166d) [Video] Give new items their path when constructing them
+- [`6aae4b09`](https://github.com/xbmc/xbmc/commit/6aae4b0976c505166e6ed02e87117cfffe059897) [Bluray] Report a 3D player so that a 3D disc's menu plays
+- [`a930e40f`](https://github.com/xbmc/xbmc/commit/a930e40fddad3a24b7510697eb37c66d4de6f293) [depends] Fix libgcrypt assembly on iOS and tvOS
+- [`a0ae470a`](https://github.com/xbmc/xbmc/commit/a0ae470a02a33515d593aa04d8ca4494b2d880c3) [depends] Publish verified tarballs atomically in the shared cache
+- [`ed7ffd4c`](https://github.com/xbmc/xbmc/commit/ed7ffd4c33655e771dc3b8f71db137abaa404c3b) [video] Copy items under their new path instead of changing it
+- [`77a4ad5a`](https://github.com/xbmc/xbmc/commit/77a4ad5a0d66c7c04470609ba0fa9b05d80a874e) [GUI] Use the login just entered when the file browser lists again
+- [`67d96b6a`](https://github.com/xbmc/xbmc/commit/67d96b6af525b51c7bdb89cbc345f7cec3007cae) [VideoRenderers][MediaCodec] Rebuild the MediaCodec renderer when the buffer type changes
+- [`17e7a055`](https://github.com/xbmc/xbmc/commit/17e7a055d0ad3015cae02f808971516c9aea75f4) [DVDCodecs][MediaCodec] Render rotated videos with EGL on TVs
+- [`0134b637`](https://github.com/xbmc/xbmc/commit/0134b637f8b231fbbec7df5ae55987610c1b409d) [VideoRenderers][MediaCodec] Drop the unused surface rectangle widening
+- [`3f8c1901`](https://github.com/xbmc/xbmc/commit/3f8c19018013430a6edcc261e9ddcc2171e9f9e2) [video] Give local helper items their path when constructing them
+- [`168469a3`](https://github.com/xbmc/xbmc/commit/168469a3acff5e2835b6ca879b335681a6f8bc64) [video] Do not change the path of items given to helpers
+- [`cdcf83b7`](https://github.com/xbmc/xbmc/commit/cdcf83b7a5dbe3aa3324ee47c707ffe8d18c74f6) [video] Replace rewritten list items with copies under their new path
+- [`bd812493`](https://github.com/xbmc/xbmc/commit/bd812493edb3b046588c6fa877327fe45b85fd92) [music] MusicDatabase: Create song items with their path
+- [`39a65773`](https://github.com/xbmc/xbmc/commit/39a657734356a6b3686e3955a0db971e29d8d9c7) [json-rpc] Replace items instead of changing their path
+- [`d8cf7ec7`](https://github.com/xbmc/xbmc/commit/d8cf7ec76fd288c5ccff91679c0931e23de48333) [PVR] Create timer items with their listing path
+- [`9f1904b0`](https://github.com/xbmc/xbmc/commit/9f1904b0697a03e798df0719f48ff556c0b4a2d8) [FileItem] Create items with their final path
+- [`0ef8cbfe`](https://github.com/xbmc/xbmc/commit/0ef8cbfe8952b80304a7cc1d43d44797a6ef7502) [NFS] Keep reads in flight ahead of a reader of whole chunks.
+- [`8fa94df5`](https://github.com/xbmc/xbmc/commit/8fa94df50bed14cf56ffc388d9ef7999ba64fa25) [Bluray] Count a menu shown outside the top menu title as a menu
+- [`0d304a9f`](https://github.com/xbmc/xbmc/commit/0d304a9f8a15c637d56aa818c2adae186cca84ca) [VideoPlayer] Keep whether a Blu-ray menu shows subtitles
+- [`aba3b7cf`](https://github.com/xbmc/xbmc/commit/aba3b7cf5d759c046b727f960a7fd2b4ce0aa638) [Bluray] Keep playing a disc without titles when its menu is asked for
+- [`4d17f6d0`](https://github.com/xbmc/xbmc/commit/4d17f6d0631887fe1112f74b6eb37967b6e1409b) [filesystem][upnp] Create parsed items with their path
+- [`11063c50`](https://github.com/xbmc/xbmc/commit/11063c5040b42c52a0c0246d2702f8d4a1367efe) Merge pull request #30676 from alephnot/pr/addon-installer-job-fixes
+- [`2b10a86b`](https://github.com/xbmc/xbmc/commit/2b10a86be5637fcb29c7b05c4c49d28f745af4dc) Merge pull request #31433 from ksooo/fileitem-pvr-timer-items
+- [`022265ee`](https://github.com/xbmc/xbmc/commit/022265eef8374c7fb42d16a24689976e87afc9ac) Merge pull request #31348 from ksooo/fileitem-dialog-paths
+- [`fd5bf50e`](https://github.com/xbmc/xbmc/commit/fd5bf50e52abfaa7bef8b621386dbaaab81e2cd3) Merge pull request #31379 from ksooo/fileitem-ctor-video
+- [`dd035cea`](https://github.com/xbmc/xbmc/commit/dd035ceaefc3e1a1a9502bfa61bff81eee7e85ff) Merge pull request #31393 from ksooo/fileitem-unresolved-path
+- [`722d2803`](https://github.com/xbmc/xbmc/commit/722d2803f675a609cbc531e331aa46e68bb5d836) Merge pull request #31394 from ksooo/fileitem-listing-copies
+- [`9b0ef560`](https://github.com/xbmc/xbmc/commit/9b0ef560c13ca1741b863f5a0004ea20c5030cff) Merge pull request #31377 from 78andyp/m2ts-core-codec-id
+- [`8e511a8f`](https://github.com/xbmc/xbmc/commit/8e511a8fddb61064eeadb26b50413d7738492941) Translated using Weblate (Spanish (Spain) (es_es)) (#31438)
+- [`1b3dd6a3`](https://github.com/xbmc/xbmc/commit/1b3dd6a3f3d31a78fa95b2f5422f0de4132b39ab) [Windows] Update TexturePacker tool and required dependencies
+- [`5e6d695e`](https://github.com/xbmc/xbmc/commit/5e6d695eef2a097eb2eccc49f11da25ec9434f31) [Video] Look in a .tar.gz beside a video, not play it as its audio.
+- [`ff699b41`](https://github.com/xbmc/xbmc/commit/ff699b419acd347b66b7d4d34239e525924a5b68) Merge pull request #31248 from sundermann/cmake-addon-api-scan
+- [`e2f9c8a6`](https://github.com/xbmc/xbmc/commit/e2f9c8a626571bc1cd8cc8ebf1e7c0f6fe37e5c7) VideoPlayer: play Dolby Vision through Media Source Extensions
+- [`e5235aa7`](https://github.com/xbmc/xbmc/commit/e5235aa74d58c0ee9749fc06572df2c86cba9623) Merge pull request #31411 from 78andyp/nfs-reads-in-flight
+- [`a0637403`](https://github.com/xbmc/xbmc/commit/a0637403b24bd5bed6cb9a0115b8d3283d72bf4b) Merge pull request #31286 from ksooo/activeae-sync-early-start
+- [`5af25a64`](https://github.com/xbmc/xbmc/commit/5af25a6487634711e9f72e4d49eddb013568e959) Merge pull request #31370 from sundermann/gles-texture-precision
+- [`2c030a64`](https://github.com/xbmc/xbmc/commit/2c030a64b7b7406e8c616391c7e58c1d0146f0da) Merge pull request #31371 from sundermann/gles-fast-texture
+- [`f1a68973`](https://github.com/xbmc/xbmc/commit/f1a6897321c0a63c5942e2c992c82ba779fcbabc) Merge pull request #31373 from sundermann/font-cache-animations
+- [`db3679f5`](https://github.com/xbmc/xbmc/commit/db3679f51995627e0fc55298b6398555f7af987e) Merge pull request #31374 from sundermann/wayland-input-latency
+- [`03efe3d2`](https://github.com/xbmc/xbmc/commit/03efe3d2a216bbdad6884982819252afee189365) Merge pull request #31375 from sundermann/gles-skip-clipped-textures
+- [`cc68354b`](https://github.com/xbmc/xbmc/commit/cc68354b41273b8b59c97e8fd06b16f4070f9ac3) Merge pull request #31376 from sundermann/gles-font-atlas-growth
+- [`63483ccf`](https://github.com/xbmc/xbmc/commit/63483ccf364acb6e0f8fdf6496cef0b7cbc490f2) [WASM] Report the HDR types of the display
+- [`b74ba4e5`](https://github.com/xbmc/xbmc/commit/b74ba4e5a70613f562dc9844e050a0e62d36b98f) [guilib] Avoid redrawing labels while waiting to scroll
+- [`cbfa8945`](https://github.com/xbmc/xbmc/commit/cbfa8945ec141adbdb64b8d8e500c126b32b66ff) [FileItem] Give items made from a library tag their path when constructing them
+- [`7a9e8a94`](https://github.com/xbmc/xbmc/commit/7a9e8a9404e5d43888f44b01a32eb299d8134e35) Merge pull request #31410 from sundermann/depends-bumps-2026-12-18
+- [`a0519d28`](https://github.com/xbmc/xbmc/commit/a0519d285e1086ccc4210ecc75d60a1475713e62) Merge pull request #31414 from ksooo/music-loadmusictag-start-offset
+- [`4377d5d8`](https://github.com/xbmc/xbmc/commit/4377d5d8517a05f47aa2f85639a55b059703e618) [FileItemList] Do not update ".." with the item it leads back to
+- [`8a05bf22`](https://github.com/xbmc/xbmc/commit/8a05bf2235d193f44e8838b99c17ba57d2ebeaed) [Music] Info dialog: Do not change the item's path to browse for art
+- [`57f086d4`](https://github.com/xbmc/xbmc/commit/57f086d4b17aab4779519c5fafe12bc94e30c39b) [Music] Do not change the path of cue sheet tracks to count their plays
+- [`c5d65b19`](https://github.com/xbmc/xbmc/commit/c5d65b19439d7bf944c0d414f00df94b7c46de3b) Merge pull request #30886 from clementperon/upstream/wasm-device-folder
+- [`d82229ad`](https://github.com/xbmc/xbmc/commit/d82229ad66cf6076dfef75d65e9ce29872d97f25) Merge pull request #31396 from ksooo/fileitem-copy-new-path
+- [`84a36094`](https://github.com/xbmc/xbmc/commit/84a3609449228e03df92fbb180db464a4f4c9c06) Merge pull request #31397 from ksooo/fileitem-parsed-items
+- [`b1c208fe`](https://github.com/xbmc/xbmc/commit/b1c208fe6d1df7599c8b19ece41763cea94e2fa7) Merge pull request #31418 from ksooo/fileitem-vfs-wrapper-items
+- [`f3a4206d`](https://github.com/xbmc/xbmc/commit/f3a4206de62f7f1541b6a666f8d05425c0851442) Merge pull request #31422 from ksooo/fileitem-video-copies
+- [`dca5ee1c`](https://github.com/xbmc/xbmc/commit/dca5ee1c16da416e45758c1acf17468dee058a08) Merge pull request #31426 from ksooo/fileitem-video-local-items
+- [`f5e7857b`](https://github.com/xbmc/xbmc/commit/f5e7857b585edc66baf2e71ff344dcc1aafb7851) Merge pull request #31427 from ksooo/fileitem-video-list-rewrites
+- [`44af7b2e`](https://github.com/xbmc/xbmc/commit/44af7b2e236e399a616a7878bedb966ee70c5d80) Merge pull request #31428 from ksooo/fileitem-video-helpers
+- [`f991faa0`](https://github.com/xbmc/xbmc/commit/f991faa072ff2fd0d2387425bfbdb413647bbd0e) Merge pull request #31429 from ksooo/fileitem-music-dataset-items
+- [`8c7f0c27`](https://github.com/xbmc/xbmc/commit/8c7f0c2776e772e1a0dff29e88cc117147e4078b) Merge pull request #31431 from ksooo/fileitem-jsonrpc-copies
+- [`1851aa30`](https://github.com/xbmc/xbmc/commit/1851aa30bd00b5a12c644bff1e138d255686e223) Merge pull request #31432 from ksooo/fileitem-misc-final-paths
+- [`17067060`](https://github.com/xbmc/xbmc/commit/1706706067bfdd8f23bbeb650b22f97e63481785) [VideoPlayer] Seek external audio files only where the video goes.
+- [`3c491537`](https://github.com/xbmc/xbmc/commit/3c4915375cda86dfe77f1e5d5b23716bb8cc3fd7) [Subtitles] Fix defaultStyle string leaks in Libass
+- [`6aa08afa`](https://github.com/xbmc/xbmc/commit/6aa08afa67a0cd5851cd2c1c11b3d08af780e1e7) [Subtitles] Fix DeleteEvents bounds in Libass
+- [`d0d6fd0f`](https://github.com/xbmc/xbmc/commit/d0d6fd0f22c5fa803752305140f7c1992f817bda) [VideoPlayer] Snapshot CVideoSettings once in frame output paths
+- [`da948e74`](https://github.com/xbmc/xbmc/commit/da948e74b6a742701842ddd2097afa4d35f250a8) [VideoPlayer] Skip redundant SetRenderClockSync updates in CProcessInfo
+- [`33d37604`](https://github.com/xbmc/xbmc/commit/33d37604daa32f1d2d52c036267d58c548bb90dd) [Android] Preserve overlapping sleep/wake power transitions
+- [`d535e14b`](https://github.com/xbmc/xbmc/commit/d535e14b9b59ce91a5d3b4cd57643bb46b2ca894) [docs] Record agreement on the design process
+- [`7c474f1e`](https://github.com/xbmc/xbmc/commit/7c474f1edf7ea618151c111cf4068c26d21090c0) [docs] Adopt the agreed design process (#31203)
+- [`7e16ff01`](https://github.com/xbmc/xbmc/commit/7e16ff0140c6338eacacb6eaec14dbf8f8b15623) Merge pull request #30499 from mskpluk/nvdec
+- [`8f914d5b`](https://github.com/xbmc/xbmc/commit/8f914d5b30d5320a3fd63908f34495e4a5a58451) [video] Info dialog: Give a refreshed library item the path of its new id
+- [`84323838`](https://github.com/xbmc/xbmc/commit/8432383827b23e7f04e3a911e1d4098ed64b07f0) [video] Keep the path of items given season and set details
+- [`65daca88`](https://github.com/xbmc/xbmc/commit/65daca8852c85adebd62b291afb3854fc00cbe5a) [filesystem] Include sys/socket.h in TestCurlFile
+- [`181ef645`](https://github.com/xbmc/xbmc/commit/181ef645e67e0c7e0a7812fdcbcac87c9e4e8544) Merge pull request #31177 from garbear/battery-colors
+- [`6e9eedd2`](https://github.com/xbmc/xbmc/commit/6e9eedd228d1491a50e44ae5c21406a7ab738db2) Merge pull request #31389 from 78andyp/bluray-menu-fixes
+- [`57bc201a`](https://github.com/xbmc/xbmc/commit/57bc201a31c142795758414886330dd9cddf378f) Merge pull request #31423 from 78andyp/filebrowser-login-credentials
+- [`aeb031f8`](https://github.com/xbmc/xbmc/commit/aeb031f84d264bb5bd86ab554de3bea0dd5bc163) [VideoPlayer] Cancel the jobs when the TestVideoPlayer suite ends
+- [`005cb9ef`](https://github.com/xbmc/xbmc/commit/005cb9ef90ad3a8dfad644eaa5613fac07c2b2f0) Merge pull request #31256 from cheeeee/win32-stat-readonly-open
+- [`77493ba2`](https://github.com/xbmc/xbmc/commit/77493ba29b42eb40801ca1ce0865393163d0e2e2) Merge pull request #31231 from cheeeee/subtitles-libass-leaks-bounds
+- [`2b45d92e`](https://github.com/xbmc/xbmc/commit/2b45d92eafdc344e5f271832f448311b69928c2e) Merge pull request #31439 from thexai/texturepacker
+- [`d5cc8b33`](https://github.com/xbmc/xbmc/commit/d5cc8b33857f3104e2b8dc8c5249a0e8f04798db) Merge pull request #31149 from cheeeee/android-sleep-wake-fixes
+- [`1e10acdb`](https://github.com/xbmc/xbmc/commit/1e10acdb8f0e06ff0149589cb5b2949e543879ca) Merge pull request #31282 from cheeeee/dvdmessagequeue-deque
+- [`35f21853`](https://github.com/xbmc/xbmc/commit/35f21853fdbab3a8aa7c7ac1881d3e9f63fb16d4) Merge pull request #31372 from sundermann/guilib-scroll-delay
+- [`662a28ac`](https://github.com/xbmc/xbmc/commit/662a28aceb67015a4e3c092e8dcc576a45ad986d) Merge pull request #31279 from cheeeee/demux-ffmpeg-sidedata
+- [`368b19f5`](https://github.com/xbmc/xbmc/commit/368b19f58df22a58cd919705230157bee408fd75) [depends][configure] Align configure summary output and wrap long values
+- [`6b4d7521`](https://github.com/xbmc/xbmc/commit/6b4d7521b387e9f3180ccd18f6e97ade5775774f) Merge pull request #31465 from lrusak/freebsd-curlfile-test-includes
+- [`03242b20`](https://github.com/xbmc/xbmc/commit/03242b20e668aa5e88cd395e39f27332f337123e) Merge pull request #31430 from ksooo/fileitem-parsed-network-items
+- [`5e25058f`](https://github.com/xbmc/xbmc/commit/5e25058f9a603cd776c2fdcb8040dc76eed64b87) Merge pull request #31342 from ksooo/fileitem-music-paths
+- [`867d3f53`](https://github.com/xbmc/xbmc/commit/867d3f533f4445208c00b36257df154fa069a86e) Merge pull request #31152 from sundermann/cxx23
+- [`adcd02c0`](https://github.com/xbmc/xbmc/commit/adcd02c0c7d1973a5e4f9469ba418cdcdfe574a4) [Music] Count a cue sheet track's play by its start offset
+- [`7e284060`](https://github.com/xbmc/xbmc/commit/7e284060142bbfc8b78de6c45c8676b25b58c45e) [depends][python3] Fix socket netdb_lock crash with subinterpreters
+- [`5a3138c2`](https://github.com/xbmc/xbmc/commit/5a3138c2a8d4c52ef005b3803fea95f5bdf513f2) Merge pull request #31424 from sasha-spb-ru/fix-android-tv-video-rotation
+- [`656fb9e0`](https://github.com/xbmc/xbmc/commit/656fb9e0119b3e16b97dd09a60d9f94283b46b93) [WASM] Keep the preloaded filesystem LZ4-compressed in memory
+- [`55eafbce`](https://github.com/xbmc/xbmc/commit/55eafbce6a1845fc6259301690921b45197d2d31) [WASM] Build only the FFmpeg filters, encoders and muxers Kodi uses
+- [`8f4fb990`](https://github.com/xbmc/xbmc/commit/8f4fb9902ec323307f7047b4d1f3b9869c22f688) Merge pull request #31416 from ksooo/fileitem-refreshed-item-path
+- [`bc8b92c1`](https://github.com/xbmc/xbmc/commit/bc8b92c1c93223c5a864c292732ec31dc01fdccb) Merge pull request #31436 from ksooo/fileitem-season-set-details
+- [`15e4d0bb`](https://github.com/xbmc/xbmc/commit/15e4d0bbe3e72b27bc01ee1bb797854f36a2e7bb) Merge pull request #31470 from joseluismarti/configure
+- [`be772283`](https://github.com/xbmc/xbmc/commit/be772283aa1b0451874e3dc4a4d1a330204e7dba) [interfaces][legacy] Set the path of a listitem through the ListItem
+- [`5c36b936`](https://github.com/xbmc/xbmc/commit/5c36b9368bfbfd4fe9c812b06b6e6af10495e22b) Merge pull request #31471 from ksooo/python-socket-netdb-lock
+- [`22b28e19`](https://github.com/xbmc/xbmc/commit/22b28e19827a2e896df1aa3aa69c9f15e93855fa) [FileItem] Replace the current directory item of the file browsers
+- [`f4d72027`](https://github.com/xbmc/xbmc/commit/f4d72027a56cb31ab661c91402d221fc8a9ab1ee) [GUIMediaWindow] Replace folder items to apply the filter option
+- [`325ba201`](https://github.com/xbmc/xbmc/commit/325ba2018256c800ce47a5fff0e69a019cd8d5d3) [FileItem] Give new items their path when constructing them
+- [`e9be5503`](https://github.com/xbmc/xbmc/commit/e9be5503b11481b4d77955954c0911bd5c9e23a3) [test] Give file items their path when constructing them
+- [`3e647395`](https://github.com/xbmc/xbmc/commit/3e647395f9d24a441dedfa3aaae6abddd1036c95) [VideoPlayer] CC: Don't report a 708 screen that stays empty
+- [`47547834`](https://github.com/xbmc/xbmc/commit/47547834b456401dfd25a0184527495e0eb99c36) [VideoPlayer] CC: Clear a 708 caption when the screen empties
+- [`3edc6be3`](https://github.com/xbmc/xbmc/commit/3edc6be3d2693137711c934dbf367a0a2c07ab87) [VideoPlayer] CC: Ignore a 708 CR when there's no current window
+- [`7f9e0895`](https://github.com/xbmc/xbmc/commit/7f9e0895ae020749b0545669fe18edb0da62af72) [VideoPlayer] CC: Scroll a 708 window only on a CR on its last row
+- [`0cbec33d`](https://github.com/xbmc/xbmc/commit/0cbec33d04b2070622b6511017901dc6f4e1adb1) [VideoPlayer] CC: Act on a repeated 708 DefineWindow
+- [`f7824056`](https://github.com/xbmc/xbmc/commit/f78240569f75ab56db45e9cb142f2f0307edb2b3) [VideoPlayer] CC: Keep a 708 window on the screen grid
+- [`4e198055`](https://github.com/xbmc/xbmc/commit/4e1980553e9af1d17721efc8f316c75f150163f9) [VideoPlayer] CC: Show 708 text written into any visible window
+- [`661fbc75`](https://github.com/xbmc/xbmc/commit/661fbc75f377f736ec3d1ccb963881a99e5185bf) [VideoPlayer] CC: Drop the 608 stream when 708 captions replace it
+- [`f9669b67`](https://github.com/xbmc/xbmc/commit/f9669b67d8ebad11811fe0b725f2b0f75cd51f62) [addons] Remove installed add-ons of a removed type
+- [`5b4e4580`](https://github.com/xbmc/xbmc/commit/5b4e4580bcbfa5ad86ec02b455f9db820823220b) Update translation files (#31474)
+- [`660d75f0`](https://github.com/xbmc/xbmc/commit/660d75f057acf0a41eb0eb80b4be7aa7841ce567) [WASM] addon_exports.py: add to the export lists by default
+- [`816895ee`](https://github.com/xbmc/xbmc/commit/816895eef653eb801a5c763a4c146b0b9ba86531) [WASM] Regenerate the symbols exported to binary add-ons
+- [`1418b87f`](https://github.com/xbmc/xbmc/commit/1418b87f3215b3b3baf6c270fb279818cc568b00) Merge pull request #30601 from clementperon/upstream/wasm-lz4-package
+- [`cd5522a2`](https://github.com/xbmc/xbmc/commit/cd5522a26d60415908bb1d8a60cf0f2967b98a47) [JSONRPC] Only warn about a type that can't be parsed at all
+- [`740d0355`](https://github.com/xbmc/xbmc/commit/740d0355cbadc900da78786a71554a855a334f42) bump libandroidjni
+- [`b9e7ccfe`](https://github.com/xbmc/xbmc/commit/b9e7ccfeba062459eb9fece9cfe22c014de1684e) wasm/filesystem: report an HTTP status line for XHR files
+- [`2eabd40d`](https://github.com/xbmc/xbmc/commit/2eabd40d72aa8fe2c1835280f49fec54943a52b7) [Android] Replace direct JNI call with CJNIPowerManager.isInteractive
+- [`1479740a`](https://github.com/xbmc/xbmc/commit/1479740ad30203e8b669f6383d6830d8a79c82d5) Merge pull request #31449 from ksooo/music-playcount-start-offset
+- [`58953558`](https://github.com/xbmc/xbmc/commit/589535584b4795314d5fb8d0883274170080cf76) wasm/filesystem: report the download speed of XHR files
+- [`e3cee0ae`](https://github.com/xbmc/xbmc/commit/e3cee0ae0961290e965cb87ee8604cc3a1d2180d) VideoPlayer: report the display resolution to input streams on wasm
+- [`c1972f6e`](https://github.com/xbmc/xbmc/commit/c1972f6e4730c10e3379e6a5a1590818faeb86a6) Merge pull request #31444 from 78andyp/multisource-seek-main
+- [`99c00925`](https://github.com/xbmc/xbmc/commit/99c009258df2e71be7810ff19c763f404357bec4) Merge pull request #31443 from 78andyp/archive-compound-associated
+- [`af4f2443`](https://github.com/xbmc/xbmc/commit/af4f2443ce641c49ccdac4bdb3d67df528beaebf) [VideoPlayer] Offer no seek where the demuxer can't make one.
+- [`43d94222`](https://github.com/xbmc/xbmc/commit/43d9422213f8e36de661d91234fffae9de6edff3) [Video] Keep a DVD's play count on the drive's file
+- [`8b65e5bf`](https://github.com/xbmc/xbmc/commit/8b65e5bfa6fe1de82722d968c18afada14f408d9) [addons] Say when a repository does not support this Kodi version
+- [`6862bd82`](https://github.com/xbmc/xbmc/commit/6862bd82aae5b33bbeed229cd1a1b7b3d9bd0f8f) Merge pull request #31468 from lrusak/testvideoplayer-cancel-jobs
+- [`75e516dd`](https://github.com/xbmc/xbmc/commit/75e516ddd225e7c6d78754a4f22e2fcfdb572078) Merge pull request #31421 from ksooo/fileitem-tag-path-items
+- [`111d1105`](https://github.com/xbmc/xbmc/commit/111d11054949ef66589975c926fb99be7eb8b652) Merge pull request #31478 from ksooo/fileitem-wasm-new-items
+- [`d2646d82`](https://github.com/xbmc/xbmc/commit/d2646d82fabfa8ac599ce37074096d1511b8222e) Merge pull request #31479 from ksooo/fileitem-legacy-listitem-path
+- [`a95f94a3`](https://github.com/xbmc/xbmc/commit/a95f94a39f195d5e46924cbf856cb45828b8ecb9) Merge pull request #31480 from ksooo/fileitem-browser-directory-items
+- [`10cde998`](https://github.com/xbmc/xbmc/commit/10cde9981d13f30051d5ba374f629db8f72735f4) Merge pull request #31481 from ksooo/fileitem-filter-folder-items
+- [`b8b3b6b3`](https://github.com/xbmc/xbmc/commit/b8b3b6b36edb09a53e1c6e9d3cf878125943a578) Merge pull request #31482 from ksooo/fileitem-test-items
+- [`866c9dcd`](https://github.com/xbmc/xbmc/commit/866c9dcd60775b4f4055f4ef3fb9f7ac881badd1) Merge pull request #31484 from ksooo/addons-remove-removed-types
+- [`b427f304`](https://github.com/xbmc/xbmc/commit/b427f3042842d0f4a12f9300aacb787a0be3f316) Merge pull request #31489 from ksooo/jsonrpc-deferred-type-warning
+- [`d368f1c9`](https://github.com/xbmc/xbmc/commit/d368f1c9446e6c09e9c07280f7918cc8b3f88185) Merge pull request #31491 from joseluismarti/CJNIPowerManager
+- [`fb4574df`](https://github.com/xbmc/xbmc/commit/fb4574df6a927e22d15a7dee048de4ed9574789c) Merge pull request #31275 from cheeeee/android-audiotrack
+- [`8ee5d8a3`](https://github.com/xbmc/xbmc/commit/8ee5d8a3037a240b83888c8f2f55a2cb503bdcd1) Merge pull request #31146 from cheeeee/videoplayer-info-updates
+- [`3e66ea15`](https://github.com/xbmc/xbmc/commit/3e66ea15e76789452e1ad711ae473c6fb72c833d) Merge pull request #31306 from alephnot/repo-version-gate-message
+- [`658d49a2`](https://github.com/xbmc/xbmc/commit/658d49a2ff4ab65e9735d1cd56b0b7a3e4e73eb1) Merge pull request #31295 from popcornmix/drm-crtc-rect-unaligned
+- [`916bc2ff`](https://github.com/xbmc/xbmc/commit/916bc2ff5dfc4720c182332fa4c859969b37e23e) Merge pull request #31014 from 78andyp/cc708-decoder-fixes
+- [`23c21638`](https://github.com/xbmc/xbmc/commit/23c216387979506c27c9e7cc67a8d4de7ce0f2b9) Merge pull request #31445 from 78andyp/demux-canseek
+- [`006bd458`](https://github.com/xbmc/xbmc/commit/006bd4585835b5518296b8a63934da96e21d42cf) Merge pull request #31454 from 78andyp/dvd-play-count-drive-file
+- [`b3588e6f`](https://github.com/xbmc/xbmc/commit/b3588e6f8f68ebb6540baa47e43afcbfabecbfb8) Merge pull request #30600 from clementperon/upstream/wasm-ffmpeg-allowlist
+- [`4892f8cb`](https://github.com/xbmc/xbmc/commit/4892f8cb752542c00c76497d6eafabf684675747) Merge pull request #31446 from clementperon/upstream/wasm-mse-dolby-vision
+- [`55107bcf`](https://github.com/xbmc/xbmc/commit/55107bcf5df104b3d0f859793a587a5e45a24a1c) Merge pull request #31477 from clementperon/upstream/wasm-addon-exports-pvr
+- [`a3a5fb2c`](https://github.com/xbmc/xbmc/commit/a3a5fb2c656ed8a3359b29a3441f7cc740b1f620) Merge pull request #31495 from clementperon/upstream/wasm-adaptive-selection
+- [`575c8718`](https://github.com/xbmc/xbmc/commit/575c8718ae134cfb098306a1577fe20f8bbc040f) Merge pull request #31490 from clementperon/upstream/wasm-xhr-status-line
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/c20f23af...575c8718)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261221-575c8718-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261219-c20f23af
 
 **Homebrew Version:** `23.26.353`
