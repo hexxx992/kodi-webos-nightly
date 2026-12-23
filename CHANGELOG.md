@@ -1,5 +1,93 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261222-83d6cc29
+
+**Homebrew Version:** `23.26.356`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-23 10:28:37 PST`
+
+**Commits:** 70
+
+### All Commits
+
+- [`b8f392e7`](https://github.com/xbmc/xbmc/commit/b8f392e7973a13eeeb53fa68bf2b93ba09caa448) [Wayland] Handle mouse side and extra buttons
+- [`687ccf74`](https://github.com/xbmc/xbmc/commit/687ccf740a3366a563cd3f9bf2f098b94b860d15) Fall back to Kodi's mirror for add-on dependencies
+- [`bb45c179`](https://github.com/xbmc/xbmc/commit/bb45c179504eabb4db613ac6e304960f4534ba4a) [guilib] Measure label text with the scale of the window on refresh
+- [`8b28e386`](https://github.com/xbmc/xbmc/commit/8b28e386f318bcba058723e34ffd620e9ac6b115) [GLES] Use a vertex array object for GUI texture quads
+- [`6cf0c1fb`](https://github.com/xbmc/xbmc/commit/6cf0c1fbddaa3f09fe0e7bae8b892886aa114674) cleanup: use 'CGUIWindow::SetLoadType' instead of direct assigning
+- [`75a571ac`](https://github.com/xbmc/xbmc/commit/75a571ac5c1defa70f0421bfd6917ac9988ca80e) [addons] Read an add-on's strings again when it is enabled
+- [`fc9e3e71`](https://github.com/xbmc/xbmc/commit/fc9e3e716ec6eb3561197a3922597b1e8aa39989) [VideoPlayer] Latch HDR10+ per stream to avoid renderer rebuilds
+- [`8564cca5`](https://github.com/xbmc/xbmc/commit/8564cca5fb999dae4bd11165eaaa0c306ca56c58) [VideoPlayer] Compare mastering primaries and white point in VideoPicture
+- [`bde399a8`](https://github.com/xbmc/xbmc/commit/bde399a8734513340f271877e6c6014e76514e5d) [Android] Fix unaligned writes and metadata guards in HDR static info
+- [`c50168a9`](https://github.com/xbmc/xbmc/commit/c50168a9e8ad1dcffcd5c862bd4d074b3ea29341) [utils] TimeUtils: accumulate the frame time step with fractional precision
+- [`4e62256b`](https://github.com/xbmc/xbmc/commit/4e62256bdea6fb8f383af066636f65a1e17dc390) [games] Fix crash when a repository is installed before game services
+- [`f546adab`](https://github.com/xbmc/xbmc/commit/f546adabbddd38cafa06b7df1b21d02cbb66bcd9) [filesystem][CFileCache] Report source read errors instead of EOF
+- [`d4a4406a`](https://github.com/xbmc/xbmc/commit/d4a4406a32fc2b4057e0255662f017877784d3be) [TCPServer] Cap the JSON request buffer
+- [`9990f785`](https://github.com/xbmc/xbmc/commit/9990f785b899a5bd2534688e2cfa106127297a5d) [RetroPlayer] Do not set the path of savestate items when filling them in
+- [`1c8866c5`](https://github.com/xbmc/xbmc/commit/1c8866c5a75927b9125c3bf0d4933caff5cd9ac4) [games] Do not change the path of a copy to play a game in an archive
+- [`8b400560`](https://github.com/xbmc/xbmc/commit/8b40056012d1b2ee306749d7347f2022cdc5ea88) [VideoPlayer] Reset the display time of the streams for a new file
+- [`75d3eb15`](https://github.com/xbmc/xbmc/commit/75d3eb15ee2161c9d87d5ec3335a535b4fa11437) [XAudio2] Update queued frame count before signaling buffer end
+- [`82ac665a`](https://github.com/xbmc/xbmc/commit/82ac665a88b31bb6761f0086475dd6ece1fe189c) [XAudio2] Proper destructor invocation to avoid memory leaks; fix m_framesInBuffers accounting
+- [`10c3dd33`](https://github.com/xbmc/xbmc/commit/10c3dd33031294aaf726b11a0531dc1944807995) [XAudio2] Fix memory leaked by voice failing to start
+- [`e54e5774`](https://github.com/xbmc/xbmc/commit/e54e57744b1769c2875c2cea7c9268a0068253f0) [XAudio2] Remove exception handlers - XAudio doesn't raise exceptions
+- [`c8f5254d`](https://github.com/xbmc/xbmc/commit/c8f5254defdab38caf467881c8b793e9e575a476) [XAudio2] Log abnormal outstanding buffers after drain
+- [`fc846ef1`](https://github.com/xbmc/xbmc/commit/fc846ef10d747bd53cf63fa5085d61654c309919) [XAudio2] Refactor sink drain and deinitialization
+- [`16572f52`](https://github.com/xbmc/xbmc/commit/16572f52ff9c7e53f06b3472963b72b8c8c93692) [XAudio2] Get a sink in unknown status recreated
+- [`177a4c5a`](https://github.com/xbmc/xbmc/commit/177a4c5ae2d7d57ad3dac9c4999d3d6db2cf9c3d) [XAudio2] Don't wait for a StreamEnd not submitted successfully
+- [`272124cc`](https://github.com/xbmc/xbmc/commit/272124cc591a7f3aa8fdc35d93ecf3d6c99e86f7) [VideoPlayer] Treat a permanently failed file read as end of file
+- [`051da92f`](https://github.com/xbmc/xbmc/commit/051da92f5c05796c6dd8573f4c231434376c3de5) [VideoPlayer][DRMPRIME] Mark GetDescriptor as an override
+- [`0b61dae1`](https://github.com/xbmc/xbmc/commit/0b61dae1b2ac1b562d87d2af7a46e10914e48aaf) [TCPServer] Raise the JSON request buffer cap to 4 MiB
+- [`9f73ef9a`](https://github.com/xbmc/xbmc/commit/9f73ef9a699c6cef06721097001a814ea30cb2df) [filesystem][VideoPlayer] Scope permanent EIO to CFileCache and order EndOfInput
+- [`b2231daf`](https://github.com/xbmc/xbmc/commit/b2231daf811071b2a27a4df2a07430848c64c944) [filesystem][CurlFile] Handle a refused reconnect when seeking
+- [`926ec57c`](https://github.com/xbmc/xbmc/commit/926ec57c7172b217c8c637ddffa87aaf89de2849) [addons][skin] Fix deadlock during add-on migration
+- [`8995e6da`](https://github.com/xbmc/xbmc/commit/8995e6da16c0d8e6b4e570b90d76695aef8c8c95) [FileItem] Remove CFileItem::SetURL()
+- [`c53c8308`](https://github.com/xbmc/xbmc/commit/c53c83087011044c74035ad0022b8f78a64cd4d3) [video] Construct the remaining items from a tag under their path
+- [`f5f16eed`](https://github.com/xbmc/xbmc/commit/f5f16eed451aae2bf0f3a2ebc7e0088db7ceb709) [addons] Do not change the path of a list item through SetPath()
+- [`68d36ebf`](https://github.com/xbmc/xbmc/commit/68d36ebf38d56dba869e6259a9a05e0d1d64567e) [interfaces] Clear Python callbacks on exit and test waiting Stop()
+- [`4f14ba75`](https://github.com/xbmc/xbmc/commit/4f14ba75b1473a25323f35145406422ec74e74d7) Merge pull request #31413 from Portisch/fix/videoplayer-disptime
+- [`cf81b314`](https://github.com/xbmc/xbmc/commit/cf81b314593718e4bb5d31a1f44a3b10215082ed) Merge pull request #30736 from glizzy5oblin/wayland-mouse-fix
+- [`e580da3a`](https://github.com/xbmc/xbmc/commit/e580da3a5630f0c8c066bc0202190d6a0d7157bb) Merge pull request #31442 from CrystalP/fix-xaudio2-shortpacket
+- [`d6c4d663`](https://github.com/xbmc/xbmc/commit/d6c4d66310a3fc00d5c29ddeed340dda383ffd66) Merge pull request #31487 from malard/drmprime-descriptor-override
+- [`d741ddbd`](https://github.com/xbmc/xbmc/commit/d741ddbd0deca6b9a022cebdcde97a1e0a624005) Merge pull request #30870 from sundermann/gles-gui-texture-vao
+- [`7e526a04`](https://github.com/xbmc/xbmc/commit/7e526a04d18ed723d67129d10d3cd61d2c0da91e) Merge pull request #31112 from antonic901/guilib-set-load-type
+- [`75c09bce`](https://github.com/xbmc/xbmc/commit/75c09bce61696dc0da89b597552c05e8c4266f35) Merge pull request #30784 from arcsur/fix-invoker-stop-lock-and-callback-cleanup
+- [`f981d603`](https://github.com/xbmc/xbmc/commit/f981d6033a87207d78b04024e04b470e60488dd2) Merge pull request #31500 from sundermann/fix-skin-update-migration-deadlock
+- [`00bfede4`](https://github.com/xbmc/xbmc/commit/00bfede4a9edaec520613e34e63fcb3f322c7f0f) Merge pull request #31366 from ksooo/fileitem-savestate-item
+- [`1ba3c553`](https://github.com/xbmc/xbmc/commit/1ba3c55361af82b0e8316d0920334ef526f01918) Merge pull request #31367 from ksooo/fileitem-games-play
+- [`11421b6c`](https://github.com/xbmc/xbmc/commit/11421b6ccf3fd176323152fd840cb77dd3467005) Merge pull request #31501 from ksooo/fileitem-list-seturl
+- [`22231d83`](https://github.com/xbmc/xbmc/commit/22231d836f59859cd7c71c19664ea8c3c535f02a) Merge pull request #31502 from ksooo/fileitem-tag-path-rest
+- [`1cce8f4e`](https://github.com/xbmc/xbmc/commit/1cce8f4e025a17b0d4088fccf21b7e3a6d0926da) Merge pull request #31505 from ksooo/fileitem-addon-listitem-path
+- [`d2312469`](https://github.com/xbmc/xbmc/commit/d23124690a4a9ecf04d6cb57e55aedcfb2315edf) [FileItem] Make CFileItem::SetPath() protected
+- [`56b53e1f`](https://github.com/xbmc/xbmc/commit/56b53e1fd669d5e55148b3d5b2b707761e142190) [WASM] List USB storages on Samsung TVs
+- [`1766439a`](https://github.com/xbmc/xbmc/commit/1766439ac6de395b760213918dea61600db22f9a) [URIUtils] Count device:// inside archives and discs as local
+- [`89754524`](https://github.com/xbmc/xbmc/commit/89754524fcfe4cea1caa5f9d585d25d4bfca3ee6) Merge pull request #31124 from larena1/fix/addon-strings-on-enable
+- [`c1714568`](https://github.com/xbmc/xbmc/commit/c17145684459cf85930fb9d412b6915f8bf4e678) [FileItem][JSON-RPC] Keep the path of an item in SetFromSong()
+- [`25756450`](https://github.com/xbmc/xbmc/commit/257564508cf82fc14e889f101a2261e4736aabd7) [WASM] Fix seeks in the browser's player without a duration
+- [`765e8e29`](https://github.com/xbmc/xbmc/commit/765e8e29edeabe8226bb22c55fb1b44ea706f4fb) [WASM] Fix freezes after seeks in the browser's player
+- [`3b3e2612`](https://github.com/xbmc/xbmc/commit/3b3e261204e24ca88bac08ca102c7a4fac906f1d) [WASM] Export the symbols of four more binary add-ons
+- [`09900b8f`](https://github.com/xbmc/xbmc/commit/09900b8f953fd4b26c44df56a94b2c6a0dd97f93) Merge pull request #30783 from samnazarko/fix-dep-dl-issue
+- [`ceddc0a9`](https://github.com/xbmc/xbmc/commit/ceddc0a9538d8afeb4318aa3288dcffc0d4f4856) Merge pull request #30703 from alephnot/pr/filecache-read-errors
+- [`7602e627`](https://github.com/xbmc/xbmc/commit/7602e627266f41935afe48fc9d81474c97f66f35) Merge pull request #31323 from alephnot/pr/json-buffer-cap
+- [`53e30044`](https://github.com/xbmc/xbmc/commit/53e30044c6a90f7f0d27593077fb376b1783637f) Merge pull request #31308 from alephnot/gameservices-repo-hook-crash
+- [`75936748`](https://github.com/xbmc/xbmc/commit/7593674849d9f3fc4349bbf65fc72821fb83f0c8) Merge pull request #31143 from cheeeee/videoplayer-hdr-metadata-fixes
+- [`9491d456`](https://github.com/xbmc/xbmc/commit/9491d456d95f40243e951988ccd921d3d77c13a1) Merge pull request #31526 from ksooo/fileitem-setfromsong-path
+- [`958a39b1`](https://github.com/xbmc/xbmc/commit/958a39b1eb2a59af9412f366517d5e79de205f93) Merge pull request #31524 from ksooo/fileitem-setpath-protected
+- [`a2311185`](https://github.com/xbmc/xbmc/commit/a2311185290d6dabe896103ce2d1e714288b249d) Merge pull request #31530 from clementperon/upstream/wasm-addon-exports-fixed-addons
+- [`fbe3cf94`](https://github.com/xbmc/xbmc/commit/fbe3cf945c03f447a7308fb402c38cad812440a5) Merge pull request #31529 from clementperon/upstream/wasm-mse-seek-fixes
+- [`3fe13028`](https://github.com/xbmc/xbmc/commit/3fe13028bfe8097a408ad1a929719fb743269894) Merge pull request #31349 from clementperon/upstream/wasm-tizen-usb-storages
+- [`bbe84d84`](https://github.com/xbmc/xbmc/commit/bbe84d8466cc99325899b9c8185041a9d896214b) Merge pull request #31291 from subsgisms/frametime-fractional-step
+- [`84703743`](https://github.com/xbmc/xbmc/commit/84703743ef5d5d8b1e70bbab592984f36c15a1e9) Merge pull request #31390 from jiandongchen/curlfile-seek-connection-limit
+- [`f02c98cc`](https://github.com/xbmc/xbmc/commit/f02c98ccad2ccd53077e5b7994ef526dcb1e89c9) Merge pull request #30851 from neo1973/fix-smartredraw-label-scale
+- [`b7ca9e05`](https://github.com/xbmc/xbmc/commit/b7ca9e05f45d143eb2f2ae4987218a0c34d921ac) Translated using Weblate (Sardinian (Italy) (sc_it))
+- [`83d6cc29`](https://github.com/xbmc/xbmc/commit/83d6cc2977a42391e797746c8947c2d4d7212d2a) Merge pull request #31557 from weblate/weblate-kodi-add-ons-skins-skin-estuary
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/575c8718...83d6cc29)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261222-83d6cc29-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261221-575c8718
 
 **Homebrew Version:** `23.26.355`
