@@ -1,5 +1,91 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261225-45f368d3
+
+**Homebrew Version:** `23.26.359`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-25 10:09:08 PST`
+
+**Commits:** 68
+
+### All Commits
+
+- [`553311bb`](https://github.com/xbmc/xbmc/commit/553311bbf579f8c6830b7f8e34d5a18573624ea0) [docs] Add merge and review policy proposal
+- [`a8ad108b`](https://github.com/xbmc/xbmc/commit/a8ad108b44d7867458669986e7ecaf77c35fa245) docs: clarify review tiers, agreement and escalation
+- [`eee15ddf`](https://github.com/xbmc/xbmc/commit/eee15ddfc7d4b14c236382fdef4cd892c90e4681) [addons][CSkinInfo] Announce the reload when updating the skin in use
+- [`9db3b924`](https://github.com/xbmc/xbmc/commit/9db3b924ea6ed956b3de78f144cbfd02fba08b95) [docs] Record risk-based review tiers and end the merge moratorium
+- [`27f9ed6c`](https://github.com/xbmc/xbmc/commit/27f9ed6cb676df8d38181cf491639e6293647464) [websocket] Plug leaks in the JSON-RPC transport
+- [`7a9073f2`](https://github.com/xbmc/xbmc/commit/7a9073f2a66a4bc87c72baec80e1f952e5da2e1b) [Music] Fix loss of artist metadata from incomplete scrapes
+- [`697d9f18`](https://github.com/xbmc/xbmc/commit/697d9f18eca53ebbb930e93da0381f89f919af30) [docs] Clarify merge waits and record policy agreement
+- [`9cb5dd31`](https://github.com/xbmc/xbmc/commit/9cb5dd31e88dea2fa88f20ffd85abaf2cd33dbec) [video] Remove episode unique IDs that JSON-RPC sets to null
+- [`af03975b`](https://github.com/xbmc/xbmc/commit/af03975bfc5769b96c5217d9fc21e2fbf91b71ea) [python] Reset a window's control objects when it deletes its controls
+- [`59930c90`](https://github.com/xbmc/xbmc/commit/59930c907be896fdcf03d600736fac2d4b752f56) [python] Don't remove a control of another window
+- [`a35da420`](https://github.com/xbmc/xbmc/commit/a35da4207e0d401b7e14b068fe678a4188655840) [test] Let the waiting invoker's execution end as a Python one's does
+- [`93f1dae6`](https://github.com/xbmc/xbmc/commit/93f1dae61366416225ac486f82dea19bbcff0a8c) [Bluray] Keep the movie among shuffled copies of it
+- [`fc900599`](https://github.com/xbmc/xbmc/commit/fc900599ee77f4cf997d524cf0e8600ef926df6a) [Bluray] Log how a playlist's clips follow on from each other
+- [`edd36988`](https://github.com/xbmc/xbmc/commit/edd36988048c111f8947cc6ee9b157ec25337b00) [VideoDatabase] Apply music video album details only to new items
+- [`7538020f`](https://github.com/xbmc/xbmc/commit/7538020f99296329c4688d6a4e962417f6ef3e04) [VideoDatabase] Speed up music video album listing
+- [`00d27264`](https://github.com/xbmc/xbmc/commit/00d272648457baea9b287cd790ded9b36f0815d9) [music][video] Tell FFmpeg when a file has ended
+- [`7ac57070`](https://github.com/xbmc/xbmc/commit/7ac5707076bc8469dcca659109f7b753f6b0eec5) [Application] Don't mark a stack watched when its first playlist ends
+- [`07f37842`](https://github.com/xbmc/xbmc/commit/07f37842168fc44acd3eb4c36a8922779025c11f) [Bluray] Mark a short playlist watched when it is the item itself
+- [`2925fc5a`](https://github.com/xbmc/xbmc/commit/2925fc5a74e8e24a5d60834a5f799db80c1aee6d) [VideoPlayer] Don't deadlock when playback is stopped as it goes full screen
+- [`79a5035e`](https://github.com/xbmc/xbmc/commit/79a5035e083a12580930fbdaab426adf5b0f7d5c) [music] Finish the progress handle on two early returns
+- [`5019f474`](https://github.com/xbmc/xbmc/commit/5019f474d2fbb4e1952e1669ad8d34b653de7638) [python][test] Import all the binding modules, as Kodi does
+- [`e8b79867`](https://github.com/xbmc/xbmc/commit/e8b79867316b8374a95a23a47e93abd270c465c9) [ExternalPlayer] Don't lose a stop while the player is launched
+- [`fde790cd`](https://github.com/xbmc/xbmc/commit/fde790cd2e3d29d9dd3fe31edc1532fa494af5fe) [depends] Unset GCC_TREAT_WARNINGS_AS_ERRORS for FFmpeg configure
+- [`fa9fe8a9`](https://github.com/xbmc/xbmc/commit/fa9fe8a95722941861e4bbe40fd7c6bd1cb4000f) [cmake] Build sub projects in parallel with the Xcode generator
+- [`e4cf2fc0`](https://github.com/xbmc/xbmc/commit/e4cf2fc042d4d60bf2ff886ce4f571348c3e54b6) Merge pull request #31318 from alephnot/pr/musicvideo-albums-nav-lookup
+- [`66d76248`](https://github.com/xbmc/xbmc/commit/66d762489258a572cac5878e088bea045fe3a9d9) Merge pull request #31321 from alephnot/pr/websocket-send-leaks
+- [`01dc3453`](https://github.com/xbmc/xbmc/commit/01dc3453318689adeb786daa76d119b6b4d94b2b) [video] Let add-ons deny changing the watched state of their items
+- [`97fde6d1`](https://github.com/xbmc/xbmc/commit/97fde6d10371373d725a335e2591c9e0014231d2) Merge pull request #31204 from keithah/merge-policy
+- [`4f38b6fb`](https://github.com/xbmc/xbmc/commit/4f38b6fb3a6fdcac05f95524b8022660a792bb68) [filesystem] Preserve 64-bit disk cache availability
+- [`4b7918b3`](https://github.com/xbmc/xbmc/commit/4b7918b3ac62904b4bf7248cea9e82e9868cca9d) [test] Cover disk cache reads at 4 GiB boundaries
+- [`ecddc54e`](https://github.com/xbmc/xbmc/commit/ecddc54e80871fb628f2ace853eef7fbd5be9417) [pictures] Allow the slides to be cleared while a picture is open
+- [`c58891c0`](https://github.com/xbmc/xbmc/commit/c58891c0808e032ffb86c84c65bb82f17edacc02) [pictures] Allow the slides to be cleared while a video opens
+- [`64636937`](https://github.com/xbmc/xbmc/commit/64636937bfcf84196bac1527d23a81be6667020a) [application] Forget a cancelled playback when something is played
+- [`c633fcce`](https://github.com/xbmc/xbmc/commit/c633fcce2394eb1d7e3ab0d436a2e0ff8022a1e0) Merge pull request #31560 from 78andyp/videoplayer-stop-fullscreen-deadlock
+- [`880e6079`](https://github.com/xbmc/xbmc/commit/880e6079a363098eedcd86b833cace970d036039) [PVR][EPG] Do not spin on EPG changes for channels that are not loaded yet
+- [`843d2a80`](https://github.com/xbmc/xbmc/commit/843d2a809a8c84e21a10831c14facebc5b227d94) [ExternalPlayer] Wait for its thread when it is closed
+- [`cce3db99`](https://github.com/xbmc/xbmc/commit/cce3db99aedf8b2bae8074951484986f5501f5fa) Merge pull request #31540 from kel-mo/ffmpeg-vfs-eof
+- [`a1019c98`](https://github.com/xbmc/xbmc/commit/a1019c982a757738f0c3df42f8c44badacd53f95) Merge pull request #31572 from lrusak/ffmpeg-xcode-werror
+- [`565c2a79`](https://github.com/xbmc/xbmc/commit/565c2a79f25e0a267cd449d823b120503988efb8) Merge pull request #31570 from lrusak/xcode-parallel-subprojects
+- [`9cdf4cbe`](https://github.com/xbmc/xbmc/commit/9cdf4cbe5edda06ca3f09df41b45ca3aa0e32a95) Merge pull request #31493 from 78andyp/episode-uniqueid-null
+- [`e41d0640`](https://github.com/xbmc/xbmc/commit/e41d0640bb77621dc054d891d82c7cbb0058ba27) Merge pull request #31536 from 78andyp/bluray-shuffled-copies
+- [`7cb42d85`](https://github.com/xbmc/xbmc/commit/7cb42d85358efefad07dd9ec02275fe7a958c369) Merge pull request #31559 from 78andyp/bluray-short-playlist-watched
+- [`15aac154`](https://github.com/xbmc/xbmc/commit/15aac15420694b7a1864eba9ef8326ec44f6836a) [application] Don't take a file for the song queued before it
+- [`35c34248`](https://github.com/xbmc/xbmc/commit/35c34248e2fc42da343d9502e9dad9a6db0a0d4c) [Slideshow] Don't start a video again that was stopped
+- [`179673f6`](https://github.com/xbmc/xbmc/commit/179673f6672effb25976fb7497c3c10cf76a9e08) [JSON-RPC] Play the stopped video of a slideshow when asked to
+- [`9b40c5ba`](https://github.com/xbmc/xbmc/commit/9b40c5bab9f4ec5155a15b4402ab6bc93c45c8c4) [JSON-RPC] Shuffle a slideshow on the application's thread
+- [`95c8a8fc`](https://github.com/xbmc/xbmc/commit/95c8a8fc3507391664100f19920107ca003ec5a5) [guilib] Decode one video thumbnail at a time using job queues
+- [`100311a8`](https://github.com/xbmc/xbmc/commit/100311a83d975d7031e1c5c70b6c5e3818633621) Merge pull request #31574 from ksooo/video-supports-watched-changes
+- [`077e89d3`](https://github.com/xbmc/xbmc/commit/077e89d32046bd7c2fda30aea3861e0567c2c2bd) Merge pull request #31580 from RivageByte/fix/disk-cache-read-size-31533
+- [`0d27635f`](https://github.com/xbmc/xbmc/commit/0d27635f2eb80e022379bf3bdc441c900eb799de) Merge pull request #31567 from kel-mo/progressbar-finish-handles
+- [`5e597b6b`](https://github.com/xbmc/xbmc/commit/5e597b6bb70cac42ef05ae6f226e6c984697e3ce) Merge pull request #31582 from kel-mo/picture-clear-crashes
+- [`31885408`](https://github.com/xbmc/xbmc/commit/3188540842c61f932a6cc17817db281d31ffa5eb) Merge pull request #31596 from ddimension/pvr-epg-deferred-changes
+- [`f16b00a8`](https://github.com/xbmc/xbmc/commit/f16b00a82e3e3cb104180831214a5758f1088ca3) Merge pull request #31568 from 78andyp/slideshow-stopped-video
+- [`42b8c628`](https://github.com/xbmc/xbmc/commit/42b8c6282a669e24c1496e2b548585519abfb783) Merge pull request #31553 from 78andyp/externalplayer-wait-for-thread
+- [`fca17156`](https://github.com/xbmc/xbmc/commit/fca17156b2ec3eca657daeeb1b41c12b9a9cf28d) [PlayListPlayer] Don't stop a file with the one it replaces
+- [`2658c085`](https://github.com/xbmc/xbmc/commit/2658c085afb0a37d544720a75f999b440e98743e) [ExternalPlayer] Report a stop when it is closed
+- [`f84da3b7`](https://github.com/xbmc/xbmc/commit/f84da3b748268ba44764e1321d344cf830411011) [application] Let a file that waits for another player be stopped
+- [`b87da30f`](https://github.com/xbmc/xbmc/commit/b87da30fa6b7061d0f41fda8ca149ae916f11d4f) [application] Stop a waiting video where a playing one is stopped
+- [`d7168b14`](https://github.com/xbmc/xbmc/commit/d7168b145a6eb6df43a3f97957c701b57e36ebaf) Merge pull request #31391 from alexlancaster/skip-writing-blank-tags
+- [`3ce41805`](https://github.com/xbmc/xbmc/commit/3ce418059174a5a395ab92b4876775317315cc1a) [guilib] Wait for a running video decode before the cache lookup
+- [`f7cd3b62`](https://github.com/xbmc/xbmc/commit/f7cd3b62ad0f8d0a0495b2c9cd3378b5f27b5295) [test] Fix the Blu-ray stream test not compiling with GCC 13
+- [`a6169487`](https://github.com/xbmc/xbmc/commit/a6169487c70f9897c9e89a3e2253c72fa6fd8909) [application] Keep a waiting file when the last player ends by itself
+- [`11ec8283`](https://github.com/xbmc/xbmc/commit/11ec8283e329c9fda928abe79a9de855077a4a3f) Merge pull request #31613 from 78andyp/bluray-test-close-name
+- [`e2d9f1e1`](https://github.com/xbmc/xbmc/commit/e2d9f1e13c0c7e0c78474ae6b35abba21801956a) Merge pull request #31563 from 78andyp/python-bindings-test-imports
+- [`84079439`](https://github.com/xbmc/xbmc/commit/840794397f3c1cc04ffa3b44f303467e1be6082f) Merge pull request #31561 from 78andyp/externalplayer-next-file
+- [`0114e95c`](https://github.com/xbmc/xbmc/commit/0114e95c5e9cf9dba521dd0973bb3b332ac62beb) Merge pull request #31600 from 78andyp/video-thumb-one-decode
+- [`5fb884c6`](https://github.com/xbmc/xbmc/commit/5fb884c66c44cacd00c66eaee0be01b7b051728b) Merge pull request #31215 from kel-mo/skin-update-events
+- [`45f368d3`](https://github.com/xbmc/xbmc/commit/45f368d3c98917a36bdde3498dc204d634c9772d) Merge pull request #31517 from neo1973/fix-flaky-kept-threads-test
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/83d6cc29...45f368d3)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261225-45f368d3-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261222-83d6cc29
 
 **Homebrew Version:** `23.26.356`

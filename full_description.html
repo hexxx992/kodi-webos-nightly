@@ -1,89 +1,87 @@
 <h2>Kodi 23.0-ALPHA1 Nightly</h2>
-<p><b>Nightly Build:</b> <code>20261222-83d6cc29</code></p>
-<p><b>Homebrew Nightly Version:</b> <code>23.26.356</code></p>
+<p><b>Nightly Build:</b> <code>20261225-45f368d3</code></p>
+<p><b>Homebrew Nightly Version:</b> <code>23.26.359</code></p>
 <p><b>Official Kodi webOS Package Version:</b> <code>22.90.701</code></p>
-<p><b>Feed Updated:</b> 2026-12-23 10:28:37 PST</p>
-<p><b>Feed Updated (UTC):</b> 2026-12-23 18:28:37 UTC</p>
-<p><b>Commits Since Previous Nightly:</b> 70</p>
+<p><b>Feed Updated:</b> 2026-12-25 10:09:08 PST</p>
+<p><b>Feed Updated (UTC):</b> 2026-12-25 18:09:08 UTC</p>
+<p><b>Commits Since Previous Nightly:</b> 68</p>
 <hr>
 <h3>All Commits Since Previous Nightly</h3>
 <ul>
-<li><a href="https://github.com/xbmc/xbmc/commit/b8f392e7973a13eeeb53fa68bf2b93ba09caa448">b8f392e7</a> [Wayland] Handle mouse side and extra buttons</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/687ccf740a3366a563cd3f9bf2f098b94b860d15">687ccf74</a> Fall back to Kodi&#x27;s mirror for add-on dependencies</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/bb45c179504eabb4db613ac6e304960f4534ba4a">bb45c179</a> [guilib] Measure label text with the scale of the window on refresh</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/8b28e386f318bcba058723e34ffd620e9ac6b115">8b28e386</a> [GLES] Use a vertex array object for GUI texture quads</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/6cf0c1fbddaa3f09fe0e7bae8b892886aa114674">6cf0c1fb</a> cleanup: use &#x27;CGUIWindow::SetLoadType&#x27; instead of direct assigning</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/75a571ac5c1defa70f0421bfd6917ac9988ca80e">75a571ac</a> [addons] Read an add-on&#x27;s strings again when it is enabled</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/fc9e3e716ec6eb3561197a3922597b1e8aa39989">fc9e3e71</a> [VideoPlayer] Latch HDR10+ per stream to avoid renderer rebuilds</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/8564cca5fb999dae4bd11165eaaa0c306ca56c58">8564cca5</a> [VideoPlayer] Compare mastering primaries and white point in VideoPicture</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/bde399a8734513340f271877e6c6014e76514e5d">bde399a8</a> [Android] Fix unaligned writes and metadata guards in HDR static info</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/c50168a9e8ad1dcffcd5c862bd4d074b3ea29341">c50168a9</a> [utils] TimeUtils: accumulate the frame time step with fractional precision</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/4e62256bdea6fb8f383af066636f65a1e17dc390">4e62256b</a> [games] Fix crash when a repository is installed before game services</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/f546adabbddd38cafa06b7df1b21d02cbb66bcd9">f546adab</a> [filesystem][CFileCache] Report source read errors instead of EOF</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/d4a4406a32fc2b4057e0255662f017877784d3be">d4a4406a</a> [TCPServer] Cap the JSON request buffer</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/9990f785b899a5bd2534688e2cfa106127297a5d">9990f785</a> [RetroPlayer] Do not set the path of savestate items when filling them in</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/1c8866c5a75927b9125c3bf0d4933caff5cd9ac4">1c8866c5</a> [games] Do not change the path of a copy to play a game in an archive</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/8b40056012d1b2ee306749d7347f2022cdc5ea88">8b400560</a> [VideoPlayer] Reset the display time of the streams for a new file</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/75d3eb15ee2161c9d87d5ec3335a535b4fa11437">75d3eb15</a> [XAudio2] Update queued frame count before signaling buffer end</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/82ac665a88b31bb6761f0086475dd6ece1fe189c">82ac665a</a> [XAudio2] Proper destructor invocation to avoid memory leaks; fix m_framesInBuffers accounting</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/10c3dd33031294aaf726b11a0531dc1944807995">10c3dd33</a> [XAudio2] Fix memory leaked by voice failing to start</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/e54e57744b1769c2875c2cea7c9268a0068253f0">e54e5774</a> [XAudio2] Remove exception handlers - XAudio doesn&#x27;t raise exceptions</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/c8f5254defdab38caf467881c8b793e9e575a476">c8f5254d</a> [XAudio2] Log abnormal outstanding buffers after drain</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/fc846ef10d747bd53cf63fa5085d61654c309919">fc846ef1</a> [XAudio2] Refactor sink drain and deinitialization</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/16572f52ff9c7e53f06b3472963b72b8c8c93692">16572f52</a> [XAudio2] Get a sink in unknown status recreated</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/177a4c5ae2d7d57ad3dac9c4999d3d6db2cf9c3d">177a4c5a</a> [XAudio2] Don&#x27;t wait for a StreamEnd not submitted successfully</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/272124cc591a7f3aa8fdc35d93ecf3d6c99e86f7">272124cc</a> [VideoPlayer] Treat a permanently failed file read as end of file</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/051da92f5c05796c6dd8573f4c231434376c3de5">051da92f</a> [VideoPlayer][DRMPRIME] Mark GetDescriptor as an override</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/0b61dae1b2ac1b562d87d2af7a46e10914e48aaf">0b61dae1</a> [TCPServer] Raise the JSON request buffer cap to 4 MiB</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/9f73ef9a699c6cef06721097001a814ea30cb2df">9f73ef9a</a> [filesystem][VideoPlayer] Scope permanent EIO to CFileCache and order EndOfInput</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/b2231daf811071b2a27a4df2a07430848c64c944">b2231daf</a> [filesystem][CurlFile] Handle a refused reconnect when seeking</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/926ec57c7172b217c8c637ddffa87aaf89de2849">926ec57c</a> [addons][skin] Fix deadlock during add-on migration</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/8995e6da16c0d8e6b4e570b90d76695aef8c8c95">8995e6da</a> [FileItem] Remove CFileItem::SetURL()</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/c53c83087011044c74035ad0022b8f78a64cd4d3">c53c8308</a> [video] Construct the remaining items from a tag under their path</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/f5f16eed451aae2bf0f3a2ebc7e0088db7ceb709">f5f16eed</a> [addons] Do not change the path of a list item through SetPath()</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/68d36ebf38d56dba869e6259a9a05e0d1d64567e">68d36ebf</a> [interfaces] Clear Python callbacks on exit and test waiting Stop()</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/4f14ba75b1473a25323f35145406422ec74e74d7">4f14ba75</a> Merge pull request #31413 from Portisch/fix/videoplayer-disptime</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/cf81b314593718e4bb5d31a1f44a3b10215082ed">cf81b314</a> Merge pull request #30736 from glizzy5oblin/wayland-mouse-fix</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/e580da3a5630f0c8c066bc0202190d6a0d7157bb">e580da3a</a> Merge pull request #31442 from CrystalP/fix-xaudio2-shortpacket</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/d6c4d66310a3fc00d5c29ddeed340dda383ffd66">d6c4d663</a> Merge pull request #31487 from malard/drmprime-descriptor-override</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/d741ddbd0deca6b9a022cebdcde97a1e0a624005">d741ddbd</a> Merge pull request #30870 from sundermann/gles-gui-texture-vao</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/7e526a04d18ed723d67129d10d3cd61d2c0da91e">7e526a04</a> Merge pull request #31112 from antonic901/guilib-set-load-type</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/75c09bce61696dc0da89b597552c05e8c4266f35">75c09bce</a> Merge pull request #30784 from arcsur/fix-invoker-stop-lock-and-callback-cleanup</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/f981d6033a87207d78b04024e04b470e60488dd2">f981d603</a> Merge pull request #31500 from sundermann/fix-skin-update-migration-deadlock</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/00bfede4a9edaec520613e34e63fcb3f322c7f0f">00bfede4</a> Merge pull request #31366 from ksooo/fileitem-savestate-item</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/1ba3c55361af82b0e8316d0920334ef526f01918">1ba3c553</a> Merge pull request #31367 from ksooo/fileitem-games-play</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/11421b6ccf3fd176323152fd840cb77dd3467005">11421b6c</a> Merge pull request #31501 from ksooo/fileitem-list-seturl</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/22231d836f59859cd7c71c19664ea8c3c535f02a">22231d83</a> Merge pull request #31502 from ksooo/fileitem-tag-path-rest</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/1cce8f4e025a17b0d4088fccf21b7e3a6d0926da">1cce8f4e</a> Merge pull request #31505 from ksooo/fileitem-addon-listitem-path</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/d23124690a4a9ecf04d6cb57e55aedcfb2315edf">d2312469</a> [FileItem] Make CFileItem::SetPath() protected</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/56b53e1fd669d5e55148b3d5b2b707761e142190">56b53e1f</a> [WASM] List USB storages on Samsung TVs</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/1766439ac6de395b760213918dea61600db22f9a">1766439a</a> [URIUtils] Count device:// inside archives and discs as local</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/89754524fcfe4cea1caa5f9d585d25d4bfca3ee6">89754524</a> Merge pull request #31124 from larena1/fix/addon-strings-on-enable</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/c17145684459cf85930fb9d412b6915f8bf4e678">c1714568</a> [FileItem][JSON-RPC] Keep the path of an item in SetFromSong()</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/257564508cf82fc14e889f101a2261e4736aabd7">25756450</a> [WASM] Fix seeks in the browser&#x27;s player without a duration</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/765e8e29edeabe8226bb22c55fb1b44ea706f4fb">765e8e29</a> [WASM] Fix freezes after seeks in the browser&#x27;s player</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/3b3e261204e24ca88bac08ca102c7a4fac906f1d">3b3e2612</a> [WASM] Export the symbols of four more binary add-ons</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/09900b8f953fd4b26c44df56a94b2c6a0dd97f93">09900b8f</a> Merge pull request #30783 from samnazarko/fix-dep-dl-issue</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/ceddc0a9538d8afeb4318aa3288dcffc0d4f4856">ceddc0a9</a> Merge pull request #30703 from alephnot/pr/filecache-read-errors</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/7602e627266f41935afe48fc9d81474c97f66f35">7602e627</a> Merge pull request #31323 from alephnot/pr/json-buffer-cap</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/53e30044c6a90f7f0d27593077fb376b1783637f">53e30044</a> Merge pull request #31308 from alephnot/gameservices-repo-hook-crash</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/7593674849d9f3fc4349bbf65fc72821fb83f0c8">75936748</a> Merge pull request #31143 from cheeeee/videoplayer-hdr-metadata-fixes</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/9491d456d95f40243e951988ccd921d3d77c13a1">9491d456</a> Merge pull request #31526 from ksooo/fileitem-setfromsong-path</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/958a39b1eb2a59af9412f366517d5e79de205f93">958a39b1</a> Merge pull request #31524 from ksooo/fileitem-setpath-protected</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/a2311185290d6dabe896103ce2d1e714288b249d">a2311185</a> Merge pull request #31530 from clementperon/upstream/wasm-addon-exports-fixed-addons</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/fbe3cf945c03f447a7308fb402c38cad812440a5">fbe3cf94</a> Merge pull request #31529 from clementperon/upstream/wasm-mse-seek-fixes</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/3fe13028bfe8097a408ad1a929719fb743269894">3fe13028</a> Merge pull request #31349 from clementperon/upstream/wasm-tizen-usb-storages</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/bbe84d8466cc99325899b9c8185041a9d896214b">bbe84d84</a> Merge pull request #31291 from subsgisms/frametime-fractional-step</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/84703743ef5d5d8b1e70bbab592984f36c15a1e9">84703743</a> Merge pull request #31390 from jiandongchen/curlfile-seek-connection-limit</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/f02c98ccad2ccd53077e5b7994ef526dcb1e89c9">f02c98cc</a> Merge pull request #30851 from neo1973/fix-smartredraw-label-scale</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/b7ca9e05f45d143eb2f2ae4987218a0c34d921ac">b7ca9e05</a> Translated using Weblate (Sardinian (Italy) (sc_it))</li>
-<li><a href="https://github.com/xbmc/xbmc/commit/83d6cc2977a42391e797746c8947c2d4d7212d2a">83d6cc29</a> Merge pull request #31557 from weblate/weblate-kodi-add-ons-skins-skin-estuary</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/553311bbf579f8c6830b7f8e34d5a18573624ea0">553311bb</a> [docs] Add merge and review policy proposal</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/a8ad108b44d7867458669986e7ecaf77c35fa245">a8ad108b</a> docs: clarify review tiers, agreement and escalation</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/eee15ddfc7d4b14c236382fdef4cd892c90e4681">eee15ddf</a> [addons][CSkinInfo] Announce the reload when updating the skin in use</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/9db3b924ea6ed956b3de78f144cbfd02fba08b95">9db3b924</a> [docs] Record risk-based review tiers and end the merge moratorium</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/27f9ed6cb676df8d38181cf491639e6293647464">27f9ed6c</a> [websocket] Plug leaks in the JSON-RPC transport</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/7a9073f2a66a4bc87c72baec80e1f952e5da2e1b">7a9073f2</a> [Music] Fix loss of artist metadata from incomplete scrapes</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/697d9f18eca53ebbb930e93da0381f89f919af30">697d9f18</a> [docs] Clarify merge waits and record policy agreement</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/9cb5dd31e88dea2fa88f20ffd85abaf2cd33dbec">9cb5dd31</a> [video] Remove episode unique IDs that JSON-RPC sets to null</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/af03975bfc5769b96c5217d9fc21e2fbf91b71ea">af03975b</a> [python] Reset a window&#x27;s control objects when it deletes its controls</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/59930c907be896fdcf03d600736fac2d4b752f56">59930c90</a> [python] Don&#x27;t remove a control of another window</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/a35da4207e0d401b7e14b068fe678a4188655840">a35da420</a> [test] Let the waiting invoker&#x27;s execution end as a Python one&#x27;s does</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/93f1dae61366416225ac486f82dea19bbcff0a8c">93f1dae6</a> [Bluray] Keep the movie among shuffled copies of it</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/fc900599ee77f4cf997d524cf0e8600ef926df6a">fc900599</a> [Bluray] Log how a playlist&#x27;s clips follow on from each other</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/edd36988048c111f8947cc6ee9b157ec25337b00">edd36988</a> [VideoDatabase] Apply music video album details only to new items</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/7538020f99296329c4688d6a4e962417f6ef3e04">7538020f</a> [VideoDatabase] Speed up music video album listing</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/00d272648457baea9b287cd790ded9b36f0815d9">00d27264</a> [music][video] Tell FFmpeg when a file has ended</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/7ac5707076bc8469dcca659109f7b753f6b0eec5">7ac57070</a> [Application] Don&#x27;t mark a stack watched when its first playlist ends</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/07f37842168fc44acd3eb4c36a8922779025c11f">07f37842</a> [Bluray] Mark a short playlist watched when it is the item itself</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/2925fc5a74e8e24a5d60834a5f799db80c1aee6d">2925fc5a</a> [VideoPlayer] Don&#x27;t deadlock when playback is stopped as it goes full screen</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/79a5035e083a12580930fbdaab426adf5b0f7d5c">79a5035e</a> [music] Finish the progress handle on two early returns</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/5019f474d2fbb4e1952e1669ad8d34b653de7638">5019f474</a> [python][test] Import all the binding modules, as Kodi does</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/e8b79867316b8374a95a23a47e93abd270c465c9">e8b79867</a> [ExternalPlayer] Don&#x27;t lose a stop while the player is launched</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/fde790cd2e3d29d9dd3fe31edc1532fa494af5fe">fde790cd</a> [depends] Unset GCC_TREAT_WARNINGS_AS_ERRORS for FFmpeg configure</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/fa9fe8a95722941861e4bbe40fd7c6bd1cb4000f">fa9fe8a9</a> [cmake] Build sub projects in parallel with the Xcode generator</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/e4cf2fc042d4d60bf2ff886ce4f571348c3e54b6">e4cf2fc0</a> Merge pull request #31318 from alephnot/pr/musicvideo-albums-nav-lookup</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/66d762489258a572cac5878e088bea045fe3a9d9">66d76248</a> Merge pull request #31321 from alephnot/pr/websocket-send-leaks</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/01dc3453318689adeb786daa76d119b6b4d94b2b">01dc3453</a> [video] Let add-ons deny changing the watched state of their items</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/97fde6d10371373d725a335e2591c9e0014231d2">97fde6d1</a> Merge pull request #31204 from keithah/merge-policy</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/4f38b6fb3a6fdcac05f95524b8022660a792bb68">4f38b6fb</a> [filesystem] Preserve 64-bit disk cache availability</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/4b7918b3ac62904b4bf7248cea9e82e9868cca9d">4b7918b3</a> [test] Cover disk cache reads at 4 GiB boundaries</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/ecddc54e80871fb628f2ace853eef7fbd5be9417">ecddc54e</a> [pictures] Allow the slides to be cleared while a picture is open</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/c58891c0808e032ffb86c84c65bb82f17edacc02">c58891c0</a> [pictures] Allow the slides to be cleared while a video opens</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/64636937bfcf84196bac1527d23a81be6667020a">64636937</a> [application] Forget a cancelled playback when something is played</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/c633fcce2394eb1d7e3ab0d436a2e0ff8022a1e0">c633fcce</a> Merge pull request #31560 from 78andyp/videoplayer-stop-fullscreen-deadlock</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/880e6079a363098eedcd86b833cace970d036039">880e6079</a> [PVR][EPG] Do not spin on EPG changes for channels that are not loaded yet</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/843d2a809a8c84e21a10831c14facebc5b227d94">843d2a80</a> [ExternalPlayer] Wait for its thread when it is closed</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/cce3db99aedf8b2bae8074951484986f5501f5fa">cce3db99</a> Merge pull request #31540 from kel-mo/ffmpeg-vfs-eof</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/a1019c982a757738f0c3df42f8c44badacd53f95">a1019c98</a> Merge pull request #31572 from lrusak/ffmpeg-xcode-werror</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/565c2a79f25e0a267cd449d823b120503988efb8">565c2a79</a> Merge pull request #31570 from lrusak/xcode-parallel-subprojects</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/9cdf4cbe5edda06ca3f09df41b45ca3aa0e32a95">9cdf4cbe</a> Merge pull request #31493 from 78andyp/episode-uniqueid-null</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/e41d0640bb77621dc054d891d82c7cbb0058ba27">e41d0640</a> Merge pull request #31536 from 78andyp/bluray-shuffled-copies</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/7cb42d85358efefad07dd9ec02275fe7a958c369">7cb42d85</a> Merge pull request #31559 from 78andyp/bluray-short-playlist-watched</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/15aac15420694b7a1864eba9ef8326ec44f6836a">15aac154</a> [application] Don&#x27;t take a file for the song queued before it</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/35c34248e2fc42da343d9502e9dad9a6db0a0d4c">35c34248</a> [Slideshow] Don&#x27;t start a video again that was stopped</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/179673f6672effb25976fb7497c3c10cf76a9e08">179673f6</a> [JSON-RPC] Play the stopped video of a slideshow when asked to</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/9b40c5bab9f4ec5155a15b4402ab6bc93c45c8c4">9b40c5ba</a> [JSON-RPC] Shuffle a slideshow on the application&#x27;s thread</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/95c8a8fc3507391664100f19920107ca003ec5a5">95c8a8fc</a> [guilib] Decode one video thumbnail at a time using job queues</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/100311a83d975d7031e1c5c70b6c5e3818633621">100311a8</a> Merge pull request #31574 from ksooo/video-supports-watched-changes</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/077e89d32046bd7c2fda30aea3861e0567c2c2bd">077e89d3</a> Merge pull request #31580 from RivageByte/fix/disk-cache-read-size-31533</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/0d27635f2eb80e022379bf3bdc441c900eb799de">0d27635f</a> Merge pull request #31567 from kel-mo/progressbar-finish-handles</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/5e597b6bb70cac42ef05ae6f226e6c984697e3ce">5e597b6b</a> Merge pull request #31582 from kel-mo/picture-clear-crashes</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/3188540842c61f932a6cc17817db281d31ffa5eb">31885408</a> Merge pull request #31596 from ddimension/pvr-epg-deferred-changes</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/f16b00a82e3e3cb104180831214a5758f1088ca3">f16b00a8</a> Merge pull request #31568 from 78andyp/slideshow-stopped-video</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/42b8c6282a669e24c1496e2b548585519abfb783">42b8c628</a> Merge pull request #31553 from 78andyp/externalplayer-wait-for-thread</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/fca17156b2ec3eca657daeeb1b41c12b9a9cf28d">fca17156</a> [PlayListPlayer] Don&#x27;t stop a file with the one it replaces</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/2658c085afb0a37d544720a75f999b440e98743e">2658c085</a> [ExternalPlayer] Report a stop when it is closed</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/f84da3b748268ba44764e1321d344cf830411011">f84da3b7</a> [application] Let a file that waits for another player be stopped</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/b87da30fa6b7061d0f41fda8ca149ae916f11d4f">b87da30f</a> [application] Stop a waiting video where a playing one is stopped</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/d7168b145a6eb6df43a3f97957c701b57e36ebaf">d7168b14</a> Merge pull request #31391 from alexlancaster/skip-writing-blank-tags</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/3ce418059174a5a395ab92b4876775317315cc1a">3ce41805</a> [guilib] Wait for a running video decode before the cache lookup</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/f7cd3b62ad0f8d0a0495b2c9cd3378b5f27b5295">f7cd3b62</a> [test] Fix the Blu-ray stream test not compiling with GCC 13</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/a6169487c70f9897c9e89a3e2253c72fa6fd8909">a6169487</a> [application] Keep a waiting file when the last player ends by itself</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/11ec8283e329c9fda928abe79a9de855077a4a3f">11ec8283</a> Merge pull request #31613 from 78andyp/bluray-test-close-name</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/e2d9f1e13c0c7e0c78474ae6b35abba21801956a">e2d9f1e1</a> Merge pull request #31563 from 78andyp/python-bindings-test-imports</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/840794397f3c1cc04ffa3b44f303467e1be6082f">84079439</a> Merge pull request #31561 from 78andyp/externalplayer-next-file</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/0114e95c5e9cf9dba521dd0973bb3b332ac62beb">0114e95c</a> Merge pull request #31600 from 78andyp/video-thumb-one-decode</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/5fb884c66c44cacd00c66eaee0be01b7b051728b">5fb884c6</a> Merge pull request #31215 from kel-mo/skin-update-events</li>
+<li><a href="https://github.com/xbmc/xbmc/commit/45f368d3c98917a36bdde3498dc204d634c9772d">45f368d3</a> Merge pull request #31517 from neo1973/fix-flaky-kept-threads-test</li>
 </ul>
 <hr>
-<p><a href="https://github.com/xbmc/xbmc/compare/575c8718...83d6cc29">View full Kodi GitHub comparison</a></p>
+<p><a href="https://github.com/xbmc/xbmc/compare/83d6cc29...45f368d3">View full Kodi GitHub comparison</a></p>
 <hr>
 <h3>Package Information</h3>
 <p>Official Kodi Nightly:</p>
-<p><code>org.xbmc.kodi_20261222-83d6cc29-master_arm.ipk</code></p>
+<p><code>org.xbmc.kodi_20261225-45f368d3-master_arm.ipk</code></p>
 <p>Kodi executables, libraries and resources are unchanged.</p>
 <p>Only the webOS package version metadata is modified so Homebrew Channel can distinguish individual nightly builds.</p>
