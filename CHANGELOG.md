@@ -1,5 +1,79 @@
 # Kodi webOS Nightly Changelog
 
+## Kodi 23.0-ALPHA1 — 20261226-98a0fe95
+
+**Homebrew Version:** `23.26.360`
+
+**Official webOS Package Version:** `22.90.701`
+
+**Feed Updated:** `2026-12-27 09:39:35 PST`
+
+**Commits:** 56
+
+### All Commits
+
+- [`375a04ac`](https://github.com/xbmc/xbmc/commit/375a04ac6057c17376c0f53ed0bf7787c55af49d) Fix pixel aspect ratio for adapted subtitles in 3D playback
+- [`ecf9f621`](https://github.com/xbmc/xbmc/commit/ecf9f621fba7af66c71b40e9437bd9821f928d86) [docs] Fix source path and links in cmake/README.md
+- [`bfe25150`](https://github.com/xbmc/xbmc/commit/bfe251501dd228ee1767d7d7759e6e46a99428ab) [ci] Update GitHub Actions to their Node 24 versions
+- [`fad5545b`](https://github.com/xbmc/xbmc/commit/fad5545b45161b19f4c9e0584987d4386fecf61e) [ci] Doxygen: write the branch name to GITHUB_OUTPUT
+- [`7176b6ae`](https://github.com/xbmc/xbmc/commit/7176b6ae85e81f3609db6f69e14fbce45e244b6c) [Android][Darwin][FreeBSD] Return nullptr when an aligned allocation fails
+- [`b5455558`](https://github.com/xbmc/xbmc/commit/b5455558d7a6be4018c30d53865c169cd1b061c7) Use escaped commas in ListItem entries
+- [`74ada81e`](https://github.com/xbmc/xbmc/commit/74ada81e7baa9ceb33f0bf77bb91535b2a1edc2f) [VideoPlayer][Bluray] Read a disc image's blocks in full
+- [`37bd4aa9`](https://github.com/xbmc/xbmc/commit/37bd4aa9ce61ea84292b8437903d010135ea3ec0) [windowing/gbm] Estimate display latency from DRM flips and vblank timing
+- [`ee4f4f1a`](https://github.com/xbmc/xbmc/commit/ee4f4f1ab17ca5f6167c22181653f6a5247237dc) [JSON-RPC] Move response trees instead of copying them
+- [`9dac349d`](https://github.com/xbmc/xbmc/commit/9dac349dba08133b9799fd842b75692be326c661) Remove the dependency on simplejson
+- [`e088593c`](https://github.com/xbmc/xbmc/commit/e088593c8323a2666c4172ac3c75536dcd767734) [guilib] Add tests for parsing controls
+- [`202f6a0b`](https://github.com/xbmc/xbmc/commit/202f6a0b217b0d25a427599b9f8de5ee059c2ce9) [guilib] Move control parsing to tinyxml2
+- [`93f3f039`](https://github.com/xbmc/xbmc/commit/93f3f039cac9f6833bb95eebfed877cc95fa8680) [pictures] Fix black screen after a video with smart redraw
+- [`b8c48136`](https://github.com/xbmc/xbmc/commit/b8c48136d92837fa089a77be808e6bfbe8523475) [github] Require a tier label on pull requests to master
+- [`cedb73e2`](https://github.com/xbmc/xbmc/commit/cedb73e25c44ae4cf0e65c4b9ee37459f0575d08) [docs] Explain review tiers to contributors
+- [`adecd401`](https://github.com/xbmc/xbmc/commit/adecd4013428d9d277623222c5fbb521b5e6c418) [TCPServer] Test the oversized-request drop without the pipeline wait
+- [`4bb1f75a`](https://github.com/xbmc/xbmc/commit/4bb1f75af5744d68eff56b47a3bf934538e66432) [Docs][Android] Correct the build, install and debugging steps
+- [`62e93e67`](https://github.com/xbmc/xbmc/commit/62e93e678d5eaf5bb8d41b4435272c795813fcdc) Merge pull request #31589 from alephnot/pr/tcpserver-oversized-flake
+- [`70c63d38`](https://github.com/xbmc/xbmc/commit/70c63d38b992aff5ee1e25c87f1111187fdf1429) [Settings] Clarify double refresh rate help
+- [`24088cdc`](https://github.com/xbmc/xbmc/commit/24088cdc6ff9f62420ee7c869354b0482fa2e73a) [guilib] Lock graphics context for control add/remove messages
+- [`91a3afc9`](https://github.com/xbmc/xbmc/commit/91a3afc980b24ce70c026c385ab8c37692dcf8c3) [guilib][test] Add uncontended lock checks to TestGUIWindowOnMessage
+- [`a07bd1b7`](https://github.com/xbmc/xbmc/commit/a07bd1b7300548b5627ea43cc67f745ac64ec809) [AudioEngine] Fix out-of-bounds reads in CAEPackIEC61937
+- [`248de959`](https://github.com/xbmc/xbmc/commit/248de95948cfbc15e5aba257e1ad78b49a71a267) [AudioEngine] Avoid redundant DTS-HD and burst-retention copies
+- [`f82f0bd7`](https://github.com/xbmc/xbmc/commit/f82f0bd70ee664f74eb28e4a734038c4a2c041d5) [AudioEngine] Reuse AVFrame and AVPacket in FFmpeg encoder and filter
+- [`560d9e6e`](https://github.com/xbmc/xbmc/commit/560d9e6ecb28189951bad2686731b839cf3f5f59) [AudioEngine] Pool 61440-byte MAT output buffers in CPackerMAT
+- [`204ae35c`](https://github.com/xbmc/xbmc/commit/204ae35cf9ae61581cc15877343fbb9f23d6f7f5) [AudioEngine] Avoid redundant volume, DRC, and limiter work on hot path
+- [`cd750d78`](https://github.com/xbmc/xbmc/commit/cd750d783f8d9c39ed3f0b15e1d6388cec558c27) [Android][AudioTrack] Write audio without intermediate copies
+- [`5d45f198`](https://github.com/xbmc/xbmc/commit/5d45f19807c9cf6856f0b322f7c793080bbe79dc) [AudioEngine] Do not fall back across RAW and IEC passthrough modes
+- [`a58dae53`](https://github.com/xbmc/xbmc/commit/a58dae5317bc96854c89f1dea68c5ef668d5db95) Merge pull request #31675 from cheeeee/fix-activeae-passthrough-fallback
+- [`0c84cfd3`](https://github.com/xbmc/xbmc/commit/0c84cfd36000968bec182c2fbbc0cb53ce0a6b74) Merge pull request #31270 from Snuffpig/fix/gbm-presentation-latency
+- [`1ab6590b`](https://github.com/xbmc/xbmc/commit/1ab6590bcaef882527a2ceaab3d32a13ad570e63) [Windows] Deinterlace without the future frames a driver refuses
+- [`f5182213`](https://github.com/xbmc/xbmc/commit/f5182213d0d776f4b3a559d0e48fb9d03f071e5f) Translated using Weblate (Swedish (sv_se)) (#31682)
+- [`8dbfa7f3`](https://github.com/xbmc/xbmc/commit/8dbfa7f3a839ba5d845cd664f03de32f7c68eebb) Merge pull request #31434 from neo1973/tinyxml2/g2-controls
+- [`1cf80d17`](https://github.com/xbmc/xbmc/commit/1cf80d17531c4a8eead771263928a2e0556bc5e6) Merge pull request #31668 from cheeeee/perf-activeae-mix-limiter
+- [`cbdaa87a`](https://github.com/xbmc/xbmc/commit/cbdaa87aa5c7abe619196144c4bdb224131da219) Merge pull request #31667 from cheeeee/perf-ffmpeg-audio-encoder-filter
+- [`14e96ec9`](https://github.com/xbmc/xbmc/commit/14e96ec9daf9edbb8340c61c2eabbf5805de8150) Merge pull request #31666 from cheeeee/perf-ae-iec61937-packer
+- [`39ec71bf`](https://github.com/xbmc/xbmc/commit/39ec71bf364636b21bff7b89385e955c5354d00f) Merge pull request #31665 from cheeeee/perf-ae-packermat-pool
+- [`d74f4b3a`](https://github.com/xbmc/xbmc/commit/d74f4b3a1e58a000e64da47ffdde912fc6c5ccfd) Merge pull request #31674 from cheeeee/perf-android-audiotrack-direct-write
+- [`c723996f`](https://github.com/xbmc/xbmc/commit/c723996f3f23da671add2381b062698cc575abda) Merge pull request #31659 from xbmc4lyfe/fix/guiwindow-control-message-lock
+- [`1668f9fc`](https://github.com/xbmc/xbmc/commit/1668f9fc14fb0eba487f206f8406d285ddae39dc) [ScraperUrl] Fix a crash on an episode guide with another root
+- [`857ade24`](https://github.com/xbmc/xbmc/commit/857ade240eb9ab6c2f947749b60b4c90c572be87) Merge pull request #31684 from 78andyp/dxva-refused-future-frames
+- [`9adc0309`](https://github.com/xbmc/xbmc/commit/9adc030925d2299c39f65ef8864c8321e015dbc2) Merge pull request #31400 from jvoisin/nosimplexjson
+- [`dc22ffe2`](https://github.com/xbmc/xbmc/commit/dc22ffe2c5aa440d59b8d0d31baca1ac94822fc2) Merge pull request #31631 from RivageByte/docs/clarify-refresh-double-27360
+- [`15dd1718`](https://github.com/xbmc/xbmc/commit/15dd17187ad44f488794c2c66b099a7b297f3fc3) Merge pull request #31605 from sloan111/docs/android-build-install
+- [`568dabbb`](https://github.com/xbmc/xbmc/commit/568dabbbada26586bb0a0196ad3dbedf2a31b9e9) Merge pull request #30592 from scott967/Doxygen_GUIinfomanager_escapes
+- [`c06c935d`](https://github.com/xbmc/xbmc/commit/c06c935d1fc5f5ec3bcd2a1ffdb279e624796a8f) Merge pull request #30374 from ZainnQureshii/docs/cmake-readme-paths
+- [`a780e2aa`](https://github.com/xbmc/xbmc/commit/a780e2aaf66501c66bfcc2f953d27ee85de808c4) docs: cover only Ubuntu 24.04 and 26.04 in the Ubuntu build guide
+- [`e8e045de`](https://github.com/xbmc/xbmc/commit/e8e045de5ba18dce9e3aac581ee8ac3c66dc9092) Merge pull request #31689 from neo1973/fix-episodeguide-root
+- [`33a44dee`](https://github.com/xbmc/xbmc/commit/33a44dee36eb4a6f7a5c05c14604dc4e8bacce63) Merge pull request #31586 from neo1973/fix-smartredraw-slideshow-next
+- [`789b47b7`](https://github.com/xbmc/xbmc/commit/789b47b74fd5b551a898280b1b26cdf44c396552) Merge pull request #29990 from kontell/fix/aligned-malloc-failure
+- [`a48ae1c8`](https://github.com/xbmc/xbmc/commit/a48ae1c8055e4b5ac28d8139295175eba6f35b78) Merge pull request #30547 from isarrider/workflows-node24
+- [`39e4899e`](https://github.com/xbmc/xbmc/commit/39e4899e56e4e9c74b05060e514702e66b6a3ba4) Merge pull request #31346 from alephnot/pr/jsonrpc-response-moves
+- [`159e51f1`](https://github.com/xbmc/xbmc/commit/159e51f11a1da2dd4a3d86088d92551fd97eab35) Merge pull request #31312 from kontell/videoplayer/bluray-short-reads
+- [`31a14c45`](https://github.com/xbmc/xbmc/commit/31a14c453f02e926ddb28157f0f5ee1d88e84052) Merge pull request #30243 from hej456git/fix-3d-subtitle-pixel-aspect
+- [`535c8dee`](https://github.com/xbmc/xbmc/commit/535c8dee2322fbfed814bd85c2d151db4c7f1a58) Merge pull request #31577 from keithah/pr-tier-check
+- [`98a0fe95`](https://github.com/xbmc/xbmc/commit/98a0fe95753f9f06a8c3075b04a90802b8c1e973) Merge pull request #30269 from clementperon/docs-ubuntu-releases
+
+[Full Kodi GitHub comparison](https://github.com/xbmc/xbmc/compare/45f368d3...98a0fe95)
+
+Official Nightly Source: https://mirrors.kodi.tv/nightlies/webos/master/org.xbmc.kodi_20261226-98a0fe95-master_arm.ipk
+
+---
 ## Kodi 23.0-ALPHA1 — 20261225-45f368d3
 
 **Homebrew Version:** `23.26.359`
